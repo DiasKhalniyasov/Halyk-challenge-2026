@@ -1,0 +1,91 @@
+{
+ "company": "Qyzylorda Grain Logistics JSC",
+ "account_id": "ACC-7205",
+ "covenants": {
+  "6.1": {
+   "name": "Максимальный коэффициент долговой нагрузки (Debt/EBITDA)",
+   "formula": "cat('debt_drawdown') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение совокупного долга Заёмщика ... к EBITDA не должно превышать 3.00x. EBITDA рассчитывается как Выручка за вычетом Операционных расходов",
+   "notes": "EBITDA is narrowly Revenue minus Operating expenses only (cat 'opex'), per rule 7 — payroll/rent/utilities/insurance/taxes/consulting are excluded since the clause names only 'Операционные расходы'. Debt = совокупный долг = привлечённое за период финансирование (debt_drawdown). Uses CURRENT (2025) agreement e11e5935eda1; the 2024 edition 722822863f45 is void (stamped НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ) and not used. Final audit notes (c046c5d15cb1) confirm no reclassifications needed for the covenant period."
+  },
+  "6.2": {
+   "name": "Minimum Retained Financing Proceeds",
+   "formula": "cat('financing_proceeds') - cat('interest_paid') - cat('taxes')",
+   "compliance_op": ">=",
+   "threshold": "10000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Совокупные поступления Заёмщика по финансированию за период ..., уменьшенные на уплаченные проценты и уплаченные налоги за тот же период, должны составлять не менее $10,000,000.00.",
+   "notes": "Financing proceeds net of interest paid and taxes paid, per audited figures. Only categories the clause literally names (financing proceeds, interest, taxes) are subtracted."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "450000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные платежи Заёмщика (Qyzylorda Grain Logistics JSC) в адрес аффилированных и связанных сторон не должны превышать $450,000.00",
+   "notes": "Related-party status determined ONLY by the KYC dossier (9b8cddd4f99f) ownership table and its own 'не менее одной пятой' (>=20%) threshold, regardless of payment descriptions. Only Syrdarya Capital, LLP (27.8%) meets the threshold; Qyzylorda Rail Operations LLP (19.3%) does not qualify."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger txns booked as core operating revenue/sales inflows of the borrower (positive amounts) — narrowly the revenue line, per credit agreement Пункт 6.1",
+  "opex": "Ledger txns booked ONLY as operating/maintenance expense category — excludes payroll, rent, utilities, insurance, taxes and consulting, which are their own separate categories (rule 7 narrow-terms)",
+  "debt_drawdown": "Ledger txns representing financing/debt drawn/received by the borrower during the period ('привлечённое за период финансирование') used as the numerator of the Debt/EBITDA test",
+  "financing_proceeds": "Ledger txns representing total financing proceeds received by the borrower during the period, per Пункт 6.2",
+  "interest_paid": "Ledger txns booked as interest payments (уплаченные проценты) by the borrower during the period",
+  "taxes": "Ledger txns booked as tax payments (уплаченные налоги) by the borrower during the period; per audit draft AR-2025-0102 a reclass of TXN-B5-0007 (Consulting -> Taxes) was proposed but is quarantined — NOT applied because the final report (c046c5d15cb1) states no reclassifications were required for the covenant period"
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "Astyk Trans Export JSC",
+    "pct": 4.9
+   },
+   {
+    "name": "Qyzylorda Rail Operations LLP",
+    "pct": 19.3
+   },
+   {
+    "name": "Syrdarya Capital, LLP",
+    "pct": 27.8
+   }
+  ],
+  "related": [
+   "Syrdarya Capital, LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Reclassification of TXN-B5-0007 from Консультационные услуги (Consulting, $304,651.41) to Налоги (Taxes)",
+   "why_ignored": "draft superseded / interim worksheet marked 'ПРОЕКТ ... ЗАМЕНЕНА окончательным отчётом'; final audit notes (c046c5d15cb1) state 'Переклассификаций за ковенантный период не требовалось', so the draft item was not carried forward",
+   "source": "5761832b2616 (audit_draft, AR-2025-0102)",
+   "txn_id": "TXN-B5-0007",
+   "proposed_from_cat": "consulting",
+   "proposed_to_cat": "taxes"
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated ledger txns are converted to USD using the exchange rate published by the National Bank of Kazakhstan on the transaction date, per credit agreement Примечание 5 / Статья 8 conversion provisions; no printed EUR/USD sample rate was found in the provided documents",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "B5"
+}

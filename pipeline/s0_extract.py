@@ -6,6 +6,7 @@ extension-based). Requires: pip install docling
 """
 import _env  # noqa: F401  (loads pipeline/.env)
 import base64
+import concurrent.futures
 import io
 import json
 import os
@@ -20,6 +21,41 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.6-flash")
+# _env maps CLAUDE_API_KEY -> ANTHROPIC_API_KEY, which the SDK reads itself
+CLAUDE_KEY = os.environ.get("ANTHROPIC_API_KEY")
+CLAUDE_MODEL = os.environ.get("VISION_MODEL", "claude-opus-5")
+VISION = bool(CLAUDE_KEY or GEMINI_KEY)
+
+# staleness banners and KYC ownership tables are sometimes stamped as images, so
+# an untranscribed picture can hide the one fact a covenant turns on
+PROMPT = ("Transcribe all text in this image verbatim (Russian/English financial document), "
+          "preserving table structure with ' | ' separators. If it is a figure/photo, describe "
+          "its content in one paragraph. Output only the transcription/description. Do not "
+          "include internal or system XML tags in your response.")
+
+_claude = None
+
+
+def claude_describe(pil_image) -> str:
+    global _claude
+    if _claude is None:
+        import anthropic
+        _claude = anthropic.Anthropic(max_retries=5, timeout=300)
+    buf = io.BytesIO()
+    pil_image.save(buf, format="PNG")
+    r = _claude.messages.create(
+        model=CLAUDE_MODEL, max_tokens=8000,
+        thinking={"type": "disabled"},
+        output_config={"effort": "low"},
+        messages=[{"role": "user", "content": [
+            {"type": "image", "source": {"type": "base64", "media_type": "image/png",
+                                         "data": base64.b64encode(buf.getvalue()).decode()}},
+            {"type": "text", "text": PROMPT},
+        ]}],
+    )
+    if r.stop_reason == "refusal":
+        return "[IMAGE: transcription refused]"
+    return "".join(b.text for b in r.content if b.type == "text")
 
 
 def gemini_describe(pil_image) -> str:
@@ -29,10 +65,7 @@ def gemini_describe(pil_image) -> str:
         "contents": [{"parts": [
             {"inline_data": {"mime_type": "image/png",
                              "data": base64.b64encode(buf.getvalue()).decode()}},
-            {"text": "Transcribe all text in this image verbatim (Russian/English financial "
-                     "document), preserving table structure with ' | ' separators. If it is a "
-                     "figure/photo, describe its content in one paragraph. Output only the "
-                     "transcription/description."},
+            {"text": PROMPT},
         ]}]
     }).encode()
     req = urllib.request.Request(
@@ -41,6 +74,9 @@ def gemini_describe(pil_image) -> str:
     with urllib.request.urlopen(req, timeout=120) as r:
         resp = json.load(r)
     return resp["candidates"][0]["content"]["parts"][0]["text"]
+
+
+describe = claude_describe if CLAUDE_KEY else gemini_describe
 
 
 def fix_confusables(t: str) -> str:
@@ -60,7 +96,7 @@ def build_converter():
     opts = PdfPipelineOptions()
     opts.do_ocr = True
     opts.ocr_options = EasyOcrOptions(lang=["ru", "en"])
-    opts.generate_picture_images = bool(GEMINI_KEY)  # only render crops if we can describe them
+    opts.generate_picture_images = VISION  # only render crops if we can describe them
     opts.images_scale = 2.0
     return DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=opts)})
 
@@ -69,17 +105,21 @@ def convert_pdf(conv, p: pathlib.Path) -> str:
     res = conv.convert(p)
     doc = res.document
     md = doc.export_to_markdown()
-    if GEMINI_KEY:
-        # replace docling's image placeholders with Gemini transcriptions, in order
-        for pic in doc.pictures:
-            img = pic.get_image(doc)
-            if img is None:
-                continue
+    if VISION:
+        imgs = [pic.get_image(doc) for pic in doc.pictures]
+        imgs = [i for i in imgs if i is not None]
+
+        def one(img):
             try:
-                desc = f"[IMAGE CONTENT]\n{gemini_describe(img)}\n[/IMAGE CONTENT]"
+                return f"[IMAGE CONTENT]\n{describe(img)}\n[/IMAGE CONTENT]"
             except Exception as e:  # keep pipeline running; note the failure
-                desc = f"[IMAGE: description failed: {e}]"
-            md = md.replace("<!-- image -->", desc, 1)
+                return f"[IMAGE: description failed: {e}]"
+
+        # crops within a document are independent; map preserves order so each
+        # transcription lands on its own placeholder
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+            for desc in ex.map(one, imgs):
+                md = md.replace("<!-- image -->", desc, 1)
     return md
 
 

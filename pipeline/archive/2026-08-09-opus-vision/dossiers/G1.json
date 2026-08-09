@@ -1,0 +1,98 @@
+{
+ "company": "Kokshetau Machinery JSC",
+ "account_id": "ACC-7401",
+ "covenants": {
+  "6.1": {
+   "name": "Долговая нагрузка с ограничением корректировок EBITDA (Net Debt / Adjusted EBITDA <= 3.00x)",
+   "formula": "cat('debt_drawdown') / ((cat('revenue') - cat('opex')) + min(ext('one_off_addback_restructuring'), 0.05 * cat('revenue')))",
+   "compliance_op": "<=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "обязуется не допускать превышения Коэффициентом чистой долговой нагрузки величины 3.00x ... отношение совокупного долга (привлечённые в течение периода Поступления от финансирования) к Скорректированному показателю EBITDA ... Выручку за вычетом Операционных расходов, увеличенную на денежные затраты на реструктуризацию и иные разовые статьи, добавляемые аудиторами ... не превышает 5% of Revenue",
+   "notes": "EBITDA = cat('revenue') - cat('opex') only (narrow term: operating/maintenance expenses only; payroll, rent, utilities, insurance, taxes, consulting NOT subtracted). Mandated add-back from FINAL FS notes (28c3db3fffac, Примечание 8): restructuring/decommissioning $690,314.22 (Meridian Restructuring Advisers) qualifies as it is >= $500,000; the insurance deductible $384,617.53 (Tengiz Industrial Insurance JSC) is below the $500,000 one-off floor and is NOT added back. Aggregate add-back capped at 5% of Revenue. Numerator = financing proceeds drawn during the period."
+  },
+  "6.2": {
+   "name": "Минимальная выручка по категории «Выручка»",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "7200000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные поступления Kokshetau Machinery JSC по указанной статье за период с 2025-01-01 по 2025-12-31 будут не ниже $7,200,000.00",
+   "notes": "Amounts reclassified by the independent auditor into financial/non-operating items do not count; the FINAL FS notes contain no such reclassification, so no adjustment applies."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "240000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный размер Ограниченных платежей ... в пользу любой связанной стороны в период с 2025-01-01 по 2025-12-31, не превышал $240,000.00",
+   "notes": "Related parties defined solely by the KYC dossier ownership table (0d8e3d46bfc3) with its own 20.0% threshold; payment description in the ledger is irrelevant. Only outbound (negative) payments count, absolute values. Payments to affiliate sub-accounts ACC-7401-0N count only if the counterparty is a KYC-listed related party."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Positive inflow ledger lines of ACC-7401 booked as operating sales/revenue (выручка) from customers in the covenant period; excludes financing proceeds, disposals and other non-operating receipts.",
+  "opex": "Negative ledger lines booked strictly as operating/maintenance expenses (операционные расходы: materials, spares, maintenance, production services). Excludes payroll, rent, utilities, insurance, taxes, consulting, capex and financing costs.",
+  "debt_drawdown": "Positive ledger lines representing financing proceeds drawn during the covenant period (поступления от финансирования: loan/credit drawdowns, tranches of the bank loan)."
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "Astana Capital Advisers L.L.P.",
+    "pct": 33.6
+   },
+   {
+    "name": "Kokshetau Facility Services LLP",
+    "pct": 15.0
+   },
+   {
+    "name": "Meridian Restructuring Advisers",
+    "pct": 19.8
+   }
+  ],
+  "related": [
+   "Astana Capital Advisers L.L.P."
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "2024 edition of the credit agreement (covenant period 2024-01-01..2024-12-31) and its thresholds",
+   "why_ignored": "stale edition — stamped НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ",
+   "source": "cf05d3e6f346",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "Add-back of insurance deductible $384,617.53 (Tengiz Industrial Insurance JSC) to EBITDA",
+   "why_ignored": "below the $500,000 one-off threshold stated in the final FS notes — not a qualifying add-back",
+   "source": "28c3db3fffac",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated txns are translated to USD at the National Bank of Kazakhstan cross rate prevailing on the transaction/settlement date (Примечание 5 of the FS notes); no retranslation of non-monetary items.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "one_off_addback_restructuring": 690314.22
+ },
+ "need_files": [],
+ "scenario": "G1"
+}

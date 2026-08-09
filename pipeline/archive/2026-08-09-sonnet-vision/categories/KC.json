@@ -1,0 +1,254 @@
+{
+ "TXN-KC-CAP-29": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-FIN-19": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CAP-27": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-FIN-05": {
+  "category": "debt_drawdown",
+  "genuine": true
+ },
+ "TXN-KC-REV-27": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-REV-52": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-FIN-41": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-51": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CAP-46": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CON-42": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CAP-39": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-MKT-08": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-REV-24": {
+  "category": "revenue",
+  "genuine": true
+ },
+ "TXN-KC-REV-04": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-FIN-35": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-FIN-45": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-08": {
+  "category": "opex",
+  "genuine": true
+ },
+ "TXN-KC-CAP-19": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-FIN-48": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-53": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CON-52": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-MKT-26": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CAP-11": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-KC-OPX-21": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CAP-08": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-MKT-24": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CON-24": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-MKT-05": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-KC-MKT-20": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-REV-51": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-03": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CAP-50": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-47": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CON-15": {
+  "category": "related_party_payment",
+  "genuine": true
+ },
+ "TXN-KC-REV-14": {
+  "category": "revenue",
+  "genuine": true
+ },
+ "TXN-KC-CON-46": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-REV-07": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CAP-32": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-FIN-28": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-14": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-24": {
+  "category": "opex",
+  "genuine": true
+ },
+ "TXN-KC-REV-08": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-12": {
+  "category": "one_time_addback",
+  "genuine": true
+ },
+ "TXN-KC-CAP-37": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CON-40": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-MKT-40": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-MKT-12": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CON-16": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CON-02": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CAP-16": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-KC-FIN-34": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-REV-33": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-10": {
+  "category": "opex",
+  "genuine": true
+ },
+ "TXN-KC-FIN-17": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-26": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CON-08": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-REV-02": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-MKT-30": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-MKT-37": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-OPX-36": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-REV-01": {
+  "category": "revenue",
+  "genuine": true
+ },
+ "TXN-KC-CON-38": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-KC-CON-48": {
+  "category": "other",
+  "genuine": false
+ }
+}

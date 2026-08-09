@@ -1,0 +1,109 @@
+{
+ "company": "Taraz Mobile Networks JSC",
+ "account_id": "TELE-4471",
+ "covenants": {
+  "6.1": {
+   "name": "Максимальный коэффициент долговой нагрузки (Debt / EBITDA)",
+   "formula": "cat('debt_drawdown') / (cat('revenue') - cat('opex') + ext('oneoff_addback_txn_kc_opx_12'))",
+   "compliance_op": "<=",
+   "threshold": "1.50",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "обязуется не допускать превышения Коэффициентом долговой нагрузки величины 1.50x ... отношение совокупного долга (привлечённые в течение периода Поступления от финансирования) к показателю EBITDA (Выручка за вычетом Операционных расходов, увеличенному на любые разовые статьи, добавленные аудиторами Заёмщика обратно к EBITDA для целей ковенантов)",
+   "notes": "NARROW TERMS: EBITDA = revenue - opex only (operating/maintenance expense lines); payroll, rent, utilities, insurance, taxes, consulting, marketing are NOT subtracted. Mandated add-back of auditor one-off items: final AP report AR-2025-0116 (275bb806161f) designates TXN-KC-OPX-12 ($24,324,463.35) and TXN-KC-OPX-10 ($8,942,187.33) as one-offs, BUT FS notes (57fd791ca59d) Прим.10 limits the EBITDA add-back to items of at least $15,000,000.00 — therefore only OPX-12 is added back; OPX-10 is NOT added back. Debt = financing inflows (drawdowns) during the period. Draft reclass of TXN-KC-FIN-05 (financing -> revenue) is superseded and NOT applied."
+  },
+  "6.2": {
+   "name": "Capital Expenditure Limitation (Percentage of Revenue)",
+   "formula": "cat('capex') / cat('revenue')",
+   "compliance_op": "<=",
+   "threshold": "0.80",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Капитальные вложения не превышали 80 процентов совокупной выручки Заёмщика за тот же период, определённой по данным аудированной финансовой отчётности",
+   "notes": "Metric is the ratio capex/revenue against coefficient 0.80. Capex = expenditure on acquisition/construction of fixed assets. Final FS notes (57fd791ca59d, Прим.9.1) reclassify TXN-KC-MKT-05 ($20,284,662.18) from marketing to capex — applied. Прим.11.1: TXN-KC-CAP-16 ($162,670,254.82, Steppe Fibre Contractors) reviewed, original capex classification retained — no adjustment."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "20000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать, чтобы совокупный объём платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $20,000,000.00",
+   "notes": "Related parties determined ONLY by the KYC dossier (7cec9a7409ff): Taraz Digital Ventures LLP, 100% subsidiary, payments to it are Restricted Payments. Only outgoing (negative) txns of the borrower count; sub-account TELE-4471-0N transactions are affiliates' own txns and are not the borrower's, but borrower payments TO such affiliates count. Payment descriptions alone never create related-party status."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Operating inflows booked as Выручка (revenue) from telecom services/products on account TELE-4471 during 2025; positive amounts.",
+  "opex": "Lines booked strictly as Операционные расходы (operating/maintenance expenses, incl. network operations, repairs, decommissioning), e.g. TXN-KC-OPX-*. Excludes payroll, rent, utilities, insurance, taxes, consulting and marketing, which are separate categories.",
+  "capex": "Затраты на приобретение и сооружение основных средств (capital expenditure), e.g. TXN-KC-CAP-*, plus TXN-KC-MKT-05 after the final FS-note reclassification (capitalised rebranding intangible per IAS 38).",
+  "marketing": "Маркетинговые расходы (advertising, brand and promotion spend), e.g. TXN-KC-MKT-*, other than TXN-KC-MKT-05 which is reclassified to capex.",
+  "debt_drawdown": "Поступления от финансирования — loan/credit drawdowns and other financing inflows received during 2025, e.g. TXN-KC-FIN-*; positive amounts, taken at face value (draft reclass to revenue not applied)."
+ },
+ "related_parties": {
+  "threshold_pct": 100.0,
+  "table": [
+   {
+    "name": "Taraz Digital Ventures LLP",
+    "pct": 100.0
+   }
+  ],
+  "related": [
+   "Taraz Digital Ventures LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "txn_id": "TXN-KC-MKT-05",
+   "from_cat": "marketing",
+   "to_cat": "capex",
+   "source": "57fd791ca59d",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Reclassify TXN-KC-FIN-05 ($197,346,182.05) from Поступления от финансирования to Выручка",
+   "why_ignored": "draft superseded",
+   "source": "0a80bc3eef9e",
+   "txn_id": "TXN-KC-FIN-05",
+   "proposed_from_cat": "debt_drawdown",
+   "proposed_to_cat": "revenue"
+  },
+  {
+   "desc": "Covenant thresholds/period from the 2024 credit agreement edition (Ковенантный период 2024-01-01..2024-12-31)",
+   "why_ignored": "stale edition — НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ",
+   "source": "d817fecc839b",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "EBITDA add-back of TXN-KC-OPX-10 ($8,942,187.33) named as a one-off in AR-2025-0116",
+   "why_ignored": "below the $15,000,000.00 minimum for EBITDA add-backs set by the final FS notes (Примечание 10)",
+   "source": "57fd791ca59d",
+   "txn_id": "TXN-KC-OPX-10",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "ebitda_addback"
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated ledger lines are translated to USD at the National Bank of Kazakhstan rate published for the transaction (settlement) date, per Примечание 5 of the FS notes; resulting FX differences go to profit or loss and do not change the covenant categories.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "oneoff_addback_txn_kc_opx_12": 24324463.35
+ },
+ "need_files": [],
+ "scenario": "KC"
+}

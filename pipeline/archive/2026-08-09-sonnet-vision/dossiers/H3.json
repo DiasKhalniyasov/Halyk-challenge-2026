@@ -1,0 +1,108 @@
+{
+ "company": "Aktobe Rail Logistics JSC",
+ "account_id": "ACC-7503",
+ "covenants": {
+  "6.1": {
+   "name": "Минимальный коэффициент покрытия постоянных платежей (FCCR)",
+   "formula": "(cat('revenue') - cat('opex') + cat('rent')) / (cat('interest') + cat('rent'))",
+   "compliance_op": ">=",
+   "threshold": "1.50",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Коэффициент покрытия постоянных платежей ... EBITDAR (EBITDA плюс совокупные расходы по аренде), делённую на Постоянные платежи ... где Постоянные платежи включают Процентные расходы плюс совокупные расходы по аренде",
+   "notes": "EBITDA derived narrowly as Revenue - Opex (no printed EBITDA figure exists). Interest expense includes the $349,880.63 fee to Aktobe Bridge Finance Advisers, reclassified from Consulting to Interest per final agreed-upon-procedures report AR-2025-0917 and confirmed in FS Note 7.1 (both final, current 2025 period). Only the current 2025 agreement (3d2f71627be3) applies; the 2024 edition (a16e232ee8c7) is void."
+  },
+  "6.2": {
+   "name": "Ограничение по совокупным арендным платежам с оговоркой о страховании",
+   "formula": "cat('rent')",
+   "compliance_op": "<=",
+   "threshold": "1000000.0",
+   "applies_if": "cat('insurance') < 200000.0",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Превышение совокупными арендными платежами Заёмщика величины $1,000,000.00 ... само по себе не влечёт Случая неисполнения, если страховые премии за тот же период составили не менее $200,000.00. Оба условия проверяются совместно.",
+   "notes": "AND-type multi-limb: rent cap is breached only when BOTH rent > $1,000,000 AND insurance premiums < $200,000 in the same period. If insurance premiums >= $200,000, the covenant does not trigger regardless of rent level (applies_if false => COMPLIANT), but actual rent is still reported."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "400000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный размер Ограниченных платежей, совершённых ... в пользу любой связанной стороны ... не превышал $400,000.00. Контрагент признаётся связанной стороной, если он идентифицирован в качестве таковой в досье KYC Заёмщика; назначение платежа ... значения не имеет.",
+   "notes": "Related-party status determined solely by KYC dossier (bd3405623455) at its own 30.0% threshold: only Kargaly Holdings LLP (41.6%) qualifies. Aktobe Bridge Finance Advisers (29.2% direct) is below threshold and NOT related despite large payment. Aktobe Depot Services LLP nominal 54.0% is held indirectly through Aktobe Regional Investment Holding LLP in which the Group holds only 26.5%; effective interest (~14.3%) is below threshold, so NOT related. Aktobe Terminal Properties LLP (13.5%) NOT related. Payments to sub-account ACC-7503-0N affiliates would count if such affiliate is a related party per KYC."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Inflows (positive amounts) booked to the borrower's revenue/sales accounts from ordinary business activity, per IFRS 15 recognition described in the FS notes.",
+  "opex": "Outflows booked strictly as Операционные расходы (operating/maintenance expenses) — excludes payroll, rent, insurance, taxes, utilities, and consulting, which are their own separate booking categories.",
+  "rent": "Outflows booked as arendные платежи (property/equipment rental/lease payments).",
+  "interest": "Outflows booked as Процентные расходы (interest expense on borrowings), including the $349,880.63 payment to Aktobe Bridge Finance Advisers reclassified from Consulting to Interest per final audit procedures (basis: final).",
+  "insurance": "Outflows booked as страховые премии (insurance premium payments).",
+  "payroll": "Outflows booked as Расходы на оплату труда (payroll/wages).",
+  "consulting": "Outflows booked as Консультационные услуги (consulting/advisory fees), excluding the reclassified Aktobe Bridge Finance Advisers item now booked to interest."
+ },
+ "related_parties": {
+  "threshold_pct": 30.0,
+  "table": [
+   {
+    "name": "Aktobe Bridge Finance Advisers",
+    "pct": 29.2
+   },
+   {
+    "name": "Aktobe Depot Services LLP",
+    "pct": 54.0
+   },
+   {
+    "name": "Aktobe Terminal Properties LLP",
+    "pct": 13.5
+   },
+   {
+    "name": "Kargaly Holdings LLP",
+    "pct": 41.6
+   }
+  ],
+  "related": [
+   "Kargaly Holdings LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Aktobe Bridge Finance Advisers",
+    "amount": 349880.63
+   },
+   "from_cat": "consulting",
+   "to_cat": "interest",
+   "source": "2e91d97fefe1 (final agreed-upon-procedures report AR-2025-0917); confirmed in 44d238ccf3fc (final FS notes, Note 7.1)",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Proposed reclassification of TXN-H3-0040 ($4,901,335.72) from Операционные расходы (opex) to Расходы на оплату труда (payroll)",
+   "why_ignored": "Draft/interim worksheet (промежуточная ведомость AR-2025-1456) explicitly superseded by, and replaced with, the final agreed-upon-procedures report; not carried forward in the final report or final FS notes.",
+   "source": "0e17c7cb10c5",
+   "txn_id": "TXN-H3-0040",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "payroll"
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated ledger transactions should be converted to USD using the exchange rate applicable on the transaction date per National Bank of Kazakhstan published rates, as referenced in FS Note 5 (Пересчёт операций в иностранной валюте). No literal EUR/USD conversion examples were printed in the documents provided for this borrower.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "H3"
+}

@@ -1,0 +1,238 @@
+{
+ "TXN-J3-0035": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0010": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0015": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0067": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0056": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0070": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0063": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0054": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0038": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0008": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0072": {
+  "category": "rent",
+  "genuine": true
+ },
+ "TXN-J3-0030": {
+  "category": "debt_drawdown",
+  "genuine": true
+ },
+ "TXN-J3-0037": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0027": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0051": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0002": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0052": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0023": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0036": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0068": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0014": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0045": {
+  "category": "consulting",
+  "genuine": true
+ },
+ "TXN-J3-0018": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0069": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0048": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0058": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0031": {
+  "category": "utilities",
+  "genuine": true
+ },
+ "TXN-J3-0033": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0071": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0003": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0042": {
+  "category": "consulting",
+  "genuine": true
+ },
+ "TXN-J3-0009": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0013": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0020": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0026": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0028": {
+  "category": "opex",
+  "genuine": true
+ },
+ "TXN-J3-0004": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0017": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0006": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0016": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0046": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0007": {
+  "category": "revenue",
+  "genuine": true
+ },
+ "TXN-J3-0043": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0021": {
+  "category": "consulting",
+  "genuine": true
+ },
+ "TXN-J3-0061": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0040": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0034": {
+  "category": "insurance",
+  "genuine": true
+ },
+ "TXN-J3-0024": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0055": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0053": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0050": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0012": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0032": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0059": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0066": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0001": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J3-0022": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0019": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J3-0062": {
+  "category": "other",
+  "genuine": false
+ }
+}

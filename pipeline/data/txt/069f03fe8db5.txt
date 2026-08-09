@@ -1,4 +1,6 @@
-<!-- image -->
+[IMAGE CONTENT]
+The image is a small, simple logo consisting of a dark navy blue horizontal bar at the bottom, above which sits a semicircular arch design made of concentric nested arcs. The arcs alternate in color — the outermost and innermost arcs appear in a lighter grayish-blue or teal tone, while the middle arc is rendered in the same dark navy blue as the base bar, creating a rainbow-like layered arch or tunnel motif against a white background.
+[/IMAGE CONTENT]
 
 ops-2
 

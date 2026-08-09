@@ -90,6 +90,37 @@ def categorize(path):
                                  txns=render([r for r in rows if r["txn_id"] in missing])))
         missing = [r["txn_id"] for r in rows if r["txn_id"] not in res]
     assert not missing, f"{sc}: unclassified {missing}"
+
+    # A category a covenant formula divides by must have at least one genuine row.
+    # A true zero is possible (a borrower with no marketing spend), but a category
+    # the formula depends on coming back empty is usually one genuine row misread
+    # as a decoy — and it takes the whole borrower down (0 denominator -> inf).
+    used = set(re.findall(r"cat\('(\w+)'\)", json.dumps(d.get("covenants", {}))))
+    empty = sorted(c for c in used
+                   if not any(v.get("category") == c and v.get("genuine")
+                              for v in res.values()))
+    if empty:
+        decoys = [r for r in rows if not res.get(r["txn_id"], {}).get("genuine")]
+        second = llm(
+            PROMPT.format(company=d.get("company"),
+                          defs=json.dumps(defs, ensure_ascii=False, indent=1),
+                          txns=render(decoys))
+            + f"\n\nRECHECK: these categories are required by the borrower's covenant "
+              f"formulas but you marked EVERY matching line as a decoy: {empty}. "
+              f"A category can legitimately be empty, but re-read the lines above first. "
+              f"The spread signal cuts both ways: planted noise is recycled across "
+              f"borrowers, so spread=1 — the counterparty appears with no other account "
+              f"in the whole ledger — is positive evidence a line is genuine, not merely "
+              f"the absence of a decoy signal. Judge each line on its merits and return "
+              f"the same JSON for every line listed.")
+        # only accept promotions into the starved categories; never demote
+        for txn, v in (second or {}).items():
+            if txn in res and v.get("genuine") and v.get("category") in empty:
+                res[txn] = v
+        still = [c for c in empty
+                 if not any(v.get("category") == c and v.get("genuine") for v in res.values())]
+        print(f"  {sc}: starved categories {empty} -> still empty {still}", flush=True)
+
     (CATS / f"{sc}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     genuine = sum(1 for v in res.values() if v.get("genuine"))
     return sc, genuine, len(res)

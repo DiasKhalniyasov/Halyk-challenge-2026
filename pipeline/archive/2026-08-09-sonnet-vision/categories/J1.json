@@ -1,0 +1,254 @@
+{
+ "TXN-J1-0002": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0034": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0070": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0078": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0063": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0003": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0097": {
+  "category": "opex_q1",
+  "genuine": true
+ },
+ "TXN-J1-0016": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0093": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0092": {
+  "category": "rent",
+  "genuine": true
+ },
+ "TXN-J1-0068": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0024": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0073": {
+  "category": "revenue_q1",
+  "genuine": true
+ },
+ "TXN-J1-0040": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0044": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0027": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0057": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0045": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0032": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0047": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-J1-0075": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0030": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0095": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0100": {
+  "category": "opex_q2",
+  "genuine": true
+ },
+ "TXN-J1-0031": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0069": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0015": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0067": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0046": {
+  "category": "revenue_q2",
+  "genuine": true
+ },
+ "TXN-J1-0009": {
+  "category": "opex_q1",
+  "genuine": false
+ },
+ "TXN-J1-0099": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0019": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0026": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0043": {
+  "category": "payroll",
+  "genuine": true
+ },
+ "TXN-J1-0060": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0049": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0029": {
+  "category": "revenue_q3",
+  "genuine": true
+ },
+ "TXN-J1-0042": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0072": {
+  "category": "opex_q3",
+  "genuine": true
+ },
+ "TXN-J1-0039": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0094": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0013": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0080": {
+  "category": "other",
+  "genuine": true
+ },
+ "TXN-J1-0098": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0061": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0012": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-J1-0033": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0037": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0090": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0077": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0086": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0001": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0054": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0006": {
+  "category": "revenue_q4",
+  "genuine": true
+ },
+ "TXN-J1-0062": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0076": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0053": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0064": {
+  "category": "opex_q4",
+  "genuine": true
+ },
+ "TXN-J1-0091": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0085": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0021": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0051": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J1-0038": {
+  "category": "other",
+  "genuine": false
+ }
+}

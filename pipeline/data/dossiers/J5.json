@@ -1,0 +1,102 @@
+{
+ "company": "Altyn Copper Concentrator JSC",
+ "account_id": "ACC-7605",
+ "covenants": {
+  "6.1": {
+   "name": "Условный лимит капитальных затрат (по долговой нагрузке Группы)",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "1800000.0",
+   "applies_if": "(ext('group_borrowings_noncurrent') + ext('group_borrowings_current') + ext('group_leases_noncurrent') + ext('group_leases_current')) / (ext('group_operating_profit') + ext('group_dep_amort')) > 3.50",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "обязуется не допускать превышения Капитальными затратами за период с 2025-01-01 по 2025-12-31 суммы $1,800,000.00 в любой момент, когда Консолидированный коэффициент долговой нагрузки Группы превышает 3.50x",
+   "notes": "Springing covenant. Group leverage = consolidated Total Debt / consolidated EBITDA of the ultimate parent, Saryarka Metals Holding JSC (doc 82c3675ff933, Note 6 identifies the borrower as its subsidiary; Note 7 prints the figures). Total Debt = interest-bearing borrowings (non-current $12,307,582.98 + current $16,547,803.45) + finance lease obligations (non-current $19,699,694.24 + current $47,335,709.98) = $95,890,790.65. Group EBITDA = operating profit $6,988,910.64 + depreciation & amortisation $18,195,445.38 = $25,184,356.02. Ratio ≈ 3.81x > 3.50x, so the limit is live."
+  },
+  "6.2": {
+   "name": "Максимальное отношение капитальных затрат к EBITDA",
+   "formula": "cat('capex') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "0.70",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения отношения Капитальных затрат к EBITDA за период с 2025-01-01 по 2025-12-31 значения 0.70x ... EBITDA означает Выручку за вычетом Операционных расходов",
+   "notes": "Narrow terms: EBITDA is expressly defined as Revenue less Operating expenses only — payroll, rent, utilities, insurance, taxes and consulting are separate categories and are NOT deducted. FX per AR-2025-0104 (1 EUR = $1.14 implicit settlement rate). No final reclassifications were required (Примечание 7 of 5fe5f8c6a2fb)."
+  },
+  "6.3": {
+   "name": "Минимальная выручка за вычетом капитальных затрат",
+   "formula": "cat('revenue') - cat('capex')",
+   "compliance_op": ">=",
+   "threshold": "6000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "обязуется поддерживать Выручку за вычетом капитальных затрат на уровне не менее $6,000,000.00 за период с 2025-01-01 по 2025-12-31",
+   "notes": "Dollar-amount floor, so the metric is a sum, not a ratio. EUR amounts converted at the auditor-accepted settlement rate (1 EUR = $1.14)."
+  }
+ },
+ "category_definitions": {
+  "capex": "Amounts spent on acquisition, construction or improvement of property, plant and equipment (capitalised asset purchases, plant/line upgrades, construction works, equipment), per Art. 6.2 of the 2025 agreement.",
+  "revenue": "Inflows (positive txns) from sales of goods and services recognised in the covenant period under IFRS 15 (concentrate sales, processing/tolling fees, freight-on-sale billings).",
+  "opex": "Only lines booked as operating / maintenance expenses of the plant (routine maintenance, spares, consumables, reagents, contracted operating services). Excludes payroll, rent, utilities, insurance, taxes, consulting, marketing, interest and capex.",
+  "payroll": "Salaries, wages, bonuses and payroll-related social contributions.",
+  "rent": "Lease and rental payments for premises, land and equipment.",
+  "utilities": "Electricity, water, gas, heating and communications charges.",
+  "insurance": "Insurance premiums and deductibles.",
+  "taxes": "Taxes and mandatory budget payments.",
+  "consulting": "Professional, advisory, legal, engineering-advisory and consulting service fees.",
+  "marketing": "Advertising, brand promotion and marketing campaign expenditure."
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [],
+  "related": []
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Reclassify TXN-J5-0002 ($668,678.14) from Capital Expenditures to Marketing expenses",
+   "why_ignored": "draft superseded — interim worksheet AR-2025-1606 marked 'ПРОЕКТ … ЗАМЕНЕНА окончательным отчётом'; the final report AR-2025-0104 and the FS notes carry no reclassification forward ('Переклассификаций за ковенантный период не требовалось')",
+   "source": "e2a42bda15b1",
+   "txn_id": "TXN-J5-0002",
+   "proposed_from_cat": "capex",
+   "proposed_to_cat": "marketing"
+  },
+  {
+   "desc": "Thresholds and covenant period of the 2024 credit agreement edition",
+   "why_ignored": "stale edition — stamped 'НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ'",
+   "source": "5693ed226545",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Non-USD amounts are converted at the rate implicit in the actual settlement of the period's transactions per final report AR-2025-0104 (819fd1fdae53): 81,627.50 EUR settled by $93,055.35 → 1 EUR = $1.14.",
+  "eur_usd_examples": [
+   {
+    "eur": 81627.5,
+    "usd": 93055.35
+   }
+  ]
+ },
+ "external_values": {
+  "group_borrowings_noncurrent": 12307582.98,
+  "group_borrowings_current": 16547803.45,
+  "group_leases_noncurrent": 19699694.24,
+  "group_leases_current": 47335709.98,
+  "group_operating_profit": 6988910.64,
+  "group_dep_amort": 18195445.38,
+  "group_total_debt": 95890790.65,
+  "group_ebitda": 25184356.02
+ },
+ "need_files": [],
+ "scenario": "J5"
+}

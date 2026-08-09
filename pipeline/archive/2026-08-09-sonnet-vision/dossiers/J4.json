@@ -1,0 +1,95 @@
+{
+ "company": "Altai Metals Holding B.V.",
+ "account_id": "ACC-7604",
+ "covenants": {
+  "5.1": {
+   "name": "Springing Limitation on Transfers to Unrestricted Subsidiaries",
+   "formula": "cat('transfers_unrestricted_subsidiary')",
+   "compliance_op": "<=",
+   "threshold": "500000.0",
+   "applies_if": "(cat('debt_drawdown') - cat('debt_repayment')) / (cat('revenue_q1')+cat('revenue_q2')+cat('revenue_q3')+cat('revenue_q4') - cat('opex')) > 2.50",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "shall not ... sell, transfer, contribute or otherwise dispose of any asset constituting Collateral to any Unrestricted Subsidiary where the aggregate value of all such transfers exceeds $500,000.00 ... at any time ... when its Net Leverage Ratio exceeds 2.50x",
+   "notes": "Springing covenant: only tested when Net Leverage Ratio (Net Debt/EBITDA, same formula as 5.2) exceeds 2.50x; per KYC, Altai Ore Processing LLP is the designated Unrestricted Subsidiary (sub-account affiliate); Oskemen Rolling Mill LLP is Restricted and excluded from this metric per the Agreement's carve-out."
+  },
+  "5.2": {
+   "name": "Maximum Net Debt Leverage",
+   "formula": "(cat('debt_drawdown') - cat('debt_repayment')) / (cat('revenue_q1')+cat('revenue_q2')+cat('revenue_q3')+cat('revenue_q4') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "shall not permit its Net Leverage Ratio to exceed 3.00x ... Net Debt divided by EBITDA, where Net Debt means the aggregate principal amount of Financial Indebtedness drawn during the period less all scheduled principal repayments made in that period, and EBITDA means Revenue less Operating Expenses",
+   "notes": "EBITDA narrowly = revenue - opex only (per Agreement wording), not a broader IFRS EBITDA; opex excludes payroll/rent/utilities/insurance/taxes/consulting which are separate categories."
+  },
+  "5.3": {
+   "name": "Maximum Quarterly Revenue Concentration",
+   "formula": "max(cat('revenue_q1'), cat('revenue_q2'), cat('revenue_q3'), cat('revenue_q4')) / (cat('revenue_q1')+cat('revenue_q2')+cat('revenue_q3')+cat('revenue_q4'))",
+   "compliance_op": "<=",
+   "threshold": "0.30",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "shall not permit Revenue recognised in any single fiscal quarter ... to exceed 0.30x, expressed as a multiple of Revenue for that period taken as a whole",
+   "notes": "Sub-period test per Rule 10: revenue split into quarterly categories; metric is the ratio of the highest single quarter to full-period revenue, tested against 0.30x."
+  }
+ },
+ "category_definitions": {
+  "revenue_q1": "Borrower ledger inflows booked as Revenue with transaction date 2025-01-01 to 2025-03-31",
+  "revenue_q2": "Borrower ledger inflows booked as Revenue with transaction date 2025-04-01 to 2025-06-30",
+  "revenue_q3": "Borrower ledger inflows booked as Revenue with transaction date 2025-07-01 to 2025-09-30",
+  "revenue_q4": "Borrower ledger inflows booked as Revenue with transaction date 2025-10-01 to 2025-12-31",
+  "opex": "Borrower ledger outflows booked specifically as Operating Expenses (operating/maintenance running costs of the business) - excludes payroll, rent, utilities, insurance, taxes and consulting, each of which is its own booking category",
+  "debt_drawdown": "Borrower ledger inflows representing amounts drawn under the Facility (Financial Indebtedness) during the covenant period",
+  "debt_repayment": "Borrower ledger outflows representing scheduled principal repayments of Financial Indebtedness made during the covenant period",
+  "transfers_unrestricted_subsidiary": "Borrower ledger outflows (payments) to Altai Ore Processing LLP, the designated Unrestricted Subsidiary per the KYC dossier, representing transfer/disposal of Collateral assets to that entity (excludes payments to Oskemen Rolling Mill LLP, the Restricted Subsidiary)"
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [
+   {
+    "name": "Oskemen Rolling Mill LLP",
+    "pct": 100.0
+   },
+   {
+    "name": "Altai Ore Processing LLP",
+    "pct": 100.0
+   }
+  ],
+  "related": [
+   "Oskemen Rolling Mill LLP",
+   "Altai Ore Processing LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Reclassification of TXN-J4-0074 ($822,266.56) from Capital Expenditure to Marketing Expense",
+   "why_ignored": "draft superseded - interim fieldwork schedule (AR-2025-8509) circulated for discussion only, explicitly superseded by the final report on agreed-upon review procedures (AR-2025-0106); the final report does not carry this reclassification forward",
+   "source": "adf42e1bdbf2",
+   "txn_id": "TXN-J4-0074",
+   "proposed_from_cat": "capex",
+   "proposed_to_cat": "marketing"
+  }
+ ],
+ "fx": {
+  "rule": "Non-USD amounts are converted for covenant testing at the rate implicit in the actual settlement of the period's transactions (per final AR-2025-0106); correspondent bank charges deducted from a settlement payment are excluded from the converted amount (i.e. added back to determine the true converted USD value of the underlying EUR invoice).",
+  "eur_usd_examples": [
+   {
+    "eur": 57338.5,
+    "usd": 65365.89
+   }
+  ]
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "J4"
+}

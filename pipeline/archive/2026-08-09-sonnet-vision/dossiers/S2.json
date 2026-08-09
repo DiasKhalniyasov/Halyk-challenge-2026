@@ -1,0 +1,86 @@
+{
+ "company": "Aktobe Cement JSC",
+ "account_id": "ACC-7002",
+ "covenants": {
+  "6.1": {
+   "name": "Максимальные капитальные затраты",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "3000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать, чтобы совокупный объём расходов по статье «Капитальные затраты» за период с 2025-01-01 по 2025-12-31 превышал $3,000,000.00",
+   "notes": "Only current (2025) agreement 9d530e74281f applies; 2024 edition (0dcaec5bcb35) is stamped НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ and void. Category tracks the borrower's own 'Капитальные затраты' booking with any auditor reclassifications INTO this category counted, per the clause text. The interim draft worksheet (7a6e8d728a7f) proposed reclassifying TXN-S2-0021 ($2,440,629.82) OUT of Capex into Utilities, but this was a promezhutochnaya (interim) worksheet explicitly superseded by the final agreed-procedures report (58e2e1277a4d) and final FS notes (5db12e870ef7); neither final document carries the reclass forward, so it is quarantined and NOT applied — TXN-S2-0021 remains in Capex at its original classification."
+  },
+  "6.2": {
+   "name": "Минимальная выручка",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "5150000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "поддерживать совокупный объём таких поступлений за период с 2025-01-01 по 2025-12-31 на уровне не менее $5,150,000.00",
+   "notes": "Revenue = 'Выручка' category per audited FS with auditor reclassifications for covenant purposes. Final agreed-procedures report AR-2025-0111 (58e2e1277a4d) and final FS notes (5db12e870ef7, Прим. 9.1) conclude TXN-S2-0010 (dated 2026-01-05, goods shipped/risk transferred before year-end) is recognized on an accrual basis WITHIN the 2025 covenant period despite its posting date — this final conclusion is applied (counted in revenue_q4/period total). TXN-S2-0032 ($254,812.36, Almaty Media Partners LLP) was reviewed at creditor's request; final notes (10.1) confirm no reclassification needed — original classification stands, no adjustment made."
+  },
+  "6.3": {
+   "name": "Максимальные маркетинговые расходы",
+   "formula": "cat('marketing')",
+   "compliance_op": "<=",
+   "threshold": "400000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не вправе допускать, чтобы такие совокупные расходы за период с 2025-01-01 по 2025-12-31 превысили $400,000.00",
+   "notes": "Marketing = sums classified as 'Маркетинговые расходы' in audited FS, PLUS amounts auditor reclassified INTO this category, MINUS amounts auditor reclassified OUT of it (per clause wording), basis final only."
+  }
+ },
+ "category_definitions": {
+  "capex": "Transactions booked as 'Капитальные затраты' (Capital Expenditures) per the borrower's audited financial statements/ledger booking category, including any amount finally reclassified INTO Capex by the borrower's auditors for covenant purposes.",
+  "revenue": "Transactions booked as 'Выручка' (Revenue) per the borrower's audited financial statements, including final auditor reclassifications for covenant purposes; includes TXN-S2-0010 per final audit conclusion on period cutoff.",
+  "marketing": "Transactions booked as 'Маркетинговые расходы' (Marketing expenses) per the borrower's audited financial statements, plus amounts finally reclassified INTO this category by the independent auditor, minus amounts finally reclassified OUT of this category."
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [],
+  "related": []
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Reclassify TXN-S2-0021 ($2,440,629.82) from Капитальные затраты (Capex) to Коммунальные услуги (Utilities)",
+   "why_ignored": "Draft superseded: proposed in interim worksheet AR-2025-6533 (7a6e8d728a7f), explicitly marked 'ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ ... ЗАМЕНЕНА ОКОНЧАТЕЛЬНЫМ ОТЧЁТОМ'; final agreed-procedures report (58e2e1277a4d) and final FS notes (5db12e870ef7) do not carry this reclassification forward, so original classification (Capex) stands per report's own rule that unresolved interim items default to original classification.",
+   "source": "7a6e8d728a7f",
+   "txn_id": "TXN-S2-0021",
+   "proposed_from_cat": "capex",
+   "proposed_to_cat": "utilities"
+  },
+  {
+   "desc": "2024 credit agreement thresholds/definitions (Capex, Revenue, Marketing, covenant period 2024-01-01 to 2024-12-31)",
+   "why_ignored": "Stale/void edition stamped 'НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ', superseded by current 2025 agreement",
+   "source": "0dcaec5bcb35",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Per Treasury memo TRE-ACC-7002-2025 (dbb29514d80c): amounts in currencies other than USD are converted for covenant purposes at 1 EUR = $1.08, applied throughout the covenant period.",
+  "eur_usd_examples": [
+   {
+    "eur": 1.0,
+    "usd": 1.08
+   }
+  ]
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "S2"
+}

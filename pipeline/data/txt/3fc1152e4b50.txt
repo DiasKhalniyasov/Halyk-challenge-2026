@@ -1,0 +1,114 @@
+[IMAGE CONTENT]
+The image is a simple circular figure divided into four quadrants by a horizontal and a vertical line through the center, resembling a pie chart with equal quarters. The upper-left and upper-right quadrants... more precisely, the upper-left quadrant and the lower-left quadrant differ in shading: the top-left portion is filled with a dark teal (deep green-blue) color, the bottom-left quadrant is a lighter muted grey-green tone, while the two right-hand quadrants appear white or very light, matching the background. Thin darker outlines separate the segments, and the whole circle sits against a plain white background, giving the appearance of a minimalist logo or a diagram illustrating proportions of one quarter, one quarter, and one half.
+[/IMAGE CONTENT]
+
+[IMAGE CONTENT]
+The image is a simple logo consisting of a dark green shield outline with a white interior, containing the bold dark green letters "QGH" centered within it. The shield has a rounded top with slightly raised shoulders and tapers to a point at the bottom, and a thin inner border line follows the shield's contour just inside the outer edge.
+[/IMAGE CONTENT]
+
+## Qazaq Grain Holdings JSC
+
+Consolidated Financial Statements for the year ended 31 December 2025
+
+International Financial Reporting Standards as adopted by the Republic of Kazakhstan
+
+## Sary-Arka Assurance LLP
+
+Respublika Avenue 63, Karaganda, Kazakhstan
+
+## Independent Auditor's Report
+
+To the Shareholders of Qazaq Grain Holdings JSC:
+
+We have audited the consolidated financial statements of Qazaq Grain Holdings JSC and its subsidiaries (the 'Group'), which comprise the consolidated statement of financial position as at 31 December 2025, and the consolidated statements of profit or loss, changes in equity and cash flows for the year then ended, and notes, comprising significant accounting policies and other explanatory information. In our opinion, the accompanying consolidated financial statements present fairly, in all material respects, the consolidated financial position of the Group as at 31 December 2025, and its consolidated financial performance and cash flows for the year then ended in accordance with International Financial Reporting Standards.
+
+Sary-Arka Assurance LLP, Respublika Avenue 63, Karaganda, Kazakhstan
+
+All amounts in United States dollars unless otherwise stated
+
+## Consolidated Statement of Profit or Loss and Other Comprehensive Income
+
+for the year ended 31 December 2025
+
+|                                     | 2025          | 2024          |
+|-------------------------------------|---------------|---------------|
+| Revenue                             | $84,312,000   | $79,108,000   |
+| Cost of sales                       | ($61,204,000) | ($57,330,000) |
+| Gross profit                        | $23,108,000   | $21,778,000   |
+| Distribution and logistics expenses | ($4,218,000)  | ($3,987,000)  |
+| General and administrative expenses | ($6,104,000)  | ($5,891,000)  |
+| Other income, net                   | $312,000      | $287,000      |
+
+|                                         | 2025         | 2024         |
+|-----------------------------------------|--------------|--------------|
+| EBITDA                                  | $13,098,000  | $12,187,000  |
+| Depreciation and amortisation           | ($2,841,000) | ($2,634,000) |
+| Operating profit (EBIT)                 | $10,257,000  | $9,553,000   |
+| Finance income                          | $214,000     | $198,000     |
+| Finance costs                           | ($3,104,000) | ($2,891,000) |
+| Share of profit of associates           | $219,000     | $184,000     |
+| Profit before income tax                | $7,586,000   | $7,044,000   |
+| Income tax expense                      | ($1,517,000) | ($1,409,000) |
+| PROFIT FOR THE YEAR                     | $6,069,000   | $5,635,000   |
+| Other comprehensive income / (loss)     | $87,000      | ($43,000)    |
+| TOTAL COMPREHENSIVE INCOME FOR THE YEAR | $6,156,000   | $5,592,000   |
+
+## Consolidated Statement of Financial Position
+
+as at 31 December 2025
+
+All amounts in United States dollars unless otherwise stated
+
+|                               | 31 Dec 2025   | 31 Dec 2024   |
+|-------------------------------|---------------|---------------|
+| NON-CURRENT ASSETS            |               |               |
+| Property, plant and equipment | $18,204,000   | $16,891,000   |
+| Right-of-use assets           | $2,104,000    | $1,987,000    |
+| Intangible assets             | $312,000      | $287,000      |
+| Investments in associates     | $1,891,000    | $1,724,000    |
+| Deferred tax assets           | $412,000      | $378,000      |
+| Total non-current assets      | $22,923,000   | $21,267,000   |
+| CURRENT ASSETS                |               |               |
+| Inventories                   | $12,304,000   | $11,208,000   |
+| Trade and other receivables   | $8,104,000    | $7,891,000    |
+| Advances paid                 | $1,218,000    | $1,104,000    |
+| Cash and cash equivalents     | $4,218,000    | $3,987,000    |
+| Total current assets          | $25,844,000   | $24,190,000   |
+| TOTAL ASSETS                  | $48,767,000   | $45,457,000   |
+| EQUITY                        |               |               |
+| Share capital                 | $5,000,000    | $5,000,000    |
+
+|                                 | 31 Dec 2025   | 31 Dec 2024   |
+|---------------------------------|---------------|---------------|
+| Retained earnings               | $15,068,000   | $13,412,000   |
+| Translation and other reserves  | $1,197,000    | $1,110,000    |
+| Total equity                    | $21,265,000   | $19,522,000   |
+| NON-CURRENT LIABILITIES         |               |               |
+| Long-term borrowings            | $14,108,000   | $13,204,000   |
+| Lease liabilities (non-current) | $1,312,000    | $1,204,000    |
+| Deferred tax liabilities        | $987,000      | $912,000      |
+| Total non-current liabilities   | $16,407,000   | $15,320,000   |
+| CURRENT LIABILITIES             |               |               |
+| Short-term borrowings           | $3,204,000    | $2,891,000    |
+| Trade and other payables        | $6,104,000    | $5,891,000    |
+| Lease liabilities (current)     | $312,000      | $287,000      |
+| Advances received               | $1,104,000    | $987,000      |
+| Income tax payable              | $371,000      | $559,000      |
+| Total current liabilities       | $11,095,000   | $10,615,000   |
+| TOTAL LIABILITIES AND EQUITY    | $48,767,000   | $45,457,000   |
+
+## Note 6 - Segment Information
+
+The Group's principal operating segment is its grain origination, storage and export subsidiary, Qostanay Grain Terminal JSC ('KGE'). KGE operates elevator facilities across the Kostanay and North Kazakhstan regions with aggregate licensed storage capacity of 620,000 tonnes. Segment results are reported to the Group's chief operating decision-maker on a basis consistent with the consolidated financial statements above; the operational metrics below are provided for context and are not a substitute for the audited financial statements.
+
+| Selected KGE Operating Data            | Year ended 31 Dec 2025   |
+|----------------------------------------|--------------------------|
+| Licensed storage capacity (tonnes)     | 620,000                  |
+| Grain elevator facilities in operation | 13                       |
+| Rail loading terminals                 | 7                        |
+| Average headcount during the year      | 462                      |
+| Storage capacity utilisation           | 84%                      |
+
+Operating data are presented for the standalone subsidiary and are unaudited. The subsidiary's financial results are consolidated within the Group statements above.
+
+QAZAQ GRAIN HOLDINGS JSC · CONSOLIDATED FINANCIAL STATEMENTS · YEAR ENDED 31 DECEMBER 2025

@@ -3,208 +3,478 @@
  "contact_email": "",
  "model": "anthropic/claude-opus-5",
  "answers": {
-  "P1": {
+  "S1": {
    "6.1": {
     "status": "BREACH",
-    "actual": 0.46,
-    "evidence_txn_id": "TXN-P1-0045"
+    "actual": 2045850.83,
+    "evidence_txn_id": "TXN-S1-0015"
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 6082920.03,
+    "evidence_txn_id": "TXN-S1-0029"
+   },
+   "6.3": {
+    "status": "BREACH",
+    "actual": 307410.14,
+    "evidence_txn_id": "TXN-S1-0011"
+   }
+  },
+  "S2": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 3037885.47,
+    "evidence_txn_id": "TXN-S2-0021"
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 5216498.96,
+    "evidence_txn_id": "TXN-S2-0010"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 254812.36,
+    "evidence_txn_id": null
+   }
+  },
+  "S3": {
+   "6.1": {
+    "status": "COMPLIANT",
+    "actual": 2.81,
+    "evidence_txn_id": "TXN-S3-0004"
    },
    "6.2": {
     "status": "BREACH",
-    "actual": 6842117.53,
+    "actual": 2623107.95,
+    "evidence_txn_id": "TXN-S3-0054"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 291733.71,
+    "evidence_txn_id": null
+   }
+  },
+  "B2": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 2632543.2,
+    "evidence_txn_id": "TXN-B2-0024"
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 9712774.92,
+    "evidence_txn_id": "TXN-B2-0042"
+   },
+   "6.3": {
+    "status": "BREACH",
+    "actual": 304609.8,
+    "evidence_txn_id": "TXN-B2-0043"
+   }
+  },
+  "B3": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 307147.93,
+    "evidence_txn_id": "TXN-B3-0017"
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 0.69,
     "evidence_txn_id": null
    },
    "6.3": {
     "status": "COMPLIANT",
-    "actual": 283664.18,
+    "actual": 255845.95,
     "evidence_txn_id": null
    }
   },
-  "P2": {
-   "6.1": {
-    "status": "BREACH",
-    "actual": 1.18,
-    "evidence_txn_id": "TXN-P2-0040"
-   },
-   "6.2": {
-    "status": "BREACH",
-    "actual": 3204881.55,
-    "evidence_txn_id": "TXN-P2-0036"
-   },
-   "6.3": {
-    "status": "BREACH",
-    "actual": 0.04,
-    "evidence_txn_id": "TXN-P2-0012"
-   }
-  },
-  "P3": {
-   "6.1": {
-    "status": "BREACH",
-    "actual": 1.71,
-    "evidence_txn_id": "TXN-P3-0002"
-   },
-   "6.2": {
-    "status": "COMPLIANT",
-    "actual": 8104772.36,
-    "evidence_txn_id": "TXN-P3-0010"
-   },
-   "6.3": {
-    "status": "COMPLIANT",
-    "actual": 264117.82,
-    "evidence_txn_id": null
-   }
-  },
-  "P4": {
+  "B5": {
    "6.1": {
     "status": "COMPLIANT",
-    "actual": 0.33,
+    "actual": 2.13,
     "evidence_txn_id": null
    },
    "6.2": {
     "status": "COMPLIANT",
-    "actual": 1652704.31,
+    "actual": 11808694.99,
+    "evidence_txn_id": "TXN-B5-0040"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 304651.41,
+    "evidence_txn_id": null
+   }
+  },
+  "F1": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 2011943.61,
+    "evidence_txn_id": "TXN-F1-0016"
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 0.21,
+    "evidence_txn_id": "TXN-F1-0032"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 291228.21,
+    "evidence_txn_id": null
+   }
+  },
+  "F2": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 341794.53,
+    "evidence_txn_id": "TXN-F2-0026"
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 1046332.77,
+    "evidence_txn_id": "TXN-F2-0059"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 295835.06,
+    "evidence_txn_id": null
+   }
+  },
+  "F3": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 24679282.33,
+    "evidence_txn_id": null
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 284617.42,
+    "evidence_txn_id": "TXN-F3-0043"
+   },
+   "6.3": {
+    "status": "BREACH",
+    "actual": 293230.52,
+    "evidence_txn_id": "TXN-F3-0005"
+   }
+  },
+  "G1": {
+   "6.1": {
+    "status": "COMPLIANT",
+    "actual": 2.78,
+    "evidence_txn_id": null
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 8240517.36,
+    "evidence_txn_id": "TXN-G1-0037"
+   },
+   "6.3": {
+    "status": "BREACH",
+    "actual": 312904.17,
+    "evidence_txn_id": "TXN-G1-0048"
+   }
+  },
+  "G2": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 2409317.86,
+    "evidence_txn_id": "TXN-G2-0024"
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 9395105.87,
+    "evidence_txn_id": "TXN-G2-0046"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 268204.55,
+    "evidence_txn_id": null
+   }
+  },
+  "G3": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 2714810.4,
+    "evidence_txn_id": "TXN-G3-0001"
+   },
+   "6.2": {
+    "status": "BREACH",
+    "actual": 6942115.28,
     "evidence_txn_id": null
    },
    "6.3": {
     "status": "BREACH",
-    "actual": 0.04,
-    "evidence_txn_id": "TXN-P4-0048"
+    "actual": 261905.44,
+    "evidence_txn_id": "TXN-G3-0023"
    }
   },
-  "P5": {
+  "H1": {
    "6.1": {
     "status": "BREACH",
-    "actual": 9.45,
-    "evidence_txn_id": "TXN-P5-0013"
+    "actual": 1.23,
+    "evidence_txn_id": "TXN-H1-0011"
    },
    "6.2": {
     "status": "COMPLIANT",
-    "actual": 8214663.28,
-    "evidence_txn_id": "TXN-P5-0013"
-   },
-   "6.3": {
-    "status": "BREACH",
-    "actual": 273418.66,
-    "evidence_txn_id": "TXN-P5-0004"
-   }
-  },
-  "P6": {
-   "6.1": {
-    "status": "BREACH",
-    "actual": 0.1,
-    "evidence_txn_id": "TXN-P6-0040"
-   },
-   "6.2": {
-    "status": "COMPLIANT",
-    "actual": 3.64,
-    "evidence_txn_id": "TXN-P6-0031"
+    "actual": 9512880.44,
+    "evidence_txn_id": "TXN-H1-0041"
    },
    "6.3": {
     "status": "COMPLIANT",
-    "actual": 1482663.28,
+    "actual": 268904.55,
     "evidence_txn_id": null
    }
   },
-  "P7": {
+  "H2": {
    "6.1": {
     "status": "BREACH",
-    "actual": 0.36,
-    "evidence_txn_id": "TXN-P7-0033"
+    "actual": 487220.16,
+    "evidence_txn_id": "TXN-H2-0045"
    },
    "6.2": {
-    "status": "COMPLIANT",
-    "actual": 9146882.53,
-    "evidence_txn_id": "TXN-P7-0032"
-   },
-   "6.3": {
     "status": "BREACH",
-    "actual": 291663.82,
-    "evidence_txn_id": "TXN-P7-0035"
-   }
-  },
-  "P8": {
-   "6.1": {
-    "status": "BREACH",
-    "actual": 4221314.95,
-    "evidence_txn_id": "TXN-P8-0031"
-   },
-   "6.2": {
-    "status": "COMPLIANT",
-    "actual": 1918204.36,
-    "evidence_txn_id": null
-   },
-   "6.3": {
-    "status": "BREACH",
-    "actual": 0.04,
-    "evidence_txn_id": "TXN-P8-0016"
-   }
-  },
-  "P9": {
-   "6.1": {
-    "status": "BREACH",
-    "actual": 0.22,
-    "evidence_txn_id": "TXN-P9-0025"
-   },
-   "6.2": {
-    "status": "COMPLIANT",
-    "actual": 8442118.53,
-    "evidence_txn_id": "TXN-P9-0012"
-   },
-   "6.3": {
-    "status": "BREACH",
-    "actual": 268447.19,
-    "evidence_txn_id": "TXN-P9-0040"
-   }
-  },
-  "P10": {
-   "6.1": {
-    "status": "COMPLIANT",
-    "actual": 0.24,
-    "evidence_txn_id": "TXN-P10-0017"
-   },
-   "6.2": {
-    "status": "COMPLIANT",
-    "actual": 6000763.63,
-    "evidence_txn_id": "TXN-P10-0055"
-   },
-   "6.3": {
-    "status": "COMPLIANT",
-    "actual": 0.04,
-    "evidence_txn_id": "TXN-P10-0055"
-   }
-  },
-  "B1": {
-   "6.1": {
-    "status": "BREACH",
-    "actual": 1.68,
-    "evidence_txn_id": "TXN-B1-0020"
-   },
-   "6.2": {
-    "status": "COMPLIANT",
-    "actual": 1284663.42,
+    "actual": 8604120.37,
     "evidence_txn_id": null
    },
    "6.3": {
     "status": "COMPLIANT",
-    "actual": 307018.08,
+    "actual": 1642880.53,
     "evidence_txn_id": null
    }
   },
-  "B4": {
+  "H3": {
    "6.1": {
     "status": "BREACH",
-    "actual": 3084375.68,
-    "evidence_txn_id": "TXN-B4-0026"
+    "actual": 1.41,
+    "evidence_txn_id": "TXN-H3-0032"
    },
    "6.2": {
     "status": "COMPLIANT",
-    "actual": 1527726.21,
-    "evidence_txn_id": null
+    "actual": 1203558.41,
+    "evidence_txn_id": "TXN-H3-0045"
    },
    "6.3": {
     "status": "COMPLIANT",
-    "actual": 303949.09,
+    "actual": 271455.29,
     "evidence_txn_id": null
+   }
+  },
+  "H4": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 3.13,
+    "evidence_txn_id": "TXN-H4-0021"
+   },
+   "6.2": {
+    "status": "BREACH",
+    "actual": 7204918.55,
+    "evidence_txn_id": null
+   },
+   "6.3": {
+    "status": "BREACH",
+    "actual": 264770.42,
+    "evidence_txn_id": "TXN-H4-0028"
+   }
+  },
+  "H5": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 765441.53,
+    "evidence_txn_id": null
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 2.36,
+    "evidence_txn_id": "TXN-H5-0061"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 258905.33,
+    "evidence_txn_id": null
+   }
+  },
+  "J1": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 366555.5,
+    "evidence_txn_id": "TXN-J1-0072"
+   },
+   "6.2": {
+    "status": "BREACH",
+    "actual": 0.18,
+    "evidence_txn_id": "TXN-J1-0047"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 1727440.64,
+    "evidence_txn_id": "TXN-J1-0006"
+   }
+  },
+  "J2": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 3.3,
+    "evidence_txn_id": "TXN-J2-0039"
+   },
+   "6.2": {
+    "status": "BREACH",
+    "actual": 1.22,
+    "evidence_txn_id": "TXN-J2-0039"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 0.28,
+    "evidence_txn_id": null
+   }
+  },
+  "J3": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 3.03,
+    "evidence_txn_id": "TXN-J3-0030"
+   },
+   "6.2": {
+    "status": "BREACH",
+    "actual": 0.23,
+    "evidence_txn_id": "TXN-J3-0021"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 618641.29,
+    "evidence_txn_id": null
+   }
+  },
+  "J4": {
+   "5.1": {
+    "status": "BREACH",
+    "actual": 822266.56,
+    "evidence_txn_id": "TXN-J4-0074"
+   },
+   "5.2": {
+    "status": "COMPLIANT",
+    "actual": 2.68,
+    "evidence_txn_id": "TXN-J4-0067"
+   },
+   "5.3": {
+    "status": "BREACH",
+    "actual": 0.31,
+    "evidence_txn_id": "TXN-J4-0051"
+   }
+  },
+  "J5": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 2143796.59,
+    "evidence_txn_id": "TXN-J5-0014"
+   },
+   "6.2": {
+    "status": "BREACH",
+    "actual": 0.77,
+    "evidence_txn_id": "TXN-J5-0014"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 7386887.3,
+    "evidence_txn_id": "TXN-J5-0023"
+   }
+  },
+  "J6": {
+   "6.1": {
+    "status": "BREACH",
+    "actual": 29501777.94,
+    "evidence_txn_id": null
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 3106656.6,
+    "evidence_txn_id": "TXN-J6-0028"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 0.05,
+    "evidence_txn_id": null
+   }
+  },
+  "KC": {
+   "6.1": {
+    "status": "COMPLIANT",
+    "actual": 1.46,
+    "evidence_txn_id": null
+   },
+   "6.2": {
+    "status": "BREACH",
+    "actual": 0.82,
+    "evidence_txn_id": "TXN-KC-MKT-05"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 18475130.37,
+    "evidence_txn_id": null
+   }
+  },
+  "X1": {
+   "6.1": {
+    "status": "COMPLIANT",
+    "actual": 411236.09,
+    "evidence_txn_id": null
+   },
+   "6.2": {
+    "status": "BREACH",
+    "actual": 3237455.82,
+    "evidence_txn_id": "TXN-X1-0090"
+   },
+   "6.3": {
+    "status": "COMPLIANT",
+    "actual": 641882.35,
+    "evidence_txn_id": null
+   },
+   "6.4": {
+    "status": "BREACH",
+    "actual": 0.34,
+    "evidence_txn_id": "TXN-X1-0037"
+   }
+  },
+  "X2": {
+   "6.1": {
+    "status": "COMPLIANT",
+    "actual": 22048853.45,
+    "evidence_txn_id": null
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 2.49,
+    "evidence_txn_id": null
+   },
+   "6.3": {
+    "status": "BREACH",
+    "actual": 916721.04,
+    "evidence_txn_id": "TXN-X2-0038"
+   },
+   "6.4": {
+    "status": "BREACH",
+    "actual": 5103929.63,
+    "evidence_txn_id": "TXN-X2-0052"
+   }
+  },
+  "X3": {
+   "6.1": {
+    "status": "COMPLIANT",
+    "actual": 487332.19,
+    "evidence_txn_id": null
+   },
+   "6.2": {
+    "status": "COMPLIANT",
+    "actual": 2.42,
+    "evidence_txn_id": null
+   },
+   "6.3": {
+    "status": "BREACH",
+    "actual": 2.89,
+    "evidence_txn_id": "TXN-X3-0040"
+   },
+   "6.4": {
+    "status": "BREACH",
+    "actual": 918447.23,
+    "evidence_txn_id": "TXN-X3-0034"
    }
   }
  }

@@ -19,6 +19,7 @@ Trajectories: data/trajectories/s4agent-<sc>-<cl>-<ts>.jsonl
 import _env  # noqa: F401
 import concurrent.futures
 import json
+import math
 import os
 import pathlib
 import subprocess
@@ -218,6 +219,11 @@ def validate_answer(ans, gates, txn_ids: set) -> list[str]:
         errs.append(f"bad status {ans.get('status')!r}")
     if not isinstance(ans.get("actual"), (int, float)):
         errs.append("actual not numeric")
+    elif not math.isfinite(ans["actual"]):
+        # inf/nan means a zero denominator upstream (usually a category with no
+        # genuine rows); it also serialises as invalid JSON
+        errs.append(f"actual is not finite ({ans['actual']}) — a denominator is "
+                    f"zero; recheck which ledger rows feed it")
     ev = ans.get("evidence_txn_id")
     if ev is not None and ev not in txn_ids:
         errs.append(f"evidence {ev!r} not a ledger txn id")

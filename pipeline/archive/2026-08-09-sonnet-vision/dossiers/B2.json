@@ -1,0 +1,118 @@
+{
+ "company": "Mangystau Industrial JSC",
+ "account_id": "ACC-7202",
+ "covenants": {
+  "6.1": {
+   "name": "Условный лимit капитальных затрат (springing capex cap)",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": 2500000.0,
+   "applies_if": "(cat('debt_drawdown') / (cat('revenue') - cat('opex'))) > 3.00",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Если ... Коэффициент долговой нагрузки Заёмщика ... превышает 3.00x, то ... не допускать превышения совокупными Капитальными затратами за период величины $2,500,000.00.",
+   "notes": "Springing covenant: capex cap only tested if Debt/EBITDA > 3.00x. EBITDA derived narrowly as revenue - opex per rule 7 (no other literal deductions named in the referenced Пункт 5.1, which is missing from the document). Debt = cat('debt_drawdown'), the borrower's own ledger-booked loan/debt drawdown lines (no printed external debt balance was found in any document, so per rule 6 the ratio is derived from ledger categories rather than invented). Metric reported (formula) is the named subject of the obligation: total Capex, a dollar cap, per METRIC FORM rule."
+  },
+  "6.2": {
+   "name": "Минимальная выручка по категории",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": 8500000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные поступления по статье «Выручка» за период ... составляли не менее $8,500,000.00 ... сумма, переквалифицированная аудиторами Заёмщика в иную категорию, из расчёта исключается.",
+   "notes": "Only amounts booked to 'Выручка' in the audited FS count; any auditor reclass out of revenue is excluded automatically since cat('revenue') is computed post-adjustment. No revenue reclass was found in the final audit notes (009... not applicable here; relevant final doc is 957becbbee24) — only EBITDA add-back disclosures were made, not revenue reclasses."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": 225000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать, чтобы совокупный объём платежей в пользу связанных сторон за период ... превышал $225,000.00. Связанные стороны определяются в соответствии с МСФО (IAS) 24 и сведениями, раскрытыми в досье «Знай своего клиента» (KYC).",
+   "notes": "Related parties fixed solely by the KYC ownership table (threshold 25.0% voting rights) — Beineu Holdings LLP (41.8%) qualifies; Mangystau Utilities LLP (24.3%) does NOT meet the 25.0% threshold and is excluded despite being close; Ural Turbine Works LLP (9.2%) excluded. Sub-account ACC-7202-0N affiliate payments, if any, count as related-party payments per rule 5."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger lines booked under the 'Выручка' (Revenue) statement category — sales/operating inflows recognized under IFRS 15, per Note 3 and covenant 6.2.",
+  "opex": "Ledger lines booked strictly as operating/maintenance expense (NOT payroll, rent, utilities, insurance, taxes, or consulting, which are their own categories), used narrowly to compute EBITDA = revenue - opex per rule 7.",
+  "capex": "Ledger lines booked as capital expenditure / acquisition of property, plant, equipment and other non-current assets, per Article 13 (Капитальные вложения) of the credit agreement.",
+  "debt_drawdown": "Ledger lines representing loan/debt principal drawdowns or borrowings recorded on the borrower's own ledger (ACC-7202), used to compute the Debt/EBITDA ratio referenced (but not separately defined) in Пункт 6.1 / missing Пункт 5.1."
+ },
+ "related_parties": {
+  "threshold_pct": 25.0,
+  "table": [
+   {
+    "name": "Beineu Holdings LLP",
+    "pct": 41.8
+   },
+   {
+    "name": "Mangystau Utilities LLP",
+    "pct": 24.3
+   },
+   {
+    "name": "Ural Turbine Works LLP",
+    "pct": 9.2
+   }
+  ],
+  "related": [
+   "Beineu Holdings LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "exclude",
+   "match": {
+    "counterparty": "Caspian Emergency Works LLP",
+    "amount": 984918.94
+   },
+   "from_cats": [
+    "opex"
+   ],
+   "reason": "One-off flood remediation cost at production site, disclosed in final audit Note 8 (Дополнение о соблюдении ковенантов) as an EBITDA add-back; meets the >=$750,000 one-off threshold, so it is excluded from opex when computing EBITDA.",
+   "source": "957becbbee24"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "2025 external audit planning memo (fee $96,412.85, document request checklist) contains no figures or reclassifications and is a working draft, not a final report.",
+   "why_ignored": "draft/planning document superseded by final signed audit (957becbbee24); contains no reclass proposals to carry forward",
+   "source": "8cf955b4c21a",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "2024 external audit planning memo, prior-year working draft with no figures.",
+   "why_ignored": "stale prior-year draft, out of covenant period and superseded",
+   "source": "ad23b7760a2c",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "$587,342.16 insurance-deductible one-off item disclosed in final audit Note 8 as a candidate EBITDA add-back.",
+   "why_ignored": "Below the $750,000 one-off materiality threshold set by the same final audit note, so it does not qualify as an add-back per the note's own rule (not a draft issue, but explicitly excluded by the applicable final threshold).",
+   "source": "957becbbee24",
+   "txn_id": "",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "opex"
+  }
+ ],
+ "fx": {
+  "rule": "Per Note 5 (Пересчёт операций в иностранной валюте): EUR-denominated transactions are translated to USD using the National Bank of Kazakhstan exchange rate prevailing on the transaction date; no fixed rate table or example conversions were printed in any provided document.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "B2"
+}

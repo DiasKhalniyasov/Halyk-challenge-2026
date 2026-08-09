@@ -1,0 +1,95 @@
+{
+ "company": "Taldykorgan Power JSC",
+ "account_id": "ACC-7504",
+ "covenants": {
+  "6.1": {
+   "name": "Максимальный коэффициент долговой нагрузки (Debt/EBITDA)",
+   "formula": "cat('debt_drawdown') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Заёмщик ... обязуется не допускать превышения Коэффициентом долговой нагрузки величины 3.00x ... отношение совокупного долга (привлечённые в течение периода Поступления от финансирования) к показателю EBITDA (Выручка за вычетом Операционных расходов, увеличенному на любые разовые статьи, добавленные аудиторами...)",
+   "notes": "EBITDA is narrowly Revenue minus Operating expenses only (rule 7). No printed one-off add-back items exist in the final audit report/notes, so no add-back applied (rule 9). Debt = 'Поступления от финансирования' booked during the period, including TXN-H4-0021 at its audit-confirmed amount (see adjustments)."
+  },
+  "6.2": {
+   "name": "Минимальная выручка",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "7600000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Taldykorgan Power JSC обязуется поддерживать совокупный объём таких поступлений за период с 2025-01-01 по 2025-12-31 на уровне не менее $7,600,000.00.",
+   "notes": "Revenue = amounts booked to 'Выручка' per audited FS, with reclassifications made by the Borrower's auditors for covenant purposes carried through the FINAL report only. The draft AR-2025-1476 proposal to reclassify TXN-H4-0021 into Revenue is superseded/quarantined; the final report AR-2025-0113 and final notes only confirm the txn's amount, without reclassifying its category (it remains debt_drawdown)."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "200000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный размер Ограниченных платежей, совершённых Taldykorgan Power JSC в пользу любой связанной стороны в период с 2025-01-01 по 2025-12-31, не превышал $200,000.00. Контрагент признаётся связанной стороной, если он идентифицирован в качестве таковой в досье «Знай своего клиента» (KYC) Заёмщика; назначение платежа ... значения не имеет.",
+   "notes": "Related-party status is determined solely by the KYC ownership table using its own threshold ('не менее одной пятой голосующих прав' = >=20%). Payment description in the ledger is irrelevant per the clause. Only Zhetysu Capital LLP (33.4%) meets the >=20% threshold; KEGOC National Grid JSC (5.1%) and Taldykorgan Plant Services LLP (18.9%) do not qualify."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger lines booked under the 'Выручка' account per the audited FS/notes, as carried forward by the FINAL audit report (AR-2025-0113) and final Примечания к финансовой отчётности only; draft reclassifications are excluded.",
+  "opex": "Ledger lines booked strictly as 'Операционные расходы' (operating/maintenance expenses) — excludes payroll, rent, utilities, insurance, taxes and consulting, which are their own distinct categories not named by the EBITDA clause.",
+  "debt_drawdown": "Ledger lines booked as 'Поступления от финансирования' (loan/financing drawdowns) received during the covenant period, including TXN-H4-0021 at its audit-confirmed amount."
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "KEGOC National Grid JSC",
+    "pct": 5.1
+   },
+   {
+    "name": "Taldykorgan Plant Services LLP",
+    "pct": 18.9
+   },
+   {
+    "name": "Zhetysu Capital LLP",
+    "pct": 33.4
+   }
+  ],
+  "related": [
+   "Zhetysu Capital LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "set_amount",
+   "txn_id": "TXN-H4-0021",
+   "amount": 3406215.88,
+   "source": "aff34c9... Отчёт о выполнении согласованных процедур AR-2025-0113 (aff306acae4c); confirmed also in Примечания к финансовой отчётности (de028cc6f42b) Примечание 8.1"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Proposed reclassification of TXN-H4-0021 (Eurasian Development Bank, $3,406,215.88) from 'Поступления от финансирования' (debt_drawdown) to 'Выручка' (revenue)",
+   "why_ignored": "draft superseded / interim worksheet (AR-2025-1476, marked 'ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ ... ЗАМЕНЕНА ОКОНЧАТЕЛЬНЫМ ОТЧЁТОМ'); final report AR-2025-0113 and final notes only confirm the amount, they do not carry forward the reclassification to revenue",
+   "source": "8640f7248222",
+   "txn_id": "TXN-H4-0021",
+   "proposed_from_cat": "debt_drawdown",
+   "proposed_to_cat": "revenue"
+  }
+ ],
+ "fx": {
+  "rule": "Amounts recorded in EUR should be converted to USD at the National Bank of Kazakhstan exchange rate in effect on the transaction date (per Договор Статья 1/25.6, courses published by НБ РК on the date of settlement); no specific EUR/USD example rate was printed in the documents provided for this borrower.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "H4"
+}

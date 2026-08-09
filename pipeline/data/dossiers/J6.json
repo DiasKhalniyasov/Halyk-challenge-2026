@@ -1,0 +1,92 @@
+{
+ "company": "Zhaik Pipeline Services JSC",
+ "account_id": "ACC-7606",
+ "covenants": {
+  "6.1": {
+   "name": "Лимит капитальных затрат Группы за пределами Заёмщика",
+   "formula": "abs(ext('group_consolidated_capex') - cat('capex'))",
+   "compliance_op": "<=",
+   "threshold": "20000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения Капитальными затратами Группы за пределами Заёмщика ... суммы $20,000,000.00 ... совокупные Капитальные затраты Группы за период, определяемые по аудированной консолидированной отчётности конечной материнской компании Заёмщика, за вычетом Капитальных затрат самого Заёмщика",
+   "notes": "Group capex taken from the audited consolidated FS of the ultimate parent, Zhaik Infrastructure Holding JSC (doc 21a85b4e039c), Note 7 PPE movement: NBV opening $198,135,724.83, depreciation charge $22,769,549.53, NBV closing $207,419,710.88, no disposals during the year => additions (capex) = 207,419,710.88 − 198,135,724.83 + 22,769,549.53 = $32,053,535.58. Borrower's own capex is the ledger 'capex' category."
+  },
+  "6.2": {
+   "name": "Минимальная квартальная выручка",
+   "formula": "min(cat('revenue_q1'), cat('revenue_q2'), cat('revenue_q3'), cat('revenue_q4'))",
+   "compliance_op": ">=",
+   "threshold": "3000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать снижения Выручки за любой финансовый квартал, оканчивающийся в период с 2025-01-01 по 2025-12-31, ниже $3,000,000.00",
+   "notes": "Quarterly test — revenue is split into four quarter categories so each quarter is measured separately; annual outperformance does not cure a single-quarter breach. EUR amounts converted at 1 EUR = $1.14 per final report AR-2025-0112."
+  },
+  "6.3": {
+   "name": "Maximum Aggregate Financing and Occupancy Charges",
+   "formula": "(cat('interest_expense') + cat('rent')) / ext('group_consolidated_capex')",
+   "compliance_op": "<=",
+   "threshold": "0.05",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения Совокупными расходами на финансирование и содержание помещений ... Разрешённой величины ... Разрешённая величина означает 5 процентов Консолидированных капитальных затрат Группы за тот же период по данным последнего годового отчёта Группы",
+   "notes": "Metric is the ratio of (interest expense on financial indebtedness + rent payments for premises occupied by the Borrower) to Group consolidated capital expenditure. No fixed dollar cap applies. Denominator from the parent's consolidated FS (Zhaik Infrastructure Holding JSC, doc 21a85b4e039c), not the Borrower's own capex."
+  }
+ },
+ "category_definitions": {
+  "capex": "Borrower ledger lines booked as capital expenditure — purchases/construction/upgrade of property, plant and equipment and other non-current assets capitalised under IAS 16/38.",
+  "revenue_q1": "Positive inflow lines booked as revenue from the Borrower's ordinary pipeline services activity, recognised with a transaction date from 2025-01-01 to 2025-03-31.",
+  "revenue_q2": "Positive inflow lines booked as revenue from the Borrower's ordinary pipeline services activity, recognised with a transaction date from 2025-04-01 to 2025-06-30.",
+  "revenue_q3": "Positive inflow lines booked as revenue from the Borrower's ordinary pipeline services activity, recognised with a transaction date from 2025-07-01 to 2025-09-30.",
+  "revenue_q4": "Positive inflow lines booked as revenue from the Borrower's ordinary pipeline services activity, recognised with a transaction date from 2025-10-01 to 2025-12-31.",
+  "interest_expense": "Lines booked as interest / finance charges on financial indebtedness (loan interest, commitment and default interest, bridge financing fees characterised as interest).",
+  "rent": "Lines booked as rent / lease payments for premises occupied by the Borrower (office, depot, warehouse rent), excluding utilities and maintenance."
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [],
+  "related": []
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Proposed reclassification of TXN-J6-0002 ($1,128,378.65) from Interest expense to Capital expenditure",
+   "why_ignored": "draft superseded — interim classification worksheet AR-2025-3532 marked ПРОЕКТ / ЗАМЕНЕНА окончательным отчётом; the final report AR-2025-0112 and the FS notes (fa2141932638) state that no reclassifications were required for the covenant period",
+   "source": "23e04cb90259",
+   "txn_id": "TXN-J6-0002",
+   "proposed_from_cat": "interest_expense",
+   "proposed_to_cat": "capex"
+  },
+  {
+   "desc": "Covenant thresholds and covenant period from the 2024 edition of the credit agreement",
+   "why_ignored": "stale edition — stamped НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ; only the current 2025 agreement (56dff0aa7214) applies",
+   "source": "21bae98494e0",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Non-USD amounts converted for covenant testing at the fixed rate set out in final report AR-2025-0112: 1 EUR = $1.14, applied throughout the covenant period.",
+  "eur_usd_examples": [
+   {
+    "eur": 100000.0,
+    "usd": 114000.0
+   }
+  ]
+ },
+ "external_values": {
+  "group_consolidated_capex": 32053535.58
+ },
+ "need_files": [],
+ "scenario": "J6"
+}

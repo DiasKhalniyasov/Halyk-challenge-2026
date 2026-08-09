@@ -1,0 +1,92 @@
+{
+ "company": "Taraz Trade Finance JSC",
+ "account_id": "ACC-7403",
+ "covenants": {
+  "6.1": {
+   "name": "Лимит общей разрешённой долговой корзины",
+   "formula": "cat('debt_drawdown') + ext('overdraft_facility')",
+   "compliance_op": "<=",
+   "threshold": "2500000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "обязуется не допускать превышения совокупной суммой основного долга, привлечённого в рамках Общей разрешённой долговой корзины ... величины $2,500,000.00 в любой момент времени ... суммируются все процентные заимствования - как отражённые в бухгалтерской книге, так и раскрытые иным образом (включая любой овердрафт...)",
+   "notes": "Aggregate of all interest-bearing borrowings booked in the ledger PLUS off-ledger disclosed facilities. Note 8.1 of the FINAL FS notes (c13c2f8c5515) discloses an approved overdraft facility of $312,480.55 which is expressly NOT booked as a ledger transaction, so it is added via ext()."
+  },
+  "6.2": {
+   "name": "Минимальная выручка по категории",
+   "formula": "cat('revenue_q1') + cat('revenue_q2') + cat('revenue_q3') + cat('revenue_q4')",
+   "compliance_op": ">=",
+   "threshold": "7300000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Совокупный объём поступлений Заёмщика ... по статье «Выручка» за период с 2025-01-01 по 2025-12-31 должен быть не ниже $7,300,000.00",
+   "notes": "Revenue category is split into quarterly sub-categories (revenue_q1..revenue_q4) so every txn is assigned to the quarter of its date; the covenant metric is the period total, written as the sum of the four quarter categories (the unsplit 'revenue' category no longer exists). Only inflows booked as Выручка count, per the audited FS and auditor disclosures (c13c2f8c5515)."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "255000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не вправе совершать Ограниченные платежи в пользу связанных сторон на совокупную сумму свыше $255,000.00 ... независимо от их описания в учёте",
+   "notes": "Related parties are determined SOLELY by the KYC dossier (f1eaee11a42c) ownership table at its own 30.0% threshold — only \"Taraz Holding Advisers\" LLP qualifies (44.2%). Zhambyl Commodities JSC (29.6%) and Eurasian Development Bank (7.3%) are below the threshold and are NOT related parties, regardless of payment descriptions. Payments from ACC-7403 to affiliate sub-accounts (ACC-7403-0N) count only if the affiliate is a listed related party. Only outgoing (negative) txns count, absolute value."
+  }
+ },
+ "category_definitions": {
+  "debt_drawdown": "Inflows booked as proceeds of interest-bearing borrowings — loan/credit-line drawdowns, promissory-note and short-term credit facility proceeds, overdraft usage recorded in the ledger for ACC-7403 in 2025 (principal only; excludes trade payables and interest payments).",
+  "revenue_q1": "Positive inflows booked as Выручка (revenue from ordinary trade-finance/commercial operations) with transaction date between 2025-01-01 and 2025-03-31.",
+  "revenue_q2": "Positive inflows booked as Выручка with transaction date between 2025-04-01 and 2025-06-30.",
+  "revenue_q3": "Positive inflows booked as Выручка with transaction date between 2025-07-01 and 2025-09-30.",
+  "revenue_q4": "Positive inflows booked as Выручка with transaction date between 2025-10-01 and 2025-12-31."
+ },
+ "related_parties": {
+  "threshold_pct": 30.0,
+  "table": [
+   {
+    "name": "\"Taraz Holding Advisers\" LLP",
+    "pct": 44.2
+   },
+   {
+    "name": "Eurasian Development Bank",
+    "pct": 7.3
+   },
+   {
+    "name": "Zhambyl Commodities JSC",
+    "pct": 29.6
+   }
+  ],
+  "related": [
+   "\"Taraz Holding Advisers\" LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "2024 edition of the credit agreement (covenant period 2024-01-01..2024-12-31 and its thresholds) — not used for any covenant.",
+   "why_ignored": "stale edition",
+   "source": "eb15bb0eabef",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated transactions are translated to USD at the National Bank of Kazakhstan exchange rate in effect on the transaction settlement date (FS Note 5, c13c2f8c5515); FX differences go to profit or loss and do not change the booked category.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "overdraft_facility": 312480.55
+ },
+ "need_files": [],
+ "scenario": "G3"
+}

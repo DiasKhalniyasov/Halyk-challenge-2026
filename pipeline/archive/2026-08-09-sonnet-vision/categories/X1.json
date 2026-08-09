@@ -1,0 +1,250 @@
+{
+ "TXN-X1-0065": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0051": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0010": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0013": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0028": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0087": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0014": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0060": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0044": {
+  "category": "marketing",
+  "genuine": true
+ },
+ "TXN-X1-0007": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0085": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0019": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0075": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0074": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0071": {
+  "category": "revenue_q1",
+  "genuine": true
+ },
+ "TXN-X1-0002": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0040": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0011": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0077": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0043": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0084": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0061": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0055": {
+  "category": "consulting",
+  "genuine": true
+ },
+ "TXN-X1-0041": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0054": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0012": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-X1-0004": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0027": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0081": {
+  "category": "consulting",
+  "genuine": true
+ },
+ "TXN-X1-0034": {
+  "category": "revenue_q2",
+  "genuine": true
+ },
+ "TXN-X1-0029": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0082": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0086": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0037": {
+  "category": "consulting",
+  "genuine": true
+ },
+ "TXN-X1-0062": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0057": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0015": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0079": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0032": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0003": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0067": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-X1-0073": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0058": {
+  "category": "revenue_q3",
+  "genuine": true
+ },
+ "TXN-X1-0036": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0053": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0072": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0031": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0042": {
+  "category": "consulting",
+  "genuine": true
+ },
+ "TXN-X1-0006": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0066": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0069": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0024": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0050": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0088": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0022": {
+  "category": "revenue_q4",
+  "genuine": true
+ },
+ "TXN-X1-0033": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0049": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0047": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0048": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0063": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-X1-0090": {
+  "category": "other",
+  "genuine": true
+ },
+ "TXN-X1-0021": {
+  "category": "other",
+  "genuine": false
+ }
+}

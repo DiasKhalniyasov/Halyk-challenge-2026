@@ -1,0 +1,124 @@
+[IMAGE CONTENT]
+The image is a small, simple logo consisting of two concentric arches or semicircular bands rendered in muted purple-gray tones, positioned above a horizontal dark purple bar that spans the width of the image. The outer arch is a lighter grayish-purple, while the inner arch is a slightly darker shade, creating a rainbow-like or gateway-like shape against a white background. There is no legible text in the image.
+[/IMAGE CONTENT]
+
+[IMAGE CONTENT]
+This is a small square icon with rounded corners filled with a deep purple (aubergine) background. Centered on it is a white chevron shape pointing upward, resembling an upward-facing arrow or caret, drawn as a thick angular line forming an inverted "V". There is no text in the image.
+[/IMAGE CONTENT]
+
+## Saryarka Metals Holding JSC
+
+Consolidated Financial Statements for the year ended 31 December 2025
+
+International Financial Reporting Standards as adopted by the Republic of Kazakhstan
+
+## Meridian Audit Kazakhstan LLP
+
+Satpayev Street 29, Almaty, Kazakhstan
+
+## Independent Auditor's Report
+
+To the Shareholders of Saryarka Metals Holding JSC:
+
+We have audited the consolidated financial statements of Saryarka Metals Holding JSC and its subsidiaries, which comprise the consolidated statement of financial position as at 31 December 2025, and the consolidated statement of profit or loss and other comprehensive income for the year then ended. In our opinion, the accompanying consolidated financial statements present fairly, in all material respects, the consolidated financial position of the Group as at 31 December 2025 in accordance with International Financial Reporting Standards.
+
+Meridian Audit Kazakhstan LLP, Satpayev Street 29, Almaty, Kazakhstan
+
+All amounts in thousands of United States dollars unless otherwise stated
+
+## Consolidated Statement of Profit or Loss and Other Comprehensive Income
+
+for the year ended 31 December 2025
+
+|                                     | 2025          | 2024          |
+|-------------------------------------|---------------|---------------|
+| Revenue                             | $104,880,000  | $97,412,000   |
+| Cost of sales                       | ($74,210,000) | ($69,118,000) |
+| Gross profit                        | $30,670,000   | $28,294,000   |
+| Distribution and logistics expenses | ($3,140,000)  | ($2,918,000)  |
+| General and administrative expenses | ($2,751,000)  | ($2,549,000)  |
+| Other income, net                   | $405,000      | $372,000      |
+| Depreciation and amortisation       | ($18,195,000) | ($16,958,000) |
+
+|                                         | 2025         | 2024         |
+|-----------------------------------------|--------------|--------------|
+| Operating profit (EBIT)                 | $6,989,000   | $6,241,000   |
+| Finance income                          | $268,000     | $241,000     |
+| Finance costs                           | ($5,912,000) | ($5,488,000) |
+| Share of profit of associates           | $341,000     | $308,000     |
+| Profit before income tax                | $1,686,000   | $1,302,000   |
+| Income tax expense                      | ($354,000)   | ($273,000)   |
+| PROFIT FOR THE YEAR                     | $1,332,000   | $1,029,000   |
+| Other comprehensive income / (loss)     | ($118,000)   | $204,000     |
+| TOTAL COMPREHENSIVE INCOME FOR THE YEAR | $1,214,000   | $1,233,000   |
+
+## Consolidated Statement of Financial Position
+
+as at 31 December 2025
+
+All amounts in thousands of United States dollars unless otherwise stated
+
+|                               | 2025         | 2024         |
+|-------------------------------|--------------|--------------|
+| NON-CURRENT ASSETS            |              |              |
+| Property, plant and equipment | $168,420,000 | $161,905,000 |
+| Right-of-use assets           | $9,842,000   | $8,914,000   |
+| Intangible assets             | $3,104,000   | $2,890,000   |
+| Investments in associates     | $4,218,000   | $3,877,000   |
+| Deferred tax assets           | $1,455,000   | $1,302,000   |
+| Total non-current assets      | $187,039,000 | $178,888,000 |
+| CURRENT ASSETS                |              |              |
+| Inventories                   | $21,340,000  | $19,884,000  |
+| Trade and other receivables   | $14,905,000  | $13,712,000  |
+| Prepayments                   | $2,118,000   | $1,944,000   |
+| Cash and cash equivalents     | $9,236,000   | $8,357,000   |
+| Total current assets          | $47,599,000  | $43,897,000  |
+| TOTAL ASSETS                  | $234,638,000 | $222,785,000 |
+| EQUITY                        |              |              |
+| Share capital                 | $42,000,000  | $42,000,000  |
+| Retained earnings             | $38,905,000  | $37,428,000  |
+| Other reserves                | $2,140,000   | $2,258,000   |
+
+|                                 | 2025         | 2024         |
+|---------------------------------|--------------|--------------|
+| Total equity                    | $83,045,000  | $81,686,000  |
+| NON-CURRENT LIABILITIES         |              |              |
+| Long-term borrowings            | $12,308,000  | $11,385,000  |
+| Lease liabilities (non-current) | $19,700,000  | $18,183,000  |
+| Deferred tax liabilities        | $3,908,000   | $3,614,000   |
+| Total non-current liabilities   | $35,916,000  | $33,182,000  |
+| CURRENT LIABILITIES             |              |              |
+| Short-term borrowings           | $16,548,000  | $15,357,000  |
+| Lease liabilities (current)     | $47,336,000  | $43,833,000  |
+| Trade and other payables        | $44,908,000  | $41,905,000  |
+| Current tax payable             | $1,905,000   | $1,742,000   |
+| Provisions                      | $4,980,000   | $5,080,000   |
+| Total current liabilities       | $115,677,000 | $107,917,000 |
+| TOTAL EQUITY AND LIABILITIES    | $234,638,000 | $222,785,000 |
+
+## Note 6 - Segment Information
+
+The Group's principal metallurgical operating segment is its copper concentration subsidiary, Altyn Copper Concentrator JSC, which operates the Group's flotation and concentrate handling assets in central Kazakhstan.
+
+| Selected Operating Data                             | Year ended 31 Dec 2025   |
+|-----------------------------------------------------|--------------------------|
+| Licensed concentrator throughput (tonnes per annum) | 1,850,000                |
+| Flotation lines in operation                        | 4                        |
+| Rail loading terminals                              | 3                        |
+| Average headcount during the year                   | 612                      |
+| Concentrator capacity utilisation                   | 84%                      |
+
+Operating data are presented for the standalone subsidiary and are unaudited. The subsidiary's financial results are consolidated in full within these financial statements.
+
+## Note 7 Selected Financial Information
+
+The following selected figures are presented for informational purposes and are not otherwise reflected as separate line items in the consolidated statements above SARYARKA METALS HOLDING JSC · CONSOLIDATED FINANCIAL STATEMENTS · YEAR ENDED 31 DECEMBER 2025
+
+|                                                    | Year ended 2025-12-31   |
+|----------------------------------------------------|-------------------------|
+| Bank loans and other borrowings non-current        | $12,307,582.98          |
+| Bank loans and other borrowings current            | $16,547,803.45          |
+| Obligations under finance leases non-current       | $19,699,694.24          |
+| Obligations under finance leases current           | $47,335,709.98          |
+| Operating for the year profit                      | $6,988,910.64           |
+| Depreciation and amortisation expense for the year | $18,195,445.38          |

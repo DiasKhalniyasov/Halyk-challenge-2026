@@ -1,0 +1,91 @@
+{
+ "company": "Altai Metals Holding B.V.",
+ "account_id": "ACC-7604",
+ "covenants": {
+  "6.1": {
+   "name": "Springing Limitation on Transfers to Unrestricted Subsidiaries",
+   "formula": "cat('transfers_unrestricted_subs')",
+   "compliance_op": "<=",
+   "threshold": "500000.0",
+   "applies_if": "((cat('debt_drawdown') - cat('principal_repayment')) / ((cat('revenue_q1') + cat('revenue_q2') + cat('revenue_q3') + cat('revenue_q4')) - cat('opex'))) > 2.50",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "shall not, at any time ... when its Net Leverage Ratio exceeds 2.50x, sell, transfer, contribute or otherwise dispose of any asset constituting Collateral to any Unrestricted Subsidiary where the aggregate value of all such transfers exceeds $500,000.00",
+   "notes": "Springing: tested only while Net Leverage Ratio > 2.50x (same Net Debt/EBITDA definition as Section 5.2). Unrestricted Subsidiary per KYC dossier f28adf762355: Altai Ore Processing LLP is UNRESTRICTED; Oskemen Rolling Mill LLP is a RESTRICTED Subsidiary and transfers to it are NOT counted. Limit is a dollar amount, so the metric is a sum."
+  },
+  "6.2": {
+   "name": "Maximum Net Debt Leverage",
+   "formula": "(cat('debt_drawdown') - cat('principal_repayment')) / ((cat('revenue_q1') + cat('revenue_q2') + cat('revenue_q3') + cat('revenue_q4')) - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "shall not permit its Net Leverage Ratio to exceed 3.00x ... Net Leverage Ratio means Net Debt divided by EBITDA, where Net Debt means the aggregate principal amount of Financial Indebtedness drawn during the period less all scheduled principal repayments made in that period, and EBITDA means Revenue less Operating Expenses",
+   "notes": "Narrow terms: EBITDA = Revenue less Operating Expenses only — payroll, rent, utilities, insurance, taxes, consulting are their own categories and are NOT subtracted. Revenue written as the sum of the four quarter categories because revenue is split by quarter for covenant 6.3. No printed EBITDA/Net Debt figure exists in the FS notes (e3c33c7e933b), so both are derived from ledger categories."
+  },
+  "6.3": {
+   "name": "Maximum Quarterly Revenue Concentration",
+   "formula": "max(cat('revenue_q1'), cat('revenue_q2'), cat('revenue_q3'), cat('revenue_q4')) / (cat('revenue_q1') + cat('revenue_q2') + cat('revenue_q3') + cat('revenue_q4'))",
+   "compliance_op": "<=",
+   "threshold": "0.30",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "shall not permit Revenue recognised in any single fiscal quarter ... to exceed 0.30x, expressed as a multiple of Revenue for that period taken as a whole",
+   "notes": "Sub-period test: revenue is split into four quarter categories so the classifier assigns each txn by date; the limit is a coefficient of total Revenue, so the metric is the ratio of the largest quarter to the full-year total. EUR amounts converted at the settlement-implicit rate per report AR-2025-0106."
+  }
+ },
+ "category_definitions": {
+  "revenue_q1": "Positive (inflow) ledger lines of ACC-7604 booked as trading/sales revenue recognised 2025-01-01 to 2025-03-31.",
+  "revenue_q2": "Positive (inflow) ledger lines of ACC-7604 booked as trading/sales revenue recognised 2025-04-01 to 2025-06-30.",
+  "revenue_q3": "Positive (inflow) ledger lines of ACC-7604 booked as trading/sales revenue recognised 2025-07-01 to 2025-09-30.",
+  "revenue_q4": "Positive (inflow) ledger lines of ACC-7604 booked as trading/sales revenue recognised 2025-10-01 to 2025-12-31.",
+  "opex": "Lines booked strictly as operating / maintenance expenses of the business. Excludes payroll, rent, utilities, insurance, taxes, consulting, marketing, capital expenditure and financing flows, each of which is its own category.",
+  "debt_drawdown": "Inflows representing principal amounts of Financial Indebtedness (loan/facility drawdowns, note issues) drawn during the covenant period.",
+  "principal_repayment": "Outflows representing scheduled repayments of loan/facility principal during the covenant period (excludes interest, fees and penalties).",
+  "transfers_unrestricted_subs": "Outflows of the Borrower constituting sale, transfer, contribution or other disposal of Collateral assets to an Unrestricted Subsidiary — per KYC, Altai Ore Processing LLP (and its sub-accounts, e.g. ACC-7604-0N belonging to it). Transfers to the Restricted Subsidiary Oskemen Rolling Mill LLP are excluded."
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [],
+  "related": []
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Re-characterise TXN-J4-0074 ($822,266.56) from Capital Expenditure to Marketing Expense",
+   "why_ignored": "draft superseded — interim fieldwork schedule AR-2025-8509 is expressly superseded in its entirety by final report AR-2025-0106, which carries no such reclassification",
+   "source": "adf42e1bdbf2",
+   "txn_id": "TXN-J4-0074",
+   "proposed_from_cat": "capex",
+   "proposed_to_cat": "marketing"
+  },
+  {
+   "desc": "Prior-year (2024) credit agreement thresholds and 2024 covenant period",
+   "why_ignored": "stale edition — stamped SUPERSEDED / NOT OPERATIVE; only the 2025 unstamped agreement 690dbb5354b8 applies",
+   "source": "dddab18ec9a9",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Non-USD amounts converted at the rate implicit in the actual settlement of the period's transactions (per final report AR-2025-0106); correspondent bank charges are excluded from the converted amount. Implied EUR/USD ≈ 1.12181 (64,322.63 / 57,338.50).",
+  "eur_usd_examples": [
+   {
+    "eur": 57338.5,
+    "usd": 64322.63
+   }
+  ]
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "J4"
+}

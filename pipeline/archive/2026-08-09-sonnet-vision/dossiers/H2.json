@@ -1,0 +1,108 @@
+{
+ "company": "Kostanay Agro Holding JSC",
+ "account_id": "ACC-7502",
+ "covenants": {
+  "6.1": {
+   "name": "Условный лимит распределений связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "200000.0",
+   "applies_if": "(cat('debt') / (cat('revenue') - cat('opex'))) > 3.00",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Если ... Коэффициент долговой нагрузки Заёмщика ... превышает 3.00x, то ... не осуществлять ... Ограниченные платежи или распределения в пользу своих Аффилированных лиц в совокупном размере за период, превышающем $200,000.00.",
+   "notes": "Springing covenant: cap on related-party distributions only tested when Debt/EBITDA > 3.00x; otherwise not restricted (still report actual rp()). EBITDA defined per Rule 7 narrow-term convention as revenue minus operating expenses only (no payroll/rent/utilities/insurance/taxes/consulting subtracted, since Пункт 5.1 text referenced was not located in the supplied current agreement — using narrowest literal reading). 'Debt' category derived from ledger loan/credit drawdown/outstanding-debt bookings since no external printed total-debt figure exists. Related parties per KYC table, threshold 20.0%, only Kostanay Investment Holding L.L.P. (29.3%) qualifies; rp() = sum of abs of borrower's negative (outflow) txns to that counterparty (including any ACC-7502-0N affiliate sub-account payments to it)."
+  },
+  "6.2": {
+   "name": "Минимальная выручка по категории",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "9400000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Совокупный объём поступлений Заёмщика ... по статье «Выручка» за период ... должен быть не ниже $9,400,000.00.",
+   "notes": "TXN-H2-0014 ($ amount, EUR-denominated advance) excluded from 2025 revenue per FINAL audit report AR-2025-0105 (title passes/risk transfers only in Jan 2026 — advance deferred out of the 2025 covenant period). Proposed reclass of TXN-H2-0020 from 'Поступления от финансирования' to 'Выручка' appeared only in a DRAFT interim worksheet (AR-2025-4155) and was NOT carried forward in the final report or FS notes — quarantined, not applied."
+  },
+  "6.3": {
+   "name": "Максимальные расходы по категории (Капитальные затраты)",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "2000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Заёмщик ... не вправе допускать превышения совокупными расходами по статье «Капитальные затраты» величины $2,000,000.00. Суммы, которые внешний аудитор ... переквалифицирует как «Капитальные затраты» ... учитываются при расчёте вне зависимости от их первоначальной классификации.",
+   "notes": "Only FINAL-report/FS-note reclassifications into capex count; no such reclassification into capex was identified in the final audit report (AR-2025-0105) or FS notes (ACC-7502/2025 fin. year) for this borrower — capex is therefore the ledger-booked category as-is."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger txns booked as 'Выручка' (sales/operating inflows from customers) recognized per IFRS 15 in the 2025 covenant period, excluding any advance whose title/risk transfer occurs after year-end per final audit report.",
+  "opex": "Ledger txns booked strictly as operating/maintenance expenses ('Операционные расходы') — excludes payroll, rent, utilities, insurance, taxes, and consulting, which are their own booking categories.",
+  "capex": "Ledger txns booked as 'Капитальные затраты' (capital expenditures/acquisition of non-current assets), plus any amounts the final external auditor reclassifies into this category for covenant purposes.",
+  "debt": "Ledger txns representing the borrower's loan/credit drawdowns and outstanding debt-service principal bookings, used to derive the Коэффициент долговой нагрузки (Debt/EBITDA) ratio referenced in Пункт 6.1 (no printed total-debt figure was located in supplied documents).",
+  "financing_proceeds": "Ledger txns originally booked as 'Поступления от финансирования' (financing inflows, e.g. loan drawdowns from the Bank) — distinct from operating revenue."
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "Aral Export Traders LLP",
+    "pct": 12.4
+   },
+   {
+    "name": "Kostanay Field Services LLP",
+    "pct": 19.6
+   },
+   {
+    "name": "Kostanay Investment Holding L.L.P.",
+    "pct": 29.3
+   }
+  ],
+  "related": [
+   "Kostanay Investment Holding L.L.P."
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "exclude",
+   "txn_id": "TXN-H2-0014",
+   "from_cats": [
+    "revenue"
+   ],
+   "reason": "Advance payment dated 2025-11-18; title/risk on the underlying cargo transfers only in January 2026, so recognition is deferred out of the 2025 covenant period per FINAL agreed-upon-procedures report AR-2025-0105 (¶4.1), carried forward in FS Notes ¶7.1.",
+   "source": "7e6bd406fff4 (audit_final AR-2025-0105); confirmed cross-reference in ecb1cace4211 (FS Notes, Примечание 7.1)"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Reclassify TXN-H2-0020 ($16,043,772.19) from 'Поступления от финансирования' to 'Выручка'",
+   "why_ignored": "Draft interim worksheet superseded by final report ('ЗАМЕНЕНА ОКОНЧАТЕЛЬНЫМ ОТЧЁТОМ') and never carried forward into the final AUP report (7e6bd406fff4) or FS notes (ecb1cace4211); per the draft's own text, unresolved items not repeated in the final are not to be applied.",
+   "source": "a962db2860e3 (audit_draft AR-2025-4155, ¶4.1)",
+   "txn_id": "TXN-H2-0020",
+   "proposed_from_cat": "financing_proceeds",
+   "proposed_to_cat": "revenue"
+  },
+  {
+   "desc": "Entire 2024 credit agreement (Ковенантный период 2024-01-01 to 2024-12-31, thresholds under prior Статья 6) is void.",
+   "why_ignored": "Stamped 'НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ' — superseded by the current 2025 agreement (f6f99f169538); no thresholds taken from it.",
+   "source": "1e6d644b6a1c",
+   "txn_id": null,
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Per Договор Статья 8/Примечание 5: EUR-denominated txns are converted to USD at the exchange rate published by the Národный Банк (or the Bank's applicable rate) on the transaction/settlement date; no literal EUR/USD conversion figures were printed in the supplied documents.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "H2"
+}

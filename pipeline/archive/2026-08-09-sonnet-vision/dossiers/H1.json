@@ -1,0 +1,94 @@
+{
+ "company": "Astana City Water Utilities JSC",
+ "account_id": "ACC-7501",
+ "covenants": {
+  "6.1": {
+   "name": "Минимальный коэффициент покрытия обслуживания долга (DSCR)",
+   "formula": "(cat('revenue') - cat('opex')) / (cat('interest_expense') + cat('principal_repayment'))",
+   "compliance_op": ">=",
+   "threshold": 1.25,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать снижения Коэффициента покрытия обслуживания долга ниже 1.25x ... EBITDA (Выручка за вычетом Операционных расходов), делённую на Обслуживание долга ... Процентные расходы вместе со всеми плановыми погашениями основной суммы Финансовой задолженности",
+   "notes": "Only CURRENT 2025 agreement (aa0dd5d2c543) applies; 2024 edition (12aca9c750a4) is void. Narrow terms: opex = only 'Операционные расходы' booked lines, NOT payroll/rent/utilities/insurance/taxes/consulting. Debt service = interest_expense + principal_repayment categories only."
+  },
+  "6.2": {
+   "name": "Минимальная выручка по категории",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": 6800000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупная выручка по статье «Выручка» за период ... составляла не менее $6,800,000.00. Суммы, переклассифицированные аудиторами Заёмщика из указанной категории, исключаются из расчёта.",
+   "notes": "Final audit notes (2c5ce9024d3d) state 'Переклассификаций за ковенантный период не требовалось' — no reclassification applied. Draft reclass in e62258086985 (interim worksheet, superseded) does not affect this category and concerned a different category anyway; quarantined regardless."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": 350000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать, чтобы совокупный объём платежей в пользу связанных сторон за период ... превышал $350,000.00. Связанные стороны определяются в соответствии с МСФО (IAS) 24 и сведениями, раскрытыми в досье «Знай своего клиента» (KYC).",
+   "notes": "Related parties defined ONLY by KYC dossier (84fe40feaa4b) ownership table at its own 25.0% threshold: only Esil Capital Partners LLP (36.5%) qualifies; Astana Network Maintenance LLP (24.1%) and Nur-Sultan Municipal Services JSC (3.2%) fall below threshold and are NOT related parties regardless of payment descriptions. Payments to affiliate sub-accounts (e.g. ACC-7501-0N) from the borrower count if the counterparty is a related party."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger txns booked as 'Выручка' (operating revenue) for the borrower account ACC-7501, per credit agreement Ст.6.2 category and audit FX/notes; EUR amounts converted at actual settlement rate.",
+  "opex": "Ledger txns booked strictly as 'Операционные расходы' (operating/maintenance expenses only) — excludes payroll, rent, utilities, insurance, taxes, consulting, and interest, which are their own categories per narrow-terms rule.",
+  "interest_expense": "Ledger txns booked as 'Процентные расходы' (interest expense on Financial debt).",
+  "principal_repayment": "Ledger txns booked as scheduled principal repayments of Финансовая задолженность (Financial debt), i.e. planned principal amortization payments."
+ },
+ "related_parties": {
+  "threshold_pct": 25.0,
+  "table": [
+   {
+    "name": "Astana Network Maintenance LLP",
+    "pct": 24.1
+   },
+   {
+    "name": "Esil Capital Partners LLP",
+    "pct": 36.5
+   },
+   {
+    "name": "Nur-Sultan Municipal Services JSC",
+    "pct": 3.2
+   }
+  ],
+  "related": [
+   "Esil Capital Partners LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Draft interim worksheet proposed reclassifying TXN-H1-0043 (originally 'Консультационные услуги', $268,904.55) to 'Процентные расходы' for covenant purposes.",
+   "why_ignored": "Draft/interim worksheet (AR-2025-6255) explicitly superseded by the final agreed-upon-procedures report (AR-2025-0115, doc 27eabd5b4b9c) and by the final FS notes (2c5ce9024d3d), which state no reclassifications were required for the covenant period. The draft item was not carried forward into the final report.",
+   "source": "e62258086985",
+   "txn_id": "TXN-H1-0043",
+   "proposed_from_cat": "consulting",
+   "proposed_to_cat": "interest_expense"
+  }
+ ],
+ "fx": {
+  "rule": "Non-USD amounts (EUR) are converted at the actual settlement rate applied to the transaction for the period, per audit AR-2025-0115 (27eabd5b4b9c); no separate published FX table is maintained.",
+  "eur_usd_examples": [
+   {
+    "eur": 92415.5,
+    "usd": 105353.67
+   }
+  ]
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "H1"
+}

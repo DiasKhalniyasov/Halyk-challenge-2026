@@ -1,0 +1,89 @@
+{
+ "company": "Taraz Trade Finance JSC",
+ "account_id": "ACC-7403",
+ "covenants": {
+  "6.1": {
+   "name": "Общая разрешённая долговая корзина",
+   "formula": "cat('debt_drawdown') + ext('disclosed_overdraft')",
+   "compliance_op": "<=",
+   "threshold": "2500000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения совокупной суммой основного долга ... величины $2,500,000.00 в любой момент времени ... суммируются все процентные заимствования - как отражённые в бухгалтерской книге, так и раскрытые иным образом (включая любой овердрафт ...)",
+   "notes": "Includes both ledger-booked borrowings and off-ledger disclosed facilities. Audit final Note 8.1 discloses an approved overdraft facility of $312,480.55 not booked as a separate ledger entry — added via ext('disclosed_overdraft') per the clause's explicit instruction to include disclosed-but-unbooked borrowings. Current (2025) agreement 5f934ef0faa6 governs; 2024 edition (eb15bb0eabef) is void."
+  },
+  "6.2": {
+   "name": "Минимальная выручка",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "7300000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Совокупный объём поступлений Заёмщика ... по статье «Выручка» ... должен быть не ниже $7,300,000.00.",
+   "notes": "Revenue per audited ledger booking category 'revenue' only, per narrow-term rule; no expansion to broader IFRS income aggregates."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "255000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не вправе совершать Ограниченные платежи в пользу связанных сторон на совокупную сумму свыше $255,000.00 ... Платежи в адрес контрагентов, отнесённых к связанным сторонам в досье идентификации клиента, включаются ... независимо от их описания в учёте.",
+   "notes": "Related-party status determined solely by KYC dossier ownership table (f1eaee11a42c) at its own 30.0% threshold, irrespective of ledger payment descriptions. Payments to sub-account affiliates (ACC-7403-0N) from the borrower also count if the counterparty meets the KYC related-party test."
+  }
+ },
+ "category_definitions": {
+  "debt_drawdown": "All interest-bearing borrowings of the borrower booked in the ledger under the General Permitted Debt Basket (draws, overdrafts, bills, short-term credit lines) during the covenant period.",
+  "revenue": "Ledger txns booked under the borrower's 'Выручка' (revenue) line per the audited financial statements — sales/operating inflows only, no other income categories."
+ },
+ "related_parties": {
+  "threshold_pct": 30.0,
+  "table": [
+   {
+    "name": "\"Taraz Holding Advisers\" LLP",
+    "pct": 44.2
+   },
+   {
+    "name": "Eurasian Development Bank",
+    "pct": 7.3
+   },
+   {
+    "name": "Zhambyl Commodities JSC",
+    "pct": 29.6
+   }
+  ],
+  "related": [
+   "\"Taraz Holding Advisers\" LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "2024-dated credit agreement thresholds and covenant period (calendar 2024) proposed as applicable basis",
+   "why_ignored": "stale edition — document eb15bb0eabef is explicitly stamped NEDEISTVUYUSHCHAYA REDAKTSIYA / NE PRIMENYAETSYA (void, superseded by current 2025 agreement 5f934ef0faa6)",
+   "source": "eb15bb0eabef",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated ledger transactions are converted to USD at the National Bank of Kazakhstan (NBK) exchange rate published on the transaction settlement date, per Note 5 (Пересчёт операций в иностранной валюте) of the final audit notes.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "disclosed_overdraft": 312480.55
+ },
+ "need_files": [],
+ "scenario": "G3"
+}

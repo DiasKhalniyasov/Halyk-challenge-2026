@@ -1,0 +1,116 @@
+{
+ "company": "Semey Confectionery JSC",
+ "account_id": "ACC-7505",
+ "covenants": {
+  "6.1": {
+   "name": "Maximum Marketing Expense",
+   "formula": "cat('marketing')",
+   "compliance_op": "<=",
+   "threshold": "400000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупными расходами по статье «Маркетинговые расходы» величины $400,000.00... Суммы, которые внешний аудитор Заёмщика переквалифицирует как «Маркетинговые расходы»... учитываются при расчёте вне зависимости от их первоначальной классификации",
+   "notes": "Uses current 2025 agreement (a07b571518c1). Final audit report AR-2025-0788 (009f593fc165) and FS Note 7 (bd975dc1d9ef) reclassify Tengri Brand Studio payment ($132,880.47) and TXN-H5-0024 ($258,905.33) from Consulting to Marketing. Per KYC dossier, Tengri Brand Studio's effective Group ownership is only 22.0% (held indirectly via Altai Brand Ventures LLP), below the 25% related-party threshold, so the FS Note 7 carve-out preserving original classification for related-party counterparties does NOT block this reclass. TXN-H5-0050 draft proposal (interim worksheet AR-2025-3156, ff6e12184434) to reclassify from Marketing to Utilities was explicitly rejected in the final FS Note 7.3 — original Marketing classification stands, no adjustment applied."
+  },
+  "6.2": {
+   "name": "Minimum Fixed Overhead Cover",
+   "formula": "(cat('revenue') - cat('opex')) / (cat('rent') + cat('utilities') + cat('insurance'))",
+   "compliance_op": ">=",
+   "threshold": "2.28",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Отношение EBITDA Заёмщика... к сумме арендных платежей, коммунальных расходов и страховых премий за тот же период должно составлять не менее 2.28x.",
+   "notes": "EBITDA not otherwise defined in the current agreement (a07b571518c1); derived narrowly from ledger categories per rule: EBITDA = Revenue - Operating expenses (opex only; payroll, rent, utilities, insurance, taxes, consulting, marketing excluded)."
+  },
+  "6.3": {
+   "name": "Maximum Related-Party Payments",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "350000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Semey Confectionery JSC не вправе прямо или косвенно перечислять... связанным сторонам суммы, совокупный размер которых за период... превышает $350,000.00. К связанным сторонам относится любой контрагент, указанный в качестве такового в комплаенс-досье Заёмщика",
+   "notes": "Related parties determined solely by KYC dossier (1019b3c35437) table using its own 25.0% threshold. Only Semey Capital Partners, LLP (30.7%) meets/exceeds the threshold. Semey Media Group LLP (24.4%) falls just short. Tengri Brand Studio's nominal 44.0% is held indirectly via Altai Brand Ventures LLP in which the Group holds only 22.0% — the dossier specifies the EFFECTIVE Group share (22.0%) governs, which is below threshold, so Tengri Brand Studio is NOT a related party for 6.3 purposes despite payment descriptions."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Borrower ledger inflows (positive amounts) booked as sales/operating revenue.",
+  "opex": "Borrower ledger lines booked strictly as operating/maintenance expenses; excludes payroll, rent, utilities, insurance, taxes, consulting, and marketing, which are their own categories.",
+  "marketing": "Borrower ledger lines booked as marketing/advertising/brand-promotion expenses, including amounts reclassified from Consulting per final audit report AR-2025-0788 / FS Note 7 (Tengri Brand Studio $132,880.47 and TXN-H5-0024 $258,905.33). TXN-H5-0050 remains Marketing (draft reclass to Utilities rejected).",
+  "consulting": "Borrower ledger lines booked as consulting/advisory service fees, excluding amounts finally reclassified to Marketing (Tengri Brand Studio payment and TXN-H5-0024).",
+  "rent": "Borrower ledger lines booked as rental/lease payments.",
+  "utilities": "Borrower ledger lines booked as utility service payments (electricity, water, heating, etc.).",
+  "insurance": "Borrower ledger lines booked as insurance premium payments."
+ },
+ "related_parties": {
+  "threshold_pct": 25.0,
+  "table": [
+   {
+    "name": "Irtysh Outdoor Media LLP",
+    "pct": 10.2
+   },
+   {
+    "name": "Semey Capital Partners, LLP",
+    "pct": 30.7
+   },
+   {
+    "name": "Semey Media Group LLP",
+    "pct": 24.4
+   },
+   {
+    "name": "Tengri Brand Studio",
+    "pct": 22.0
+   }
+  ],
+  "related": [
+   "Semey Capital Partners, LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Tengri Brand Studio",
+    "amount": 132880.47
+   },
+   "from_cat": "consulting",
+   "to_cat": "marketing",
+   "source": "009f593fc165",
+   "basis": "final"
+  },
+  {
+   "kind": "reclass",
+   "txn_id": "TXN-H5-0024",
+   "from_cat": "consulting",
+   "to_cat": "marketing",
+   "source": "009f593fc165",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Proposed reclassification of TXN-H5-0050 ($168,215.55) from Marketing to Utilities",
+   "why_ignored": "Draft interim worksheet (AR-2025-3156) superseded by final report; final FS Note 7.3 explicitly reviewed and rejected this reclassification, keeping original Marketing classification",
+   "source": "ff6e12184434",
+   "txn_id": "TXN-H5-0050",
+   "proposed_from_cat": "marketing",
+   "proposed_to_cat": "utilities"
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated ledger transactions converted to USD using the National Bank of Kazakhstan reference rate on the transaction date, per credit agreement Note 5 policy (no fixed rate stated in provided docs).",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "H5"
+}

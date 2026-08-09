@@ -1,0 +1,80 @@
+{
+ "company": "Altyn Copper Concentrator JSC",
+ "account_id": "ACC-7605",
+ "covenants": {
+  "6.1": {
+   "name": "Springing Capital Expenditure Cap (tied to Group Leverage)",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "1800000.0",
+   "applies_if": "ext('group_leverage_ratio') > 3.50",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Заёмщик... обязуется не допускать превышения Капитальными затратами за период... суммы $1,800,000.00 в любой момент, когда Консолидированный коэффициент долговой нагрузки Группы превышает 3.50x... Настоящее ограничение приостанавливается в любой момент, когда указанный коэффициент не превышает 3.50x.",
+   "notes": "Group leverage ratio computed from the ultimate parent's (Saryarka Metals Holding JSC) audited consolidated FS (doc 82c3675ff933), NOT the borrower's own accounts, per clause text. Total Debt = interest-bearing borrowings (current+non-current) + finance lease obligations (current+non-current); EBITDA = Operating profit (EBIT) + Depreciation & amortisation, per Note 7 'Selected Financial Information' of that consolidated FS. Ratio = 95,890,790.65 / 25,184,356.02 ≈ 3.8076x > 3.50x, so covenant is springing/active for the period."
+  },
+  "6.2": {
+   "name": "Maximum Capital Expenditure to EBITDA Ratio",
+   "formula": "cat('capex') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "0.70",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Заёмщик... обязуется не допускать превышения отношения Капитальных затрат к EBITDA за период... значения 0.70x... EBITDA означает Выручку за вычетом Операционных расходов за этот период.",
+   "notes": "EBITDA narrowly defined as revenue minus opex ONLY (rule 7) — payroll, rent, taxes, insurance, consulting are separate categories and are NOT subtracted. Capex converted to USD using auditor's covenant FX rates (Note 7 of borrower's own FS notes, doc 5fe5f8c6a2fb / report AR-2025-0104)."
+  },
+  "6.3": {
+   "name": "Minimum Revenue Less Capital Expenditures",
+   "formula": "cat('revenue') - cat('capex')",
+   "compliance_op": ">=",
+   "threshold": "6000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Заёмщик... обязуется поддерживать Выручку за вычетом капитальных затрат на уровне не менее $6,000,000.00 за период... Выручку, признанную за период, за вычетом Капитальных затрат, понесённых в этом периоде.",
+   "notes": "Both figures determined on borrower's own audited accounts (doc 5fe5f8c6a2fb), converted to USD per auditor's covenant FX rates."
+  }
+ },
+ "category_definitions": {
+  "capex": "Amounts spent on acquisition, construction or improvement of property, plant & equipment (Капитальные затраты) per borrower's ledger/audit classification.",
+  "revenue": "Revenue recognized under IFRS 15 for goods/services transferred to customers in the covenant period (Выручка).",
+  "opex": "Only lines booked strictly as Операционные расходы (operating/maintenance expenses) — excludes payroll, rent, utilities, insurance, taxes, and consulting, which are separate booking categories per the ledger."
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [],
+  "related": []
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "TXN-J5-0002 ($668,678.14) proposed reclassification from Капитальные затраты (capex) to Маркетинговые расходы (marketing)",
+   "why_ignored": "Sourced from an interim/draft worksheet (doc e2a42bda15b1, 'ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ... ЗАМЕНЕНА ОКОНЧАТЕЛЬНЫМ ОТЧЁТОМ') which is explicitly superseded by the final report/notes; the final covenant compliance addendum (doc 5fe5f8c6a2fb, Note 7) states no reclassifications were required for the covenant period, so the draft's proposal was not carried forward.",
+   "source": "e2a42bda15b1",
+   "txn_id": "TXN-J5-0002",
+   "proposed_from_cat": "capex",
+   "proposed_to_cat": "marketing"
+  }
+ ],
+ "fx": {
+  "rule": "Non-USD amounts are converted for covenant-testing purposes at the rate implicit in the actual settlement of the period's transactions; no separate table of rates is maintained (per Note 7 of the borrower's covenant compliance addendum, doc 5fe5f8c6a2fb, and confirmed in the final agreed-upon-procedures report AR-2025-0104, doc 819fd1fdae53).",
+  "eur_usd_examples": [
+   {
+    "eur": 81627.5,
+    "usd": 93055.35
+   }
+  ]
+ },
+ "external_values": {
+  "group_leverage_ratio": 3.8076
+ },
+ "need_files": [],
+ "scenario": "J5"
+}

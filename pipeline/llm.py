@@ -112,7 +112,8 @@ def llm(prompt: str, model: str | None = None, expect_json: bool = True, retries
         return json.loads(cached.read_text())["parsed"]
 
     anthropic_key = os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("CLAUDE_API_KEY")
-    backend = _call_pi if model.startswith("pi/") \
+    # any provider-qualified id (pi/anthropic/x or anthropic/x) -> pi CLI
+    backend = _call_pi if "/" in model \
         else _call_anthropic if anthropic_key and model.startswith("claude") \
         else _call_openai if OPENAI_KEY and not model.startswith(("opus", "sonnet")) \
         else _call_claude

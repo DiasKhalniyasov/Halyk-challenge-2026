@@ -1,0 +1,97 @@
+{
+ "company": "Pavlodar Chemical Combine JSC",
+ "account_id": "ACC-7301",
+ "covenants": {
+  "6.1": {
+   "name": "Двойное условие дефолта (долговая нагрузка и капзатраты)",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": 2000000.0,
+   "applies_if": "(cat('debt_drawdown') / (cat('revenue') - cat('opex'))) > 3.50",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "одновременно (а) допускает превышение Коэффициентом долговой нагрузки ... величины 3.50x и (б) допускает превышение совокупными Капитальными затратами величины $2,000,000.00 ... отчётным показателем по настоящему ковенанту являются совокупные Капитальные затраты Заёмщика за период",
+   "notes": "AND-type multi-limb covenant (rule 11): the reported/named metric is Capital Expenditures; the Debt/EBITDA>3.50x leg is folded into applies_if so Capex is only tested for breach when the leverage leg is also breached. EBITDA taken narrowly as Revenue less Operating expenses per rule 7 (no broader IFRS EBITDA definition given in the CURRENT 2025 agreement). Debt is derived from ledger debt-drawdown category since no external printed figure exists (rule 6). Only the CURRENT 2025 agreement (e89d8752c5b1) applies; the 2024 edition (8eb91d1a171f) is stamped NEDEYSTVUYUSHCHAYA and is void."
+  },
+  "6.2": {
+   "name": "Maximum Fiscal Burden Ratio",
+   "formula": "(cat('taxes') + cat('interest')) / cat('revenue')",
+   "compliance_op": "<=",
+   "threshold": 0.23,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Совокупные налоги и уплаченные проценты Заёмщика ... за период ... выраженные в виде доли от выручки за тот же период, не должны превышать 0.23x",
+   "notes": "Coefficient-of-revenue metric (rule METRIC FORM): the actual value is the ratio (taxes+interest)/revenue, threshold is the coefficient 0.23."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": 450000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный размер Ограниченных платежей, совершённых ... в пользу любой связанной стороны в период ... не должен превышать $450,000.00. Контрагент признаётся связанной стороной, если он идентифицирован в качестве таковой в досье «Знай своего клиента» (KYC) Заёмщика; назначение платежа ... значения не имеет",
+   "notes": "Related-party status is determined SOLELY by the KYC dossier (a560fc9ca166) ownership table at its own 20.0% threshold, irrespective of payment description. Per KYC table only 'Irtysh Capital' LLP (26.9%) meets/exceeds the 20.0% threshold; Ural Process Engineering LLP (19.4%) and Kazphosphate Trading JSC (7.5%) do not qualify. Sub-accounts ACC-7301-0N are affiliates whose own txns are excluded, but borrower payments TO such affiliates count under rp() if the affiliate/related party test is met."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger inflows booked as sales/revenue from ordinary trading activity (positive txns from customers).",
+  "opex": "Ledger lines booked strictly as operating/maintenance expenses — excludes payroll, rent, utilities, insurance, taxes, and consulting, which are their own distinct booking categories.",
+  "capex": "Ledger lines booked as capital expenditures / acquisition of property, plant & equipment and other non-current asset purchases.",
+  "taxes": "Ledger lines booked as tax payments (including obligatory budget payments), per Note 6.2 'налоги'.",
+  "interest": "Ledger lines booked as interest/вознаграждение paid on borrowings, per Note 6.2 'уплаченные проценты'.",
+  "debt_drawdown": "Ledger lines booked as loan/debt drawdowns or outstanding debt movements, used to derive the 'совокупный долг' figure for the leverage ratio since no external printed debt figure exists.",
+  "consulting": "Ledger lines booked as consulting/advisory service fees (kept separate from opex per rule 7; not to be merged into taxes despite the superseded draft reclassification)."
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "\"Irtysh Capital\" LLP",
+    "pct": 26.9
+   },
+   {
+    "name": "Kazphosphate Trading JSC",
+    "pct": 7.5
+   },
+   {
+    "name": "Ural Process Engineering LLP",
+    "pct": 19.4
+   }
+  ],
+  "related": [
+   "\"Irtysh Capital\" LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Reclassification of TXN-F1-0063 from Консультационные услуги ($291,228.21) to Налоги, proposed in the interim worksheet on the basis of documents available at the interim visit.",
+   "why_ignored": "Interim worksheet (ведомость AR-2025-9513) is expressly a draft, superseded by the final agreed-upon-procedures report AR-2025-0114 ('ЗАМЕНЕНА ОКОНЧАТЕЛЬНЫМ ОТЧЁТОМ'); the final report does not carry this reclassification forward (it states unresolved interim items where documents did not confirm the new classification revert to original), so per rule 2 it does not apply.",
+   "source": "9d26e711580f",
+   "txn_id": "TXN-F1-0063",
+   "proposed_from_cat": "consulting",
+   "proposed_to_cat": "taxes"
+  }
+ ],
+ "fx": {
+  "rule": "Per the FINAL agreed-upon-procedures report (AR-2025-0114): non-USD amounts are converted for covenant testing at the actual settlement rate of the transaction for the period; no separate FX rate table is maintained.",
+  "eur_usd_examples": [
+   {
+    "eur": 76384.2,
+    "usd": 82638.45
+   }
+  ]
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "F1"
+}

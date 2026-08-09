@@ -1,0 +1,230 @@
+{
+ "TXN-B2-0047": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0029": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0014": {
+  "category": "debt_drawdown",
+  "genuine": true
+ },
+ "TXN-B2-0023": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0001": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0033": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0034": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0035": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0017": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0009": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0016": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0024": {
+  "category": "opex",
+  "genuine": true
+ },
+ "TXN-B2-0039": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0056": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0048": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0040": {
+  "category": "other",
+  "genuine": true
+ },
+ "TXN-B2-0050": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0013": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0021": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0041": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0049": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-B2-0020": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0005": {
+  "category": "opex",
+  "genuine": true
+ },
+ "TXN-B2-0044": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0053": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0037": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0003": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0011": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0002": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0012": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0018": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0008": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0031": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0022": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0046": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0028": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0025": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0038": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0015": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0010": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0043": {
+  "category": "other",
+  "genuine": true
+ },
+ "TXN-B2-0055": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0057": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0032": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0026": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0019": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0042": {
+  "category": "revenue_q4",
+  "genuine": true
+ },
+ "TXN-B2-0007": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0045": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0006": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0052": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0027": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0030": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0004": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0036": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0054": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-B2-0051": {
+  "category": "other",
+  "genuine": false
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "company": "Mangystau Industrial JSC",
+ "account_id": "ACC-7202",
+ "covenants": {
+  "6.1": {
+   "name": "Условный лимит капитальных затрат (springing capex cap)",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "2500000.0",
+   "applies_if": "(cat('debt_drawdown') / ((cat('revenue_q1') + cat('revenue_q2') + cat('revenue_q3') + cat('revenue_q4')) - cat('opex') + ext('ebitda_addback_flood_remediation'))) > 3.00",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Если ... Коэффициент долговой нагрузки Заёмщика (отношение совокупного долга к EBITDA ...) превышает 3.00x, то ... обязуется не допускать превышения совокупными Капитальными затратами за период величины $2,500,000.00.",
+   "notes": "Springing covenant: applies only while Debt/EBITDA > 3.00x. EBITDA derived narrowly as Revenue минус Операционные расходы (opex only — not payroll/rent/utilities/insurance/taxes/consulting), plus the one-off flood-remediation add-back of $984,918.94 disclosed in the FINAL FS notes (957becbbee24), which exceeds the $750,000 one-off threshold. The $587,342.16 insurance deductible is below that threshold and is NOT added back. Source: current 2025 agreement a4933ea3edbf; 2024 edition c68ecbebed2d is void."
+  },
+  "6.2": {
+   "name": "Минимальная выручка по категории «Выручка»",
+   "formula": "cat('revenue_q1') + cat('revenue_q2') + cat('revenue_q3') + cat('revenue_q4')",
+   "compliance_op": ">=",
+   "threshold": "8500000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные поступления по статье «Выручка» за период с 2025-01-01 по 2025-12-31 составляли не менее $8,500,000.00",
+   "notes": "Revenue category is split into four quarter categories (revenue_q1..revenue_q4) so each ledger line is assigned to the quarter of its date; the covenant metric is the sum of the four quarters. Only amounts booked to «Выручка» in the audited FS count; any amount reclassified by the auditors out of Revenue is excluded — the FINAL notes (957becbbee24) carry no such reclassification forward, so none applies."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "225000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать, чтобы совокупный объём платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $225,000.00",
+   "notes": "Related parties are ONLY those entities in the KYC ownership table (4089d131d391) at or above the dossier's own 25.0% threshold — i.e. Beineu Holdings LLP (41.8%). Mangystau Utilities LLP (24.3%) and Ural Turbine Works LLP (9.2%) are NOT related parties regardless of payment descriptions. Only outgoing (negative) payments count; payments to affiliate sub-accounts ACC-7202-0N count only if the payee meets the KYC threshold."
+  }
+ },
+ "category_definitions": {
+  "capex": "Capital expenditure: purchases/construction of property, plant and equipment, machinery, vehicles, capitalised installation, and asset transfers to subsidiaries/affiliates booked as capital investment.",
+  "opex": "Operating/maintenance expenses only — lines booked as операционные/эксплуатационные расходы (production materials, spares, maintenance and repair, plant running costs). Excludes payroll, rent, utilities, insurance, taxes and consulting.",
+  "revenue_q1": "Operating revenue inflows booked as «Выручка» with transaction date between 2025-01-01 and 2025-03-31.",
+  "revenue_q2": "Operating revenue inflows booked as «Выручка» with transaction date between 2025-04-01 and 2025-06-30.",
+  "revenue_q3": "Operating revenue inflows booked as «Выручка» with transaction date between 2025-07-01 and 2025-09-30.",
+  "revenue_q4": "Operating revenue inflows booked as «Выручка» with transaction date between 2025-10-01 and 2025-12-31.",
+  "debt_drawdown": "Loan/credit facility drawdowns and outstanding interest-bearing borrowings booked as debt proceeds (совокупный долг) during the covenant period."
+ },
+ "related_parties": {
+  "threshold_pct": 25.0,
+  "table": [
+   {
+    "name": "Beineu Holdings LLP",
+    "pct": 41.8
+   },
+   {
+    "name": "Mangystau Utilities LLP",
+    "pct": 24.3
+   },
+   {
+    "name": "Ural Turbine Works LLP",
+    "pct": 9.2
+   }
+  ],
+  "related": [
+   "Beineu Holdings LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "include",
+   "amount": 984918.94,
+   "category": "opex",
+   "counterparty": "Caspian Emergency Works LLP",
+   "reason": "Разовая статья (устранение последствий наводнения) ≥ $750,000 — добавляется обратно к EBITDA согласно Примечанию 8 окончательных примечаний к финансовой отчётности; отражено через ext('ebitda_addback_flood_remediation') в знаменателе Debt/EBITDA.",
+   "source": "957becbbee24",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Ковенантные пороги редакции Договора 2024 года (Ковенантный период 2024-01-01..2024-12-31)",
+   "why_ignored": "stale edition — НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ",
+   "source": "c68ecbebed2d",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "Записка о планировании аудита 2025 (рабочий проект) — не содержит проверенных цифр, никаких переклассификаций не применяется",
+   "why_ignored": "draft superseded",
+   "source": "8cf955b4c21a",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "Записка о планировании аудита 2024 (рабочий проект)",
+   "why_ignored": "draft superseded / stale edition",
+   "source": "ad23b7760a2c",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "Протокол Совета директоров Q4 2025 (рабочий проект, неподписанный) — бюджет столовой и замена холодильного оборудования",
+   "why_ignored": "draft superseded",
+   "source": "a8599436a3ad",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "Франшиза по страховому возмещению $587,342.16 («Tethys Marine Insurance JSC») как корректировка EBITDA",
+   "why_ignored": "ниже порога разовых статей $750,000 согласно Примечанию 8 — к EBITDA не прибавляется",
+   "source": "957becbbee24",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "EUR transactions are translated to USD at the National Bank rate in effect on the transaction date (Примечание 5 к финансовой отчётности); no period-average or closing-rate re-translation of income items.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "ebitda_addback_flood_remediation": 984918.94
+ },
+ "need_files": [],
+ "scenario": "B2"
+}

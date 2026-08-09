@@ -1,0 +1,112 @@
+{
+ "company": "Almaty Retail Group JSC",
+ "account_id": "ACC-7302",
+ "covenants": {
+  "6.1": {
+   "name": "Квартальный лимit маркетинговых расходов",
+   "formula": "max(cat('marketing_q1'), cat('marketing_q2'), cat('marketing_q3'), cat('marketing_q4'))",
+   "compliance_op": "<=",
+   "threshold": "300000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения Маркетинговыми расходами в любом отдельном финансовом квартале ... величины $300,000.00",
+   "notes": "Per-quarter test (rule 10): marketing category split into quarterly sub-categories. Includes items reclassified into Marketing by the FINAL agreed-upon-procedures report (AR-2025-0108), e.g. Tengri Brand Studio $146,448.46 (originally Consulting). Draft reclass of TXN-F2-0023 (Marketing->Rent) from interim worksheet AR-2025-6658 is superseded and NOT applied — quarantined."
+  },
+  "6.2": {
+   "name": "Springing Property Rental Cap",
+   "formula": "cat('rent')",
+   "compliance_op": "<=",
+   "threshold": "900000.0",
+   "applies_if": "(cat('payroll') / cat('revenue')) > 0.30",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Ограничение совокупных арендных платежей ... величиной $900,000.00 ... применяется только при условии, что совокупные расходы на оплату труда за тот же период превышают 30.0% of Revenue.",
+   "notes": "Springing covenant: tested only if payroll/revenue > 30%. If condition false, status is COMPLIANT but actual rent sum still reported. TXN-F2-0023 draft reclass into Rent is NOT applied (draft superseded)."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "400000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не вправе совершать Ограниченные платежи в пользу связанных сторон на совокупную сумму свыше $400,000.00",
+   "notes": "Related parties defined ONLY by KYC ownership table (rule 4), threshold 30.0% per this borrower's KYC dossier. Only Alatau Holdings LLP (37.2%) qualifies as related; Almaty Media Partners LLP (29.1%) and Tengri Brand Studio (11.8%) are below the 30.0% threshold and are NOT related parties, regardless of payment descriptions (e.g., the Tengri Brand Studio marketing payment is NOT a related-party payment)."
+  }
+ },
+ "category_definitions": {
+  "marketing_q1": "Ledger lines booked as Маркетинговые расходы (Marketing expenses) with txn date 2025-01-01 to 2025-03-31, including amounts reclassified into Marketing by the FINAL agreed-upon-procedures report AR-2025-0108 (e.g. Tengri Brand Studio consulting fee reclassified to Marketing).",
+  "marketing_q2": "Same as marketing_q1 for txn date 2025-04-01 to 2025-06-30.",
+  "marketing_q3": "Same as marketing_q1 for txn date 2025-07-01 to 2025-09-30.",
+  "marketing_q4": "Same as marketing_q1 for txn date 2025-10-01 to 2025-12-31.",
+  "rent": "Ledger lines booked as Арендные платежи (property/rental lease payments) for the covenant period 2025-01-01 to 2025-12-31.",
+  "payroll": "Ledger lines booked as расходы на оплату труда (payroll/wages) for the covenant period.",
+  "revenue": "Ledger lines booked as Выручка (revenue from ordinary operating activity) for the covenant period."
+ },
+ "related_parties": {
+  "threshold_pct": 30.0,
+  "table": [
+   {
+    "name": "Alatau Holdings LLP",
+    "pct": 37.2
+   },
+   {
+    "name": "Almaty Media Partners LLP",
+    "pct": 29.1
+   },
+   {
+    "name": "Tengri Brand Studio",
+    "pct": 11.8
+   }
+  ],
+  "related": [
+   "Alatau Holdings LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Tengri Brand Studio",
+    "amount": 146448.46
+   },
+   "from_cat": "consulting",
+   "to_cat": "marketing",
+   "source": "d3372ebab938 (AR-2025-0108 final AUP report, referenced by cfde3ac78646 audit final notes §8.1)",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Reclassify TXN-F2-0023 ($205,149.63) from Marketing to Rent",
+   "why_ignored": "Interim/draft worksheet (AR-2025-6658, 'ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ ... ЗАМЕНЕНА ОКОНЧАТЕЛЬНЫМ ОТЧЁТОМ') superseded by final report AR-2025-0108; the final report and FS notes do not carry this reclassification forward, so original classification (Marketing) is retained",
+   "source": "e55d3fc5ee14",
+   "txn_id": "TXN-F2-0023",
+   "proposed_from_cat": "marketing",
+   "proposed_to_cat": "rent"
+  },
+  {
+   "desc": "Prior credit agreement (2024, ACC-7302) covenant terms",
+   "why_ignored": "Stale edition stamped 'НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ' — void, thresholds not applicable to 2025 covenant period",
+   "source": "2bef13bc14a1",
+   "txn_id": null,
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated ledger txns converted to USD using the NBK (National Bank of Kazakhstan) reference rate on the transaction date, per the credit agreement (Art. 8) and FS Note 5 (currency translation policy); no printed EUR/USD conversion examples were provided in the supplied documents.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "F2"
+}

@@ -1,0 +1,133 @@
+[IMAGE CONTENT]
+The image is a simple, minimalist logo drawn in dark navy blue on a white background. It consists of a circular outline that is open at the top, where a solid filled circle (dot) sits centered above the gap, giving the appearance of a stylized lock, keyhole, or padlock shackle. Inside the circle, centered, is the capital letter "K" in a bold sans-serif typeface.
+[/IMAGE CONTENT]
+
+[IMAGE CONTENT]
+This is a figure, not a text document. The image shows a simple geometric logo composed of a dark navy blue square rotated 45 degrees to form a large diamond shape that fills the frame, with its four points touching the edges of the image. Inside this diamond, at the center, is a smaller solid diamond of the same dark navy color, separated from the outer diamond's border by a white diamond-shaped ring, creating a concentric nested diamond pattern against a white background.
+[/IMAGE CONTENT]
+
+## Zhaik Infrastructure Holding JSC
+
+Consolidated Financial Statements for the year ended 31 December 2025
+
+International Financial Reporting Standards as adopted by the Republic of Kazakhstan
+
+## Kokshe Audit Group LLP
+
+Auezov Street 4, Pavlodar, Kazakhstan
+
+## Independent Auditor's Report
+
+To the Shareholders of Zhaik Infrastructure Holding JSC:
+
+We have audited the consolidated financial statements of Zhaik Infrastructure Holding JSC and its subsidiaries, which comprise the consolidated statement of financial position as at 31 December 2025, and the consolidated statement of profit or loss and other comprehensive income for the year then ended. In our opinion, the accompanying consolidated financial statements present fairly, in all material respects, the consolidated financial position of the Group as at 31 December 2025 in accordance with International Financial Reporting Standards.
+
+Kokshe Audit Group LLP, Auezov Street 4, Pavlodar, Kazakhstan
+
+All amounts in thousands of United States dollars unless otherwise stated
+
+## Consolidated Statement of Profit or Loss and Other Comprehensive Income
+
+for the year ended 31 December 2025
+
+|                                     | 2025          | 2024          |
+|-------------------------------------|---------------|---------------|
+| Revenue                             | $148,920,000  | $139,104,000  |
+| Cost of sales                       | ($98,410,000) | ($92,880,000) |
+| Gross profit                        | $50,510,000   | $46,224,000   |
+| Distribution and logistics expenses | ($4,905,000)  | ($4,512,000)  |
+| General and administrative expenses | ($6,705,000)  | ($6,309,000)  |
+| Other income, net                   | $612,000      | $548,000      |
+| Depreciation and amortisation       | ($22,770,000) | ($21,313,000) |
+
+|                                         | 2025         | 2024         |
+|-----------------------------------------|--------------|--------------|
+| Operating profit (EBIT)                 | $16,742,000  | $14,638,000  |
+| Finance income                          | $405,000     | $372,000     |
+| Finance costs                           | ($8,214,000) | ($7,905,000) |
+| Share of profit of associates           | $288,000     | $254,000     |
+| Profit before income tax                | $9,221,000   | $7,359,000   |
+| Income tax expense                      | ($1,844,000) | ($1,472,000) |
+| PROFIT FOR THE YEAR                     | $7,377,000   | $5,887,000   |
+| Other comprehensive income / (loss)     | ($204,000)   | $118,000     |
+| TOTAL COMPREHENSIVE INCOME FOR THE YEAR | $7,173,000   | $6,005,000   |
+
+## Consolidated Statement of Financial Position
+
+as at 31 December 2025
+
+All amounts in thousands of United States dollars unless otherwise stated
+
+|                               | 2025         | 2024         |
+|-------------------------------|--------------|--------------|
+| NON-CURRENT ASSETS            |              |              |
+| Property, plant and equipment | $207,420,000 | $198,136,000 |
+| Right-of-use assets           | $11,240,000  | $10,418,000  |
+| Intangible assets             | $4,905,000   | $4,512,000   |
+| Investments in associates     | $3,118,000   | $2,904,000   |
+| Deferred tax assets           | $1,842,000   | $1,704,000   |
+| Total non-current assets      | $228,525,000 | $217,674,000 |
+| CURRENT ASSETS                |              |              |
+| Inventories                   | $12,905,000  | $11,884,000  |
+| Trade and other receivables   | $24,118,000  | $22,405,000  |
+| Prepayments                   | $3,240,000   | $2,918,000   |
+| Cash and cash equivalents     | $11,147,000  | $9,072,000   |
+| Total current assets          | $51,410,000  | $46,279,000  |
+| TOTAL ASSETS                  | $279,935,000 | $263,953,000 |
+| EQUITY                        |              |              |
+| Share capital                 | $60,000,000  | $60,000,000  |
+| Retained earnings             | $52,118,000  | $44,741,000  |
+| Other reserves                | $3,240,000   | $3,444,000   |
+
+|                                 | 2025         | 2024         |
+|---------------------------------|--------------|--------------|
+| Total equity                    | $115,358,000 | $108,185,000 |
+| NON-CURRENT LIABILITIES         |              |              |
+| Long-term borrowings            | $62,905,000  | $59,118,000  |
+| Lease liabilities (non-current) | $14,240,000  | $13,405,000  |
+| Deferred tax liabilities        | $6,118,000   | $5,704,000   |
+| Total non-current liabilities   | $83,263,000  | $78,227,000  |
+| CURRENT LIABILITIES             |              |              |
+| Short-term borrowings           | $28,905,000  | $27,118,000  |
+| Lease liabilities (current)     | $5,240,000   | $4,905,000   |
+| Trade and other payables        | $42,118,000  | $39,905,000  |
+| Current tax payable             | $2,905,000   | $2,704,000   |
+| Provisions                      | $2,146,000   | $2,909,000   |
+| Total current liabilities       | $81,314,000  | $77,541,000  |
+| TOTAL EQUITY AND LIABILITIES    | $279,935,000 | $263,953,000 |
+
+## Note 6 - Segment Information
+
+The Group's pipeline services operating segment is conducted through Zhaik Pipeline Services JSC, which operates and maintains the Group's trunk pipeline and pumping infrastructure in western Kazakhstan.
+
+| Selected Operating Data               | Year ended 31 Dec 2025   |
+|---------------------------------------|--------------------------|
+| Trunk pipeline under management (km)  | 2,340                    |
+| Pumping stations in operation         | 14                       |
+| Metering and custody transfer points  | 31                       |
+| Average headcount during the year     | 884                      |
+| Pipeline availability during the year | 97%                      |
+
+Operating data are presented for the standalone subsidiary and are unaudited. The subsidiary's financial results are consolidated in full within these financial statements.
+
+## Note 7 Property; Plant and Equipment
+
+There were no disposals of property plant and equipment during the year:
+
+Movement in net book value year ended 2025-12-31
+
+Net book value at the beginning of the year
+
+Depreciation charge for the year
+
+Net book value at the end of the year
+
+4
+
+$198,135,724.83
+
+$22,769,549.53
+
+5207,419,710.88
+
+ZHAIK INFRASTRUCTURE HOLDING JSC · CONSOLIDATED FINANCIAL STATEMENTS · YEAR ENDED 31 DECEMBER 2025

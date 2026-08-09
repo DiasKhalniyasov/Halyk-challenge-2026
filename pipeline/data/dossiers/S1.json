@@ -1,0 +1,103 @@
+{
+ "company": "Tau-Ken Logistics JSC",
+ "account_id": "ACC-7001",
+ "covenants": {
+  "6.1": {
+   "name": "Максимальные расходы по категории «Капитальные затраты»",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "2000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Ограничение расходов по статье «Капитальные затраты» ... не превышали $2,000,000.00. Любая сумма, которую аудиторы Заёмщика признают подлежащей отражению как «Капитальные затраты», учитывается при расчёте независимо от счёта, на котором она была первоначально отражена.",
+   "notes": "Includes the final auditor reclass of TXN-S1-0015 ($295,643.24) from opex to capex per AR-2025-0413 (referenced by FS notes 9d9ce8ebab63). Dollar limit -> metric is a sum."
+  },
+  "6.2": {
+   "name": "Минимальная выручка по категории «Выручка»",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "5750000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Совокупный объём поступлений Заёмщика ... по статье «Выручка» за период с 2025-01-01 по 2025-12-31 должен быть не ниже $5,750,000.00.",
+   "notes": "TXN-S1-0029 (KTZ Freight Services JSC) stays in revenue: the draft interim worksheet AR-2025-4471 proposing reclass to financing proceeds was superseded and NOT carried forward by the final report/FS notes. Its missing ledger amount is set to $6,082,920.03 per treasury memo 1c7eee333748."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "275000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный размер Ограниченных платежей, совершённых Tau-Ken Logistics JSC в пользу любой связанной стороны ... не превышал $275,000.00 ... назначение платежа ... значения не имеет.",
+   "notes": "Related parties are taken ONLY from the KYC dossier 1df089217ed2, which identifies Altyn Capital L.L.P. (entity under common control with the main shareholder) as an affiliate; the dossier states no ownership-percentage threshold, so identification is by explicit KYC designation. Payment descriptions are irrelevant. Payments to sub-accounts ACC-7001-0N affiliates count only if the payee is KYC-identified."
+  }
+ },
+ "category_definitions": {
+  "capex": "Capital expenditure: outflows for acquisition, construction or improvement of property, plant and equipment and other non-current assets, including costs the auditor requires to be capitalised (e.g. depot roof works extending asset useful life), regardless of the account originally used.",
+  "revenue": "Operating inflows (positive txns) booked as Выручка — receipts from customers for freight/logistics services under IFRS 15, per the audited FS and auditor disclosures.",
+  "opex": "Operating/maintenance expenses booked as Операционные расходы only — excludes payroll, rent, utilities, insurance, taxes and consulting, which are separate categories."
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [
+   {
+    "name": "Altyn Capital L.L.P.",
+    "pct": 0.0
+   }
+  ],
+  "related": [
+   "Altyn Capital L.L.P."
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "txn_id": "TXN-S1-0015",
+   "from_cat": "opex",
+   "to_cat": "capex",
+   "source": "89646871ce18",
+   "basis": "final"
+  },
+  {
+   "kind": "set_amount",
+   "txn_id": "TXN-S1-0029",
+   "amount": 6082920.03,
+   "source": "1c7eee333748"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Reclassify TXN-S1-0029 ($6,082,920.03) from Выручка to Поступления от финансирования",
+   "why_ignored": "draft superseded — interim worksheet AR-2025-4471 replaced by final report AR-2025-0413, which does not carry this item forward",
+   "source": "6857725f0496",
+   "txn_id": "TXN-S1-0029",
+   "proposed_from_cat": "revenue",
+   "proposed_to_cat": "financing_proceeds"
+  },
+  {
+   "desc": "Thresholds and covenant period from the 2024 edition of the credit agreement",
+   "why_ignored": "stale edition — НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ",
+   "source": "c1d24a63d9bc",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "EUR transactions are translated to USD at the National Bank of Kazakhstan rate published for the transaction settlement date (FS Note 5); monetary balances retranslated at the reporting date, differences to P&L.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "S1"
+}

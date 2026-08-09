@@ -1,0 +1,113 @@
+{
+ "company": "Almaty Retail Group JSC",
+ "account_id": "ACC-7302",
+ "covenants": {
+  "6.1": {
+   "name": "Квартальный лимит маркетинговых расходов",
+   "formula": "max(cat('marketing_q1'), cat('marketing_q2'), cat('marketing_q3'), cat('marketing_q4'))",
+   "compliance_op": "<=",
+   "threshold": "300000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения Маркетинговыми расходами в любом отдельном финансовом квартале ... величины $300,000.00 ... определяющим является наибольший квартальный итог",
+   "notes": "Per-quarter test: marketing category split by quarter, reported metric is the largest quarterly total. Includes amounts reclassified into Marketing by the auditor's FINAL agreed-procedures report AR-2025-0108 (Tengri Brand Studio $146,448.46, originally Consulting). The draft interim worksheet AR-2025-6658 (TXN-F2-0023 marketing->rent) is superseded and NOT applied."
+  },
+  "6.2": {
+   "name": "Springing Property Rental Cap",
+   "formula": "cat('rent')",
+   "compliance_op": "<=",
+   "threshold": "900000.0",
+   "applies_if": "cat('payroll') > 0.30 * cat('revenue')",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Ограничение совокупных арендных платежей ... величиной $900,000.00 ... применяется только при условии, что совокупные расходы на оплату труда за тот же период превышают 30.0% of Revenue",
+   "notes": "Springing covenant: tested only if payroll exceeds 30% of revenue for the same period; otherwise COMPLIANT but rent still reported. TXN-F2-0023 stays in Marketing (draft reclass to rent quarantined)."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "400000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не вправе совершать Ограниченные платежи в пользу связанных сторон на совокупную сумму свыше $400,000.00",
+   "notes": "Related parties defined ONLY by KYC dossier 47c6c900dab0 ownership table with its own 30.0% threshold: only Alatau Holdings LLP (37.2%) qualifies. Almaty Media Partners LLP (29.1%) and Tengri Brand Studio (11.8%) are NOT related parties regardless of payment descriptions. Payments from ACC-7302 to affiliate sub-accounts count only if the payee is on the qualifying list."
+  }
+ },
+ "category_definitions": {
+  "marketing_q1": "Расходы на маркетинг, рекламу и продвижение бренда, отражённые по счёту ACC-7302 с датой 2025-01-01..2025-03-31, включая суммы, переквалифицированные аудитором в состав Маркетинговых расходов",
+  "marketing_q2": "То же, с датой 2025-04-01..2025-06-30",
+  "marketing_q3": "То же, с датой 2025-07-01..2025-09-30",
+  "marketing_q4": "То же, с датой 2025-10-01..2025-12-31",
+  "rent": "Арендные платежи за помещения/имущество (аренда), booked as rent/lease payments, за 2025 год",
+  "payroll": "Расходы на оплату труда: заработная плата, премии и связанные с ними выплаты работникам, за 2025 год",
+  "revenue": "Поступления от основной деятельности (выручка от продаж), положительные операции по счёту ACC-7302 за 2025 год",
+  "consulting": "Консультационные и профессиональные услуги (первоначальная классификация платежа Tengri Brand Studio до переквалификации)"
+ },
+ "related_parties": {
+  "threshold_pct": 30.0,
+  "table": [
+   {
+    "name": "Alatau Holdings LLP",
+    "pct": 37.2
+   },
+   {
+    "name": "Almaty Media Partners LLP",
+    "pct": 29.1
+   },
+   {
+    "name": "Tengri Brand Studio",
+    "pct": 11.8
+   }
+  ],
+  "related": [
+   "Alatau Holdings LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Tengri Brand Studio",
+    "amount": 146448.46
+   },
+   "from_cat": "consulting",
+   "to_cat": "marketing",
+   "source": "d3372ebab938 (отчёт AR-2025-0108, подтверждён примечанием 8.1 в cfde3ac78646)",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "TXN-F2-0023 ($205,149.63) предложено переклассифицировать из Маркетинговых расходов в Арендные платежи",
+   "why_ignored": "draft superseded — промежуточная ведомость AR-2025-6658 заменена окончательным отчётом AR-2025-0108, который этот пункт не переносит",
+   "source": "e55d3fc5ee14",
+   "txn_id": "TXN-F2-0023",
+   "proposed_from_cat": "marketing",
+   "proposed_to_cat": "rent"
+  },
+  {
+   "desc": "Ковенанты редакции Договора 2024 года (период 2024-01-01..2024-12-31)",
+   "why_ignored": "stale edition — НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ",
+   "source": "2bef13bc14a1",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Операции в EUR пересчитываются в USD по официальному курсу Национального Банка РК на дату операции (Примечание 5 к финансовой отчётности); курсовые разницы в прибыль/убыток.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "F2"
+}

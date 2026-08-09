@@ -6,6 +6,7 @@ import concurrent.futures
 import csv
 import json
 import pathlib
+import re
 
 from llm import llm
 
@@ -83,7 +84,33 @@ borrower from its documents. Data facts:
      clause explicitly excludes them — write the denominator as the sum of all component
      categories.
   9. ADD-BACKS apply only to items actually deducted through the formula's categories; an
-     item booked in a category the formula does not subtract is NOT added back.
+     item booked in a category the formula does not subtract is NOT added back — UNLESS the
+     clause itself mandates the add-back ("увеличенную на разовые статьи, добавляемые
+     аудиторами", "increased by one-off items added back by the auditors"). A mandated
+     add-back is applied as written even when the item sits outside the subtracted
+     categories, subject to any cap the clause states (e.g. "не более 5% of Revenue" ->
+     min(addback, 0.05 * cat('revenue'))).
+ 10. SUB-PERIOD TESTS: cat() sums a WHOLE period — it has no date grouping. When a clause
+     tests a metric per quarter ("за любой финансовый квартал", "in any single fiscal
+     quarter"), never write the whole-period sum against a per-quarter limit: that silently
+     turns a quarterly test into an annual one. Split the CATEGORY instead — name the
+     categories <base>_q1 .. <base>_q4 and define each in category_definitions with its
+     date range, so the classifier assigns every txn to the quarter of its date. Then:
+       "Выручка за любой квартал не ниже $3,000,000" ->
+         formula "min(cat('revenue_q1'), cat('revenue_q2'), cat('revenue_q3'), cat('revenue_q4'))",
+         compliance_op ">=", threshold 3000000.0
+       "маркетинговые расходы любого квартала не выше $300,000" -> same with max(...), "<=".
+     A metric that also needs the period total writes it as the sum of the four quarter
+     categories — after the split, the unsplit <base> category no longer exists.
+ 11. MULTI-LIMB VERDICTS: a clause may make the verdict depend on TWO tests while naming
+     only one of them as the reported/disclosed metric. formula is always the NAMED metric
+     (that is what "actual" must report); never drop the other limb.
+     - AND ("если и только если ... одновременно ... оба условия"): the other limb goes into
+       applies_if, so the named metric is only tested when the other limb is breached.
+     - OR ("либо (a) ... либо (b)", "любого из следующих обстоятельств"): applies_if stays
+       null and the other limb is folded into threshold as a python conditional that forces
+       a breach whenever it trips, e.g. metric DSCR, ">= 1.30 unless Debt/EBITDA > 3.00":
+         threshold "1.30 if (cat('debt_drawdown') / (cat('revenue') - cat('opex'))) <= 3.00 else 1e18"
 - The formula must compute the covenant's ACTUAL metric (the value compared to the limit),
   as a POSITIVE number (use abs sums). Ratios plain numbers, sums in USD.
 - METRIC FORM: if the clause caps/floors X at a COEFFICIENT of Y (e.g. "0.04x Revenue",
@@ -114,19 +141,34 @@ def build_index():
     )
 
 
+# document kinds that can carry covenant-relevant facts; anything else stays out
+# of a borrower's dossier even when it names the borrower
+OWNED_TYPES = {"credit_agreement", "audit_final", "audit_draft", "kyc_dossier",
+               "financial_statement", "memo"}
+
+
+def _norm(s):
+    return re.sub(r"[^a-z0-9]", "", (s or "").lower())
+
+
 def docs_for(acc):
-    keep, quarantine = [], []
-    for r in REG:
-        if r.get("account_id", "").startswith(acc):
-            (quarantine if r.get("is_stale") else keep).append(r["file"])
-    return keep, quarantine
+    own = [r for r in REG if r.get("account_id", "").startswith(acc)]
+    company = next((r.get("company") for r in own
+                    if r["doc_type"] == "credit_agreement" and not r.get("is_stale")), "")
+    # treasury memos, FS notes and some final audit reports name the borrower but
+    # print no account id — account-only matching silently drops them
+    if company:
+        own += [r for r in REG
+                if not r.get("account_id") and r["doc_type"] in OWNED_TYPES
+                and _norm(r.get("company")) == _norm(company)]
+    keep = [r["file"] for r in own if not r.get("is_stale")]
+    quarantine = [r["file"] for r in own if r.get("is_stale")]
+    return keep, quarantine, company or "?"
 
 
 def extract(sc):
     acc = SCENARIOS[sc]
-    keep, quar = docs_for(acc)
-    company = next((r.get("company") for r in REG
-                    if r.get("account_id") == acc and not r.get("is_stale")), "?")
+    keep, quar, company = docs_for(acc)
 
     def render(files, extra=()):
         parts = []
@@ -162,6 +204,15 @@ def extract(sc):
                     out.append(f"ledger row {_r['txn_id']} has an EMPTY amount; a FINAL "
                                f"audit/treasury document states its actual amount — find it "
                                f"and add a set_amount adjustment")
+        # a per-quarter clause whose formula is a whole-period sum silently becomes
+        # an annual test (rule 10): the metric must be built from *_qN categories
+        for cl, cov in (d.get("covenants") or {}).items():
+            blob = f"{cov.get('clause_quote', '')} {cov.get('name', '')} {cov.get('notes', '')}"
+            expr = f"{cov.get('formula', '')} {cov.get('threshold', '')} {cov.get('applies_if') or ''}"
+            if _re.search(r"кварта|quarter", blob, _re.I) and not _re.search(r"_q[1-4]'", expr):
+                out.append(f"covenant {cl} is tested per quarter but its formula/threshold use "
+                           f"whole-period cat() sums — split the category into <base>_q1..<base>_q4 "
+                           f"(define each with its date range) and take min()/max() over them, per rule 10")
         for k in set(_re.findall(r"ext\('(\w+)'\)", covs)):
             if not d.get("external_values", {}).get(k):
                 out.append(f"formula uses ext('{k}') but external_values has no non-zero value "

@@ -1,0 +1,128 @@
+[IMAGE CONTENT]
+This is a simple logo image consisting of a dark teal circular outline enclosing three vertical bars of varying heights, resembling a bar chart or signal-strength indicator. The bars are also dark teal: the left bar is short, the middle bar is tall, and the right bar is of medium-tall height. There is no text in the image.
+[/IMAGE CONTENT]
+
+[IMAGE CONTENT]
+The image is a small logo consisting of two chevron-like shapes stacked vertically: an upper dark navy blue angled bar forming an inverted "V" and, below it, a wider grayish-blue chevron of the same shape, together suggesting a stylized mountain peak or arrow. Beneath these shapes, the bold dark navy letters "AGH" are centered on a white background.
+[/IMAGE CONTENT]
+
+## Atameken Grain Holdings JSC
+
+Consolidated Financial Statements for the year ended 31 December 2025
+
+International Financial Reporting Standards as adopted by the Republic of Kazakhstan
+
+## Zhetysu Audit &amp; Advisory LLP
+
+Mangilik El Avenue 11, Astana, Kazakhstan
+
+## Independent Auditor's Report
+
+To the Shareholders of Atameken Grain Holdings JSC:
+
+We have audited the consolidated financial statements of Atameken Grain Holdings JSC and its subsidiaries (the 'Group'), which comprise the consolidated statement of financial position as at 31 December 2025, and the consolidated statements of profit or loss, changes in equity and cash flows for the year then ended, and notes, comprising significant accounting policies and other explanatory information. In our opinion, the accompanying consolidated financial statements present fairly, in all material respects, the consolidated financial position of the Group as at 31 December 2025, and its consolidated financial performance and cash flows for the year then ended in accordance with International Financial Reporting Standards.
+
+Zhetysu Audit &amp; Advisory LLP, Mangilik El Avenue 11, Astana, Kazakhstan
+
+All amounts in United States dollars unless otherwise stated
+
+## Consolidated Statement of Profit or Loss and Other Comprehensive Income
+
+for the year ended 31 December 2025
+
+|                                     | 2025          | 2024          |
+|-------------------------------------|---------------|---------------|
+| Revenue                             | $132,412,000  | $122,908,000  |
+| Cost of sales                       | ($96,304,000) | ($89,104,000) |
+| Gross profit                        | $36,108,000   | $33,804,000   |
+| Distribution and logistics expenses | ($6,218,000)  | ($5,804,000)  |
+| General and administrative expenses | ($4,899,000)  | ($4,512,000)  |
+| Other income, net                   | $512,000      | $468,000      |
+
+|                                         | 2025          | 2024          |
+|-----------------------------------------|---------------|---------------|
+| Depreciation and amortisation           | ($18,751,000) | ($17,389,000) |
+| Operating profit (EBIT)                 | $6,752,000    | $6,931,000    |
+| Finance income                          | $314,000      | $287,000      |
+| Finance costs                           | ($4,204,000)  | ($3,891,000)  |
+| Share of profit of associates           | $319,000      | $284,000      |
+| Profit before income tax                | $3,181,000    | $2,827,000    |
+| Income tax expense                      | ($636,000)    | ($565,000)    |
+| PROFIT FOR THE YEAR                     | $2,545,000    | $2,262,000    |
+| Other comprehensive income / (loss)     | $187,000      | ($43,000)     |
+| TOTAL COMPREHENSIVE INCOME FOR THE YEAR | $2,732,000    | $2,219,000    |
+
+## Consolidated Statement of Financial Position
+
+as at 31 December 2025
+
+All amounts in United States dollars unless otherwise stated
+
+|                               | 31 Dec 2025   | 31 Dec 2024   |
+|-------------------------------|---------------|---------------|
+| NON-CURRENT ASSETS            |               |               |
+| Property, plant and equipment | $92,304,000   | $85,891,000   |
+| Right-of-use assets           | $11,204,000   | $10,387,000   |
+| Intangible assets             | $2,312,000    | $2,087,000    |
+| Investments in associates     | $6,891,000    | $6,324,000    |
+| Deferred tax assets           | $1,412,000    | $1,278,000    |
+| Total non-current assets      | $114,123,000  | $105,967,000  |
+| CURRENT ASSETS                |               |               |
+| Inventories                   | $48,304,000   | $44,208,000   |
+| Trade and other receivables   | $31,104,000   | $28,891,000   |
+| Advances paid                 | $4,218,000    | $3,904,000    |
+| Cash and cash equivalents     | $16,953,000   | $8,990,000    |
+| Total current assets          | $100,579,000  | $85,993,000   |
+| TOTAL ASSETS                  | $214,702,000  | $191,960,000  |
+| EQUITY                        |               |               |
+| Share capital                 | $20,000,000   | $20,000,000   |
+| Retained earnings             | $65,803,000   | $51,412,000   |
+
+|                                 | 31 Dec 2025   | 31 Dec 2024   |
+|---------------------------------|---------------|---------------|
+| Translation and other reserves  | $4,197,000    | $3,910,000    |
+| Total equity                    | $90,000,000   | $75,322,000   |
+| NON-CURRENT LIABILITIES         |               |               |
+| Long-term borrowings            | $13,017,000   | $11,893,000   |
+| Lease liabilities (non-current) | $13,599,000   | $12,488,000   |
+| Deferred tax liabilities        | $3,987,000    | $3,612,000    |
+| Total non-current liabilities   | $30,603,000   | $27,993,000   |
+| CURRENT LIABILITIES             |               |               |
+| Short-term borrowings           | $14,385,000   | $13,204,000   |
+| Trade and other payables        | $22,104,000   | $20,891,000   |
+| Lease liabilities (current)     | $46,721,000   | $43,004,000   |
+| Advances received               | $7,104,000    | $6,987,000    |
+| Income tax payable              | $3,785,000    | $4,559,000    |
+| Total current liabilities       | $94,099,000   | $88,645,000   |
+| TOTAL LIABILITIES AND EQUITY    | $214,702,000  | $191,960,000  |
+
+## Note 6 - Segment Information
+
+The Group's principal operating segment is its grain origination, storage and export subsidiary, Qyzylorda Grain Logistics JSC ('KGE'). KGE operates elevator facilities across the Kyzylorda region with aggregate licensed storage capacity of 540,000 tonnes. Segment results are reported to the Group's chief operating decision-maker on a basis consistent with the consolidated financial statements above; the operational metrics below are provided for context and are not a substitute for the audited financial statements.
+
+| Selected KGE Operating Data            | Year ended 31 Dec 2025   |
+|----------------------------------------|--------------------------|
+| Licensed storage capacity (tonnes)     | 540,000                  |
+| Grain elevator facilities in operation | 11                       |
+| Rail loading terminals                 | 6                        |
+| Average headcount during the year      | 418                      |
+| Storage capacity utilisation           | 88%                      |
+
+Operating data are presented for the standalone subsidiary and are unaudited. The subsidiary's financial results are consolidated within the Group statements above.
+
+## Note 7 Selected Financial Information
+
+The following selected figures are presented for informational purposes and are not otherwise reflected as separate line items in the consolidated statements above:
+
+|                                                    | Year ended 2025-12-31   |
+|----------------------------------------------------|-------------------------|
+| Bank loans and other borrowings non-current        | $13,016,672.14          |
+| Bank loans and other borrowings current            | $14,385,313.95          |
+| Obligations under finance leases non-current       | $13,599,212.72          |
+| Obligations under finance leases current           | $46,721,092.09          |
+| Operating for the year profit                      | $6,752,392.91           |
+| Depreciation and amortisation expense for the year | $18,751,432.86          |
+
+4
+
+ATAMEKEN GRAIN HOLDINGS JSC · CONSOLIDATED FINANCIAL STATEMENTS · YEAR ENDED 31 DECEMBER 2025

@@ -1,0 +1,141 @@
+[IMAGE CONTENT]
+The image is a small, simple logo consisting of a series of concentric semicircular arcs forming a rainbow-like arch, rendered in muted grayish-blue and lighter gray tones, sitting above a horizontal dark navy bar that serves as a baseline. The arch is composed of several nested bands of alternating shades, with the outermost arcs in lighter gray and inner arcs in darker slate blue, all set against a plain white background.
+[/IMAGE CONTENT]
+
+[IMAGE CONTENT]
+This is a small logo/icon image showing a stylized arch or rainbow design: three concentric semicircular arcs in dark teal/green on a light gray background, with the arcs open at the bottom, resting above a horizontal dark teal bar that spans the width of the image. No text is present.
+[/IMAGE CONTENT]
+
+## Ereymentau Energy Holding JSC
+
+Consolidated Financial Statements for the year ended 31 December 2025
+
+International Financial Reporting Standards as adopted by the Republic of Kazakhstan
+
+## Northern Steppe Assurance LLP
+
+Kenesary Street 47, Astana, Kazakhstan
+
+## Independent Auditor's Report
+
+To the Shareholders of Ereymentau Energy Holding JSC:
+
+We have audited the consolidated financial statements of Ereymentau Energy Holding JSC and its subsidiaries, which comprise the consolidated statement of financial position as at 31 December 2025, and the consolidated statement of profit or loss and other comprehensive income for the year then ended. In our opinion, the accompanying consolidated financial statements present fairly, in all material respects, the consolidated financial position of the Group as at 31 December 2025 in accordance with International Financial Reporting Standards.
+
+Northern Steppe Assurance LLP, Kenesary Street 47, Astana, Kazakhstan
+
+All amounts in thousands of United States dollars unless otherwise stated
+
+## Consolidated Statement of Profit or Loss and Other Comprehensive Income
+
+for the year ended 31 December 2025
+
+|                                        | 2025          | 2024          |
+|----------------------------------------|---------------|---------------|
+| Revenue                                | $96,420,000   | $89,338,000   |
+| Cost of sales                          | ($48,240,000) | ($45,102,000) |
+| Gross profit                           | $48,180,000   | $44,236,000   |
+| Distribution and transmission expenses | ($4,120,000)  | ($3,845,000)  |
+| General and administrative expenses    | ($11,715,000) | ($10,908,000) |
+| Other income, net                      | $561,000      | $482,000      |
+| Depreciation and amortisation          | ($25,466,000) | ($23,704,000) |
+
+|                                         | 2025         | 2024         |
+|-----------------------------------------|--------------|--------------|
+| Operating profit (EBIT)                 | $7,440,000   | $6,261,000   |
+| Finance income                          | $214,000     | $188,000     |
+| Finance costs                           | ($5,180,000) | ($4,802,000) |
+| Share of profit of associates           | $128,000     | $104,000     |
+| Profit before income tax                | $2,602,000   | $1,751,000   |
+| Income tax expense                      | ($546,000)   | ($368,000)   |
+| PROFIT FOR THE YEAR                     | $2,056,000   | $1,383,000   |
+| Other comprehensive income / (loss)     | ($94,000)    | $162,000     |
+| TOTAL COMPREHENSIVE INCOME FOR THE YEAR | $1,962,000   | $1,545,000   |
+
+## Consolidated Statement of Financial Position
+
+as at 31 December 2025
+
+All amounts in thousands of United States dollars unless otherwise stated
+
+|                               | 2025         | 2024         |
+|-------------------------------|--------------|--------------|
+| NON-CURRENT ASSETS            |              |              |
+| Property, plant and equipment | $153,844,000 | $147,596,000 |
+| Right-of-use assets           | $12,405,000  | $11,338,000  |
+| Intangible assets             | $2,118,000   | $1,940,000   |
+| Investments in associates     | $3,640,000   | $3,412,000   |
+| Deferred tax assets           | $1,905,000   | $1,744,000   |
+| Total non-current assets      | $173,912,000 | $166,030,000 |
+| CURRENT ASSETS                |              |              |
+| Inventories                   | $8,420,000   | $7,905,000   |
+| Trade and other receivables   | $17,338,000  | $16,102,000  |
+| Prepayments                   | $2,905,000   | $2,644,000   |
+| Cash and cash equivalents     | $11,204,000  | $10,338,000  |
+| Total current assets          | $39,867,000  | $36,989,000  |
+| TOTAL ASSETS                  | $213,779,000 | $203,019,000 |
+| EQUITY                        |              |              |
+| Share capital                 | $38,000,000  | $38,000,000  |
+| Retained earnings             | $14,905,000  | $13,204,000  |
+| Other reserves                | $1,338,000   | $1,432,000   |
+
+|                                 | 2025         | 2024         |
+|---------------------------------|--------------|--------------|
+| Total equity                    | $54,243,000  | $52,636,000  |
+| NON-CURRENT LIABILITIES         |              |              |
+| Long-term borrowings            | $15,939,000  | $14,802,000  |
+| Lease liabilities (non-current) | $25,787,000  | $23,914,000  |
+| Deferred tax liabilities        | $4,118,000   | $3,806,000   |
+| Total non-current liabilities   | $45,844,000  | $42,522,000  |
+| CURRENT LIABILITIES             |              |              |
+| Short-term borrowings           | $17,111,000  | $15,904,000  |
+| Lease liabilities (current)     | $59,611,000  | $55,338,000  |
+| Trade and other payables        | $31,905,000  | $29,844,000  |
+| Current tax payable             | $1,240,000   | $1,088,000   |
+| Provisions                      | $3,825,000   | $5,687,000   |
+| Total current liabilities       | $113,692,000 | $107,861,000 |
+| TOTAL EQUITY AND LIABILITIES    | $213,779,000 | $203,019,000 |
+
+## Note 6 - Segment Information
+
+The Group's principal generation segment is its thermal power subsidiary, Ekibastuz Power Assets JSC, which operates the Group's generating units and associated grid connection assets in the Pavlodar region.
+
+| Selected Operating Data            | Year ended 31 Dec 2025   |
+|------------------------------------|--------------------------|
+| Installed generating capacity (MW) | 1,240                    |
+| Net electricity dispatched (GWh)   | 6,905                    |
+| Generating units in operation      | 6                        |
+| Average headcount during the year  | 884                      |
+| Average annual load factor         | 63%                      |
+
+Operating data are presented for the standalone subsidiary and are unaudited. The subsidiary's financial results are consolidated in full within these financial statements.
+
+## Note 7 Selected Financial Information
+
+The following selected figures are presented for informational purposes and are not otherwise reflected as separate line items in the consolidated statements above:
+
+|                                                    | Year ended 2025-12-31   |
+|----------------------------------------------------|-------------------------|
+| Bank loans and other borrowings non-current        | $15,938,872.04          |
+| Bank loans and other borrowings current            | $17,110,720.58          |
+| Obligations under finance leases non-current       | $25,786,716.67          |
+| Obligations under finance leases current           | $59,611,073.32          |
+| Operating for the year profit                      | $7,439,518.23           |
+| Depreciation and amortisation expense for the year | $25,465,600.21          |
+
+## Note 7 Property Plant and Equipment
+
+There were no disposals of property; plant and equipment during the year:
+
+Movement in net book value year ended 2025-12-31
+
+| Net book value at the beginning of the year   | $147,596,498.36   |
+|-----------------------------------------------|-------------------|
+| Depreciation charge for the year              | $21,365,208.91    |
+| Net book value at the end of the year         | $153,844,194.18   |
+
+[IMAGE CONTENT]
+The image is a blank light-gray square with a thin darker gray border and no visible text, figures, or markings of any kind.
+[/IMAGE CONTENT]
+
+EREYMENTAU ENERGY HOLDING JSC · CONSOLIDATED FINANCIAL STATEMENTS · YEAR ENDED 31 DECEMBER 2025

@@ -1,0 +1,107 @@
+{
+ "company": "Shymkent Textile Combine JSC",
+ "account_id": "ACC-7603",
+ "covenants": {
+  "6.1": {
+   "name": "Maximum Adjusted Leverage Ratio (with guarantees)",
+   "formula": "(cat('debt_drawdown') + ext('guarantees_outstanding')) / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Скорректированный коэффициент долговой нагрузки значения 3.00x ... Скорректированный общий долг ... вместе с совокупным объёмом обязательств Заёмщика по всем поручительствам ... EBITDA означает Выручку за вычетом Операционных расходов",
+   "notes": "Adjusted Total Debt = borrower's drawn financial debt (debt_drawdown category) + off-ledger guarantee obligations disclosed in audit note 10.1 ($1,743,286.47, not booked as a ledger txn). EBITDA is narrowly Revenue minus Operating expenses only (no payroll/rent/utilities/insurance/taxes/consulting subtracted), per FS Note 8ac805999373 and current (2025, unstamped) credit agreement 0c662186139a. 2024 agreement 809df5e7e6fa is void and ignored."
+  },
+  "6.2": {
+   "name": "Maximum Consulting Services to EBITDA",
+   "formula": "cat('consulting') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "0.20",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения совокупностью Консультационных услуг ... значения 0.20x, выраженного как кратное к EBITDA",
+   "notes": "Consulting Services classification follows the covenant-basis classification in audited FS notes/final agreed-procedures report, not the borrower's own book. Includes the $217,695.10 payment to Kazyna Brand Studio LLP reclassified from marketing to consulting per final report AR-2025-0109 and FS Note 9.1. TXN-J3-0042 remains classified as consulting per final FS Note 9.2 (reclass to opex proposed but rejected)."
+  },
+  "6.3": {
+   "name": "Maximum Aggregate Premises Costs (Rent + Utilities + Insurance)",
+   "formula": "cat('rent') + cat('utilities') + cat('insurance')",
+   "compliance_op": "<=",
+   "threshold": "700000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения Совокупными расходами на содержание помещений ... значения $700,000.00 ... сумма всех Арендных платежей ... Коммунальные услуги ... Страховых премий",
+   "notes": "Narrow sum of only the three named categories (rent, utilities, insurance) — no other opex included."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger txns booked as sales/operating revenue inflows from customers (positive, non-financing).",
+  "opex": "Ledger txns booked strictly as operating/maintenance expenses — excludes payroll, rent, utilities, insurance, taxes, consulting, which are their own separate categories.",
+  "debt_drawdown": "Ledger txns representing principal amounts of Financial Indebtedness (loan drawdowns) recorded on the borrower's books during the covenant period.",
+  "consulting": "Ledger txns for consulting, advisory, retainer, and similar professional-services contracts, per the covenant-basis classification adopted in the final audit report/FS notes (includes reclassified marketing payment to Kazyna Brand Studio LLP; excludes payments not confirmed by final report).",
+  "rent": "Ledger txns for lease/rental payments for premises occupied by the borrower.",
+  "utilities": "Ledger txns for utility service payments related to occupied premises.",
+  "insurance": "Ledger txns for insurance premiums paid on the borrower's property and premises."
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [],
+  "related": []
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Kazyna Brand Studio LLP",
+    "amount": 217695.1
+   },
+   "from_cat": "opex",
+   "to_cat": "consulting",
+   "source": "463334f6c266 (final agreed-procedures report AR-2025-0109); confirmed in 8ac805999373 FS Note 9.1",
+   "basis": "final"
+  },
+  {
+   "kind": "include",
+   "amount": 1743286.47,
+   "category": "debt_drawdown",
+   "counterparty": "n/a (off-ledger guarantee obligations)",
+   "reason": "Disclosed aggregate guarantee obligation for covenant aggregation purposes (Note 10.1), not booked as a ledger transaction; added to Adjusted Total Debt per Section 6.1 definition.",
+   "source": "8ac805999373 FS Note 10.1"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Reclassify TXN-J3-0030 ($7,212,928.03) from Поступления от финансирования (financing proceeds) to Выручка (revenue)",
+   "why_ignored": "Interim draft worksheet ('ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ', 'ЗАМЕНЕНА окончательным отчётом'); not carried forward into the final agreed-procedures report (AR-2025-0109) or final FS notes, so the reclassification does not apply.",
+   "source": "9613f6490490",
+   "txn_id": "TXN-J3-0030",
+   "proposed_from_cat": "financing_proceeds",
+   "proposed_to_cat": "revenue"
+  },
+  {
+   "desc": "Reclassify TXN-J3-0042 ($202,521.95) from Консультационные услуги (consulting) to Операционные расходы (opex)",
+   "why_ignored": "Considered by the final auditor and explicitly rejected; final FS Note 9.2 confirms original classification (consulting) is retained for covenant purposes, so no adjustment is applied.",
+   "source": "8ac805999373 FS Note 9.2",
+   "txn_id": "TXN-J3-0042",
+   "proposed_from_cat": "consulting",
+   "proposed_to_cat": "opex"
+  }
+ ],
+ "fx": {
+  "rule": "Per credit agreement Article 5 (FS Note 5) and Договор Ст.8/23, EUR-denominated ledger txns are converted to USD using the National Bank of Kazakhstan's published rate on the transaction/settlement date; no explicit EUR/USD example figures are printed in the provided documents.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "guarantees_outstanding": 1743286.47
+ },
+ "need_files": [],
+ "scenario": "J3"
+}

@@ -1,0 +1,104 @@
+{
+ "company": "Tau-Ken Logistics JSC",
+ "account_id": "ACC-7001",
+ "covenants": {
+  "6.1": {
+   "name": "Максимальные расходы по категории — Капитальные затраты",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": 2000000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные расходы по указанной статье ... не превышали $2,000,000.00",
+   "notes": "Any amount auditors deem 'Капитальные затраты' counts regardless of original booking account. TXN-S1-0015 reclassified opex->capex per final AR-2025-0413 and FS Note 8.1."
+  },
+  "6.2": {
+   "name": "Минимальная выручка по категории",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": 5750000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Совокупный объём поступлений ... по статье «Выручка» ... должен быть не ниже $5,750,000.00",
+   "notes": "Draft AR-2025-4471 proposed reclassifying TXN-S1-0029 revenue->financing proceeds; this was an interim/draft position superseded by the final report and not carried forward in the FS notes, so it is quarantined and revenue keeps TXN-S1-0029. TXN-S1-0029 amount was blank in ledger; set via treasury memo TRE-ACC-7001-2025 (final) = $6,082,920.03 inflow."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": 275000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный размер Ограниченных платежей, совершённых ... в пользу любой связанной стороны ... не превышал $275,000.00",
+   "notes": "Related party = per KYC dossier only (Altyn Capital L.L.P., organization under common control with borrower's principal shareholder). Payment description in ledger is irrelevant per Article 6.3 and KYC dossier."
+  }
+ },
+ "category_definitions": {
+  "capex": "Транзакции, отнесённые как Капитальные затраты, включая суммы, переклассифицированные аудитором как капитальные затраты (напр. TXN-S1-0015 — работы по кровле депо, подлежащие капитализации по финальному отчёту AR-2025-0413)",
+  "revenue": "Поступления Заёмщика по статье «Выручка», включая TXN-S1-0029 (сумма установлена служебной запиской казначейства TRE-ACC-7001-2025 как поступление $6,082,920.03); проект AR-2025-4471, предлагавший реклассификацию в 'Поступления от финансирования', карантирован как непринятая промежуточная позиция"
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [
+   {
+    "name": "Altyn Capital L.L.P.",
+    "pct": 0.0
+   }
+  ],
+  "related": [
+   "Altyn Capital L.L.P."
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "txn_id": "TXN-S1-0015",
+   "from_cat": "opex",
+   "to_cat": "capex",
+   "source": "89646871ce18 (AR-2025-0413 final agreed-upon-procedures report)",
+   "basis": "final"
+  },
+  {
+   "kind": "set_amount",
+   "txn_id": "TXN-S1-0029",
+   "amount": 6082920.03,
+   "source": "1c7eee333748 (Treasury operational memo TRE-ACC-7001-2025, final, item 4(1): actual amount not reflected in ledger export, стated as $6,082,920.03 поступление)"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Проект AR-2025-4471 предложил реклассифицировать TXN-S1-0029 из 'Выручка' в 'Поступления от финансирования'",
+   "why_ignored": "draft superseded / interim worksheet replaced by final agreed-upon-procedures report AR-2025-0413, which does not carry forward this reclassification",
+   "source": "6857725f0496",
+   "txn_id": "TXN-S1-0029",
+   "proposed_from_cat": "revenue",
+   "proposed_to_cat": "financing_proceeds"
+  },
+  {
+   "desc": "Договор банковского займа от 1 января 2024 года (2024 covenant period, thresholds)",
+   "why_ignored": "stale edition, stamped НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ",
+   "source": "c1d24a63d9bc",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated txns converted to USD at NBK rate on transaction date per credit agreement Note 5 / Article 1 provisions; no explicit EUR/USD example rate printed in supplied documents for this borrower",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "TXN-S1-0029_amount_usd": 6082920.03
+ },
+ "need_files": [],
+ "scenario": "S1"
+}

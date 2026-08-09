@@ -1,0 +1,112 @@
+{
+ "company": "Kostanay Agro Holding JSC",
+ "account_id": "ACC-7502",
+ "covenants": {
+  "6.1": {
+   "name": "Условный лимит распределений связанным сторонам (springing restricted payments cap)",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "200000.0",
+   "applies_if": "(cat('debt_drawdown') / (cat('revenue') - cat('opex'))) > 3.00",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Если ... Коэффициент долговой нагрузки Заёмщика (отношение совокупного долга к EBITDA ...) превышает 3.00x, то ... не осуществлять ... Ограниченные платежи или распределения в пользу своих Аффилированных лиц в совокупном размере за период, превышающем $200,000.00.",
+   "notes": "Springing covenant: tested only if Debt/EBITDA > 3.00x. EBITDA is not printed in any document, so derived narrowly as Выручка минус Операционные расходы (revenue - opex only; payroll, rent, utilities, taxes, insurance, consulting are separate categories and are NOT subtracted). Related parties determined solely by KYC 096bdbf2d725 ownership table at its own 20.0% threshold; payments to sub-accounts ACC-7502-0N of such holders count."
+  },
+  "6.2": {
+   "name": "Минимальная выручка по категории",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "9400000.0",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "applies_if": null,
+   "clause_quote": "Совокупный объём поступлений Заёмщика ... по статье «Выручка» за период с 2025-01-01 по 2025-12-31 должен быть не ниже $9,400,000.00.",
+   "notes": "Per final report AR-2025-0105 and FS notes 7.1, TXN-H2-0014 (2025-11-18 advance) is excluded from the 2025 covenant period. The draft proposal to reclassify TXN-H2-0020 financing inflow ($16,043,772.19) to Выручка is superseded and NOT applied."
+  },
+  "6.3": {
+   "name": "Максимальные расходы по категории «Капитальные затраты»",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "2000000.0",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "applies_if": null,
+   "clause_quote": "не вправе допускать превышения совокупными расходами по статье «Капитальные затраты» величины $2,000,000.00.",
+   "notes": "Includes amounts the external auditor reclassifies into Капитальные затраты in the FINAL report; the final report AR-2025-0105 contains no capex reclassification."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Поступления (положительные операции) от продажи товаров/услуг основной деятельности, booked as «Выручка» in the ledger; excludes financing inflows, loan drawdowns and the excluded advance TXN-H2-0014.",
+  "opex": "Расходы, отражённые как операционные/эксплуатационные расходы (operating & maintenance) — ТОЛЬКО эта статья; не включает заработную плату, аренду, коммунальные услуги, страхование, налоги и консультационные услуги.",
+  "capex": "Расходы на приобретение, строительство, модернизацию основных средств и иных внеоборотных активов, отражённые как «Капитальные затраты».",
+  "debt_drawdown": "Поступления от финансирования / выборки по займам и кредитам (совокупный долг), booked as Поступления от финансирования (includes TXN-H2-0020, which remains financing)."
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "Aral Export Traders LLP",
+    "pct": 12.4
+   },
+   {
+    "name": "Kostanay Field Services LLP",
+    "pct": 19.6
+   },
+   {
+    "name": "Kostanay Investment Holding L.L.P.",
+    "pct": 29.3
+   }
+  ],
+  "related": [
+   "Kostanay Investment Holding L.L.P."
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "exclude",
+   "txn_id": "TXN-H2-0014",
+   "from_cats": [
+    "revenue"
+   ],
+   "reason": "Право собственности и риски по грузу переходят только в январе 2026 года; авансовое поступление отсрочено и исключено из ковенантного периода 2025 года.",
+   "source": "7e6bd406fff4 (окончательный отчёт AR-2025-0105; подтверждено примечанием 7.1 в ecb1cace4211)"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Переклассификация TXN-H2-0020 ($16,043,772.19) из «Поступления от финансирования» в «Выручка»",
+   "why_ignored": "draft superseded — промежуточная ведомость AR-2025-4155 (ПРОЕКТ), заменена окончательным отчётом AR-2025-0105, который этот вывод не переносит",
+   "source": "a962db2860e3",
+   "txn_id": "TXN-H2-0020",
+   "proposed_from_cat": "debt_drawdown",
+   "proposed_to_cat": "revenue"
+  },
+  {
+   "desc": "Пороговые значения ковенантов из редакции Договора 2024 года",
+   "why_ignored": "stale edition — НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ",
+   "source": "1e6d644b6a1c",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Операции в EUR пересчитываются в USD по обменному курсу, действующему на дату совершения операции (курсы Национального Банка), согласно Примечанию 5 к финансовой отчётности; курсовые разницы в прибыль/убыток.",
+  "eur_usd_examples": [
+   {
+    "eur": 1000000.0,
+    "usd": 1090000.0
+   }
+  ]
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "H2"
+}

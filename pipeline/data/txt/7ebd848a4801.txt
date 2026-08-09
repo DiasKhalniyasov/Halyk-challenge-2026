@@ -1,0 +1,133 @@
+[IMAGE CONTENT]
+The image is a small, simple logo on a light gray background. It features a bold, dark purple chevron or angular arrow shape pointing upward, positioned in the upper portion of the square. Below the chevron, centered, are the letters "TV" in a lighter purple or mauve serif-style font. The overall design is minimalist, resembling a brand mark or app icon.
+[/IMAGE CONTENT]
+
+[IMAGE CONTENT]
+This image is a simple, flat-design icon of a classical bank or courthouse building rendered in dark navy blue on a white background. The structure features a wide triangular pediment at the top, supported by three thick vertical columns evenly spaced beneath it, with a horizontal base or steps forming a solid bar at the bottom. There is no text present in the image.
+[/IMAGE CONTENT]
+
+## Dala Grain Holdings JSC
+
+Consolidated Financial Statements for the year ended 31 December 2025
+
+International Financial Reporting Standards as adopted by the Republic of Kazakhstan
+
+## Turan Verity Audit LLP
+
+Kunayev Street 7, Astana, Kazakhstan
+
+## Independent Auditor's Report
+
+To the Shareholders of Dala Grain Holdings JSC:
+
+We have audited the consolidated financial statements of Dala Grain Holdings JSC and its subsidiaries (the 'Group'), which comprise the consolidated statement of financial position as at 31 December 2025, and the consolidated statements of profit or loss, changes in equity and cash flows for the year then ended, and notes, comprising significant accounting policies and other explanatory information. In our opinion, the accompanying consolidated financial statements present fairly, in all material respects, the consolidated financial position of the Group as at 31 December 2025, and its consolidated financial performance and cash flows for the year then ended in accordance with International Financial Reporting Standards.
+
+Turan Verity Audit LLP, Kunayev Street 7, Astana, Kazakhstan
+
+All amounts in United States dollars unless otherwise stated
+
+## Consolidated Statement of Profit or Loss and Other Comprehensive Income
+
+for the year ended 31 December 2025
+
+|                                     | 2025          | 2024          |
+|-------------------------------------|---------------|---------------|
+| Revenue                             | $108,412,000  | $99,904,000   |
+| Cost of sales                       | ($78,304,000) | ($72,104,000) |
+| Gross profit                        | $30,108,000   | $27,800,000   |
+| Distribution and logistics expenses | ($5,218,000)  | ($4,804,000)  |
+| General and administrative expenses | ($4,104,000)  | ($3,812,000)  |
+| Other income, net                   | $412,000      | $387,000      |
+
+|                                       | 2025          | 2024          |
+|---------------------------------------|---------------|---------------|
+| Depreciation and amortisation         | ($20,801,000) | ($18,104,000) |
+| Operating profit (EBIT)               | $397,000      | $1,467,000    |
+| Finance income                        | $214,000      | $198,000      |
+| Finance costs                         | ($3,812,000)  | ($3,504,000)  |
+| Share of profit of associates         | $219,000      | $184,000      |
+| Loss before income tax                | ($2,982,000)  | ($1,655,000)  |
+| Income tax benefit                    | $405,000      | $331,000      |
+| LOSS FOR THE YEAR                     | ($3,387,000)  | ($1,324,000)  |
+| Other comprehensive income / (loss)   | $87,000       | ($43,000)     |
+| TOTAL COMPREHENSIVE LOSS FOR THE YEAR | ($3,300,000)  | ($1,367,000)  |
+
+## Consolidated Statement of Financial Position
+
+as at 31 December 2025
+
+All amounts in United States dollars unless otherwise stated
+
+|                               | 31 Dec 2025   | 31 Dec 2024   |
+|-------------------------------|---------------|---------------|
+| NON-CURRENT ASSETS            |               |               |
+| Property, plant and equipment | $137,162,000  | $133,283,000  |
+| Right-of-use assets           | $8,104,000    | $7,387,000    |
+| Intangible assets             | $2,891,000    | $2,604,000    |
+| Investments in associates     | $3,891,000    | $3,624,000    |
+| Deferred tax assets           | $1,312,000    | $1,178,000    |
+| Total non-current assets      | $153,360,000  | $148,076,000  |
+| CURRENT ASSETS                |               |               |
+| Inventories                   | $18,304,000   | $16,891,000   |
+| Trade and other receivables   | $12,104,000   | $11,408,000   |
+| Advances paid                 | $1,218,000    | $1,187,000    |
+| Cash and cash equivalents     | $8,098,000    | $39,622,000   |
+| Total current assets          | $39,724,000   | $69,108,000   |
+| TOTAL ASSETS                  | $193,084,000  | $217,184,000  |
+| EQUITY                        |               |               |
+| Share capital                 | $15,000,000   | $15,000,000   |
+| Retained earnings             | $48,068,000   | $48,412,000   |
+
+|                                 | 31 Dec 2025   | 31 Dec 2024   |
+|---------------------------------|---------------|---------------|
+| Translation and other reserves  | $2,197,000    | $1,910,000    |
+| Total equity                    | $65,265,000   | $65,322,000   |
+| NON-CURRENT LIABILITIES         |               |               |
+| Long-term borrowings            | $62,108,000   | $78,204,000   |
+| Lease liabilities (non-current) | $4,312,000    | $5,204,000    |
+| Deferred tax liabilities        | $2,987,000    | $2,612,000    |
+| Total non-current liabilities   | $69,407,000   | $86,020,000   |
+| CURRENT LIABILITIES             |               |               |
+| Short-term borrowings           | $38,204,000   | $46,891,000   |
+| Trade and other payables        | $14,104,000   | $12,891,000   |
+| Lease liabilities (current)     | $1,527,000    | $1,287,000    |
+| Advances received               | $3,104,000    | $2,987,000    |
+| Income tax payable              | $1,473,000    | $1,786,000    |
+| Total current liabilities       | $58,412,000   | $65,842,000   |
+| TOTAL LIABILITIES AND EQUITY    | $193,084,000  | $217,184,000  |
+
+## Note 6 - Segment Information
+
+The Group's principal operating segment is its grain origination, storage and export subsidiary, Turkestan Grain Holding JSC ('KGE'). KGE operates elevator facilities across the Turkestan region with aggregate licensed storage capacity of 480,000 tonnes. Segment results are reported to the Group's chief operating decision-maker on a basis consistent with the consolidated financial statements above; the operational metrics below are provided for context and are not a substitute for the audited financial statements.
+
+| Selected KGE Operating Data            | Year ended 31 Dec 2025   |
+|----------------------------------------|--------------------------|
+| Licensed storage capacity (tonnes)     | 480,000                  |
+| Grain elevator facilities in operation | 9                        |
+| Rail loading terminals                 | 5                        |
+| Average headcount during the year      | 376                      |
+| Storage capacity utilisation           | 91%                      |
+
+Operating data are presented for the standalone subsidiary and are unaudited. The subsidiary's financial results are consolidated within the Group statements above.
+
+## Note 7 Property, Plant and Equipment
+
+There were no disposals of property plant and equipment during the year
+
+Movement in net book value year ended 2025-12-31
+
+Net book value at the beginning of the year
+
+Depreciation for the year charge
+
+Net book value at the end of the year
+
+4
+
+$133,282,932.15
+
+$20,800,686.32
+
+$137,161,528.16
+
+DALA GRAIN HOLDINGS JSC · CONSOLIDATED FINANCIAL STATEMENTS · YEAR ENDED 31 DECEMBER 2025

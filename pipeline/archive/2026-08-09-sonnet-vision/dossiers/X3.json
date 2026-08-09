@@ -1,0 +1,111 @@
+{
+ "company": "Ekibastuz Power Assets JSC",
+ "account_id": "ACC-7832",
+ "covenants": {
+  "6.1": {
+   "name": "Maximum Marketing Expense",
+   "formula": "cat('marketing')",
+   "compliance_op": "<=",
+   "threshold": 700000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не вправе допускать, чтобы такие совокупные расходы за период с 2025-01-01 по 2025-12-31 превысили $700,000.00",
+   "notes": "Marketing expenses per borrower's own audited classification, including auditor reclassifications into/out of this category. Current (2025) agreement only; the 2024 edition (doc 4386f205a260) is stamped НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ and is void."
+  },
+  "6.2": {
+   "name": "Maximum Debt / EBITDA (Borrower)",
+   "formula": "cat('debt_drawdown') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": 3.4,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение совокупного долга Заёмщика ... к EBITDA не должно превышать 3.40x. EBITDA рассчитывается как Выручка за вычетом Операционных расходов",
+   "notes": "EBITDA is narrowly defined as revenue minus operating expenses only (no payroll/rent/tax/etc. subtracted per rule 7). Debt = financing drawn during period (debt_drawdown category)."
+  },
+  "6.3": {
+   "name": "Maximum Group Capex / Borrower EBITDA",
+   "formula": "ext('group_capex') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": 2.75,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение совокупных капитальных затрат Группы к EBITDA Заёмщика не должно превышать 2.75x. Капитальные затраты Группы определяются по консолидированной отчётности конечной материнской компании Группы",
+   "notes": "Group capex derived from parent Ereymentau Energy Holding JSC consolidated FS (doc 2bbd6942d96a), Note 7 PP&E movement: ending NBV $153,844,194.18 - beginning NBV $147,596,498.36 + depreciation charge $21,365,208.91 = $27,612,904.73 (no disposals during year, per note). Borrower EBITDA = Revenue - Opex per borrower's own ledger/records."
+  },
+  "6.4": {
+   "name": "Springing Restricted Payments Cap (Group Leverage Trigger)",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": 800000.0,
+   "applies_if": "(ext('group_debt') / ext('group_ebitda')) > 3.40",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Если ... Коэффициент долговой нагрузки Группы превысит 3.40x, то ... не осуществлять ... Ограниченные платежи и распределения в пользу своих аффилированных лиц в совокупном размере за период, превышающем $800,000.00 ... До тех пор пока Коэффициент долговой нагрузки Группы не превышает 3.40x, изложенное ограничение распределений не применяется.",
+   "notes": "Springing covenant (AND-type per rule 11): only tested when the Group Leverage Ratio (from parent consolidated FS) exceeds 3.40x. Group leverage ratio = Group interest-bearing debt / Group EBITDA, both from Ereymentau Energy Holding JSC consolidated FS Note 7 (doc 2bbd6942d96a): debt = $15,938,872.04 + $17,110,720.58 + $25,786,716.67 + $59,611,073.32 = $118,447,382.61; EBITDA = operating profit $7,439,518.23 + D&A $25,465,600.21 = $32,905,118.44; ratio ≈ 3.5997x (>3.40x, so covenant is currently springing/active). Named metric = Restricted Payments/distributions to affiliates (rp())."
+  }
+ },
+ "category_definitions": {
+  "revenue": "All borrower ledger inflows recognized as revenue for the 2025 covenant period, per borrower's own booking categories.",
+  "opex": "Amounts booked strictly as Операционные расходы (operating/maintenance expenses) in the borrower's ledger — excludes payroll, rent, utilities, insurance, taxes, consulting, and marketing, which are their own separate categories.",
+  "marketing": "Amounts booked as Маркетинговые расходы (marketing expenses), including any auditor reclassifications into or out of this category per final audit determinations for this borrower.",
+  "debt_drawdown": "Financing drawn/borrowed by the borrower during the covenant period (привлечённое за период финансирование), per Статья 6.2 definition of 'совокупный долг'."
+ },
+ "related_parties": {
+  "threshold_pct": 25.0,
+  "table": [
+   {
+    "name": "Astana Energy Media LLP",
+    "pct": 23.8
+   },
+   {
+    "name": "Bayanaul Power Trading LLP",
+    "pct": 58.0
+   },
+   {
+    "name": "Ekibastuz Plant Services LLP",
+    "pct": 8.6
+   },
+   {
+    "name": "Ereymentau Capital Partners L.L.P.",
+    "pct": 44.2
+   }
+  ],
+  "related": [
+   "Ereymentau Capital Partners L.L.P."
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "2024-dated Договор банковского займа (doc 4386f205a260) with covenant period 2024-01-01 to 2024-12-31 and its Статья 6 thresholds",
+   "why_ignored": "Document is stamped НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ (invalid/inactive edition, superseded by the current 2025 agreement); void per rule 1",
+   "source": "4386f205a260",
+   "txn_id": null,
+   "proposed_from_cat": null,
+   "proposed_to_cat": null
+  }
+ ],
+ "fx": {
+  "rule": "No borrower-specific (ACC-7832) EUR-to-USD conversion note or agreed-upon-procedures report was provided for Ekibastuz Power Assets JSC; per the auditor's addendum (doc 4a4ecbc91b54), no reclassifications or FX determinations specific to this account were required/disclosed. General market convention observed in sister-entity audit reports: non-USD amounts convert at the rate implicit in actual settlement of the period's transactions.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "group_debt": 118447382.61,
+  "group_ebitda": 32905118.44,
+  "group_capex": 27612904.73,
+  "group_leverage_ratio": 3.5997
+ },
+ "need_files": [],
+ "scenario": "X3"
+}

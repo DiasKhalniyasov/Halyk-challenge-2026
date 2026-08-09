@@ -1,0 +1,105 @@
+{
+ "company": "Kokshetau Machinery JSC",
+ "account_id": "ACC-7401",
+ "covenants": {
+  "6.1": {
+   "name": "Коэффициент чистой долговой нагрузки (Debt / Adjusted EBITDA)",
+   "formula": "cat('debt_drawdown') / (cat('revenue') - cat('opex') + min(ext('restructuring_addback'), 0.05*cat('revenue')))",
+   "compliance_op": "<=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Заёмщик ... обязуется не допускать превышения Коэффициентом чистой долговой нагрузки величины 3.00x ... Скорректированный показатель EBITDA означает Выручку за вычетом Операционных расходов, увеличенную на денежные затраты на реструктуризацию и иные разовые статьи ... при условии, что совокупная сумма таких добавлений не превышает 5% of Revenue",
+   "notes": "Only the restructuring/decommissioning item ($690,314.22, counterparty Meridian Restructuring Advisers) qualifies as a one-time add-back — it is >= the $500,000.00 per-item minimum set by the final audit notes (Примечание 8). The insurance deductible item ($384,617.53) is below that minimum and is NOT added back. Add-back is further capped at 5% of Revenue per the agreement. Source: current 2025 credit agreement (5a4a9e6b5ef7) Статья 6.1; final audit notes with covenant addendum (28c3db3fffac) Примечание 8."
+  },
+  "6.2": {
+   "name": "Минимальная выручка",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "7200000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные поступления Kokshetau Machinery JSC по указанной статье за период ... будут не ниже $7,200,000.00. Суммы, переквалифицированные независимым аудитором Заёмщика в состав финансовых или иных неоперационных статей, в счёт исполнения настоящего ковенанта не засчитываются",
+   "notes": "No reclassification of revenue-category items appears in the FINAL audit report (28c3db3fffac); no adjustments applied. Source: current 2025 credit agreement (5a4a9e6b5ef7) Статья 6.2."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "240000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный размер Ограниченных платежей, совершённых Kokshetau Machinery JSC в пользу любой связанной стороны в период ... не превышал $240,000.00. Контрагент признаётся связанной стороной, если он идентифицирован в качестве таковой в досье «Знай своего клиента» (KYC) Заёмщика; назначение платежа ... значения не имеет",
+   "notes": "Related-party status determined solely by KYC dossier (0d8e3d46bfc3) ownership table with its own 20.0% threshold. Only Astana Capital Advisers L.L.P. (33.6%) meets/exceeds the 20.0% threshold. Kokshetau Facility Services LLP (15.0%) and Meridian Restructuring Advisers (19.8%) fall below the threshold and are NOT related parties for this covenant, despite Meridian being named as counterparty on the restructuring cost line in the audit notes."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger lines booked as operating revenue/sales receipts (inflows) from the borrower's ordinary course of business, per the 'Выручка' statement line.",
+  "opex": "Ledger lines booked strictly as operating/maintenance expenses ('Операционные расходы') — excludes payroll, rent, utilities, insurance, taxes, and consulting, which are separate categories.",
+  "debt_drawdown": "Inflows booked as Поступления от финансирования (loan/credit facility drawdowns) received during the covenant period, used as the numerator of the leverage ratio.",
+  "payroll": "Wage and salary disbursements — its own category, not part of opex.",
+  "rent": "Lease/rent payments — its own category, not part of opex.",
+  "utilities": "Utility payments (electricity, water, heating, etc.) — its own category, not part of opex.",
+  "insurance": "Insurance premium payments — its own category, not part of opex.",
+  "taxes": "Tax and mandatory statutory payments — its own category, not part of opex.",
+  "consulting": "Advisory/consulting fee payments — its own category, not part of opex."
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "Astana Capital Advisers L.L.P.",
+    "pct": 33.6
+   },
+   {
+    "name": "Kokshetau Facility Services LLP",
+    "pct": 15.0
+   },
+   {
+    "name": "Meridian Restructuring Advisers",
+    "pct": 19.8
+   }
+  ],
+  "related": [
+   "Astana Capital Advisers L.L.P."
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "2024 credit agreement (cf05d3e6f346), stamped НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ, superseded by the current 2025 agreement",
+   "why_ignored": "stale edition",
+   "source": "cf05d3e6f346",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "Insurance deductible reimbursement item ($384,617.53, counterparty Tengiz Industrial Insurance JSC) proposed as an EBITDA add-back in final audit notes Примечание 8",
+   "why_ignored": "falls below the $500,000.00 per-item minimum set by the same final audit notes for one-time items to qualify as EBITDA add-backs, so it is excluded from the add-back calc",
+   "source": "28c3db3fffac",
+   "txn_id": "",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "ebitda_addback"
+  }
+ ],
+ "fx": {
+  "rule": "Per credit agreement Примечание 5 / Статья 1: transactions in foreign currency are translated at the National Bank of Kazakhstan rate prevailing on the transaction date; monetary EUR balances retranslated at period-end rate with FX differences to P&L.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "restructuring_addback": 690314.22,
+  "insurance_deductible_excluded": 384617.53
+ },
+ "need_files": [],
+ "scenario": "G1"
+}

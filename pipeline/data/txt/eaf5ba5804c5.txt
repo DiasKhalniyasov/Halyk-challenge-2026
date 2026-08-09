@@ -1,4 +1,6 @@
-<!-- image -->
+[IMAGE CONTENT]
+The image is a small, low-resolution logo consisting of a set of concentric semicircular arcs, resembling a rainbow or arch, rendered in alternating shades of dark purple and light gray-lavender against a white background. Beneath the arch shape sits a solid horizontal dark purple bar spanning the width of the graphic, forming a base or underline. No text is present in the image.
+[/IMAGE CONTENT]
 
 ops-9
 

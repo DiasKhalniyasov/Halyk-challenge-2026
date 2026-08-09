@@ -1,0 +1,80 @@
+{
+ "company": "Semey Assets JSC",
+ "account_id": "ACC-7402",
+ "covenants": {
+  "6.1": {
+   "name": "Запрет передачи активов неограниченным дочерним организациям",
+   "formula": "cat('unrestricted_transfers')",
+   "compliance_op": "<=",
+   "threshold": "250000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не продавать, не передавать, не предоставлять в пользование и иным образом не отчуждать какие-либо существенные активы или предметы обеспечения на совокупную сумму, превышающую $250,000.00, в пользу какой-либо Неограниченной дочерней организации",
+   "notes": "Per KYC dossier, Irtysh Brand Holdings LLP is the Unrestricted Subsidiary outside the Restricted Group/collateral perimeter; Semey Logistics Assets LLP is a Restricted Subsidiary (inside the Restricted Group) and its receipts do NOT count. Only asset/collateral transfers to Irtysh Brand Holdings LLP (or other out-of-perimeter parties) count toward the cap."
+  },
+  "6.2": {
+   "name": "Minimum Liquidity Contribution",
+   "formula": "cat('revenue') - cat('opex') + cat('financing_proceeds')",
+   "compliance_op": ">=",
+   "threshold": "8000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Вклад в ликвидность означает совокупность (а) EBITDA за период и (б) всех поступлений по финансированию, полученных Заёмщиком за период",
+   "notes": "EBITDA derived from ledger's own narrowest booking categories per rule 7 (no printed EBITDA figure in any final document): revenue less only 'operating/maintenance' opex line items (payroll, rent, utilities, insurance, taxes, consulting excluded as they are separate categories not named by the clause). Financing proceeds = inflows booked as financing/loan drawdowns. Final audit notes (882c83920c55) confirm no reclassifications were required for the covenant period."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "400000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Semey Assets JSC не вправе совершать Ограниченные платежи в пользу связанных сторон на совокупную сумму свыше $400,000.00. Платежи в адрес контрагентов, отнесённых к связанным сторонам в досье идентификации клиента, включаются в указанную совокупную сумму независимо от их описания в учёте",
+   "notes": "Related parties defined solely by KYC ownership table with its own threshold (>=25.0% voting rights held by the Group). Only Alatau Advisory Partners, LLP (28.4%) meets the threshold; East Kazakhstan Trading JSC (5.4%) and Irtysh Brand Holdings LLP (22.7%) do not, despite Irtysh Brand Holdings LLP being separately flagged as an Unrestricted Subsidiary for covenant 6.1 purposes (a different, unrelated classification)."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Positive inflow ledger transactions representing the borrower's own operating revenue from sale of goods/services (booked as 'выручка' in the ACC-7402 ledger for Semey Assets JSC), for the 2025 covenant period.",
+  "opex": "Ledger lines booked specifically as operating/maintenance expenses of the borrower's core operations — NOT payroll, rent, utilities, insurance, taxes, or consulting, each of which is its own separate ledger category and is not named by the EBITDA/liquidity clause.",
+  "financing_proceeds": "Positive inflow ledger transactions representing proceeds of financing received by the borrower during the period (loan drawdowns/borrowings), as referenced in Пункт 6.2(б).",
+  "unrestricted_transfers": "Outflow (negative) ledger transactions representing sale, transfer, lease, or other disposal of assets or collateral by the borrower to Irtysh Brand Holdings LLP (the KYC-identified Unrestricted Subsidiary outside the Restricted Group/collateral perimeter) or to any other counterparty defined outside the Restricted Group under the Договор."
+ },
+ "related_parties": {
+  "threshold_pct": 25.0,
+  "table": [
+   {
+    "name": "Alatau Advisory Partners, LLP",
+    "pct": 28.4
+   },
+   {
+    "name": "East Kazakhstan Trading JSC",
+    "pct": 5.4
+   },
+   {
+    "name": "Irtysh Brand Holdings LLP",
+    "pct": 22.7
+   }
+  ],
+  "related": [
+   "Alatau Advisory Partners, LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [],
+ "fx": {
+  "rule": "EUR-denominated ledger txns for ACC-7402 must be converted to USD using the applicable Национальный Банк RK exchange rate on the transaction date per the credit agreement's currency provisions (Ст.10/Ст.25.6); no explicit EUR/USD conversion rate pairs are printed in the given documents for this borrower.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "G2"
+}

@@ -1,0 +1,96 @@
+{
+ "company": "Almaty Cold Chain Logistics JSC",
+ "account_id": "ACC-7601",
+ "covenants": {
+  "6.1": {
+   "name": "Minimum Quarterly EBITDA",
+   "formula": "min(cat('revenue_q1') - cat('opex_q1'), cat('revenue_q2') - cat('opex_q2'), cat('revenue_q3') - cat('opex_q3'), cat('revenue_q4') - cat('opex_q4'))",
+   "compliance_op": ">=",
+   "threshold": "600000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать снижения EBITDA за любой финансовый квартал ... ниже $600,000.00 ... EBITDA определяется отдельно за каждый финансовый квартал как Выручка ... за вычетом Операционных расходов ... соблюдение ковенанта проверяется поквартально",
+   "notes": "Per-quarter test (Rule 10): revenue and opex are split into quarterly categories so cumulative/annual compliance cannot mask a single-quarter breach. TXN-J1-0080 excluded from revenue_q3 per final agreed-procedures report AR-2025-0103 (service period is Q1 2026, not 2025)."
+  },
+  "6.2": {
+   "name": "Maximum Capital Expenditure to Revenue Ratio",
+   "formula": "cat('capex') / (cat('revenue_q1') + cat('revenue_q2') + cat('revenue_q3') + cat('revenue_q4'))",
+   "compliance_op": "<=",
+   "threshold": "0.18",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения отношения Капитальных затрат к Выручке за период с 2025-01-01 по 2025-12-31 значения 0.18x",
+   "notes": "Metric is a coefficient (Rule: METRIC FORM), so formula = Capex/Revenue compared directly to 0.18. Revenue is the sum of the quarterly revenue categories because the term 'revenue' was already split for covenant 6.1 (Rule 10) and no unsplit 'revenue' category exists."
+  },
+  "6.3": {
+   "name": "Minimum Fixed Charge Coverage Margin",
+   "formula": "(cat('revenue_q1') + cat('revenue_q2') + cat('revenue_q3') + cat('revenue_q4')) - (cat('opex_q1') + cat('opex_q2') + cat('opex_q3') + cat('opex_q4')) - cat('payroll') - cat('rent')",
+   "compliance_op": ">=",
+   "threshold": "1200000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "поддерживать Запас покрытия постоянных расходов на уровне не менее $1,200,000.00 ... Выручку за период за вычетом совокупности Операционных расходов, Расходов на оплату труда и Арендных платежей",
+   "notes": "Narrow terms rule: only Operating expenses, Payroll, and Rent are subtracted — insurance, taxes, utilities, consulting are their own categories and not named by this clause. Revenue/opex use the quarterly categories established for 6.1 since the unsplit categories no longer exist."
+  }
+ },
+ "category_definitions": {
+  "revenue_q1": "Amounts recognized as revenue for services rendered in the quarter 2025-01-01 to 2025-03-31, per the auditor's accrual policy for covenant purposes (recognition follows date services are actually rendered, not invoice/cash date).",
+  "revenue_q2": "Amounts recognized as revenue for services rendered in the quarter 2025-04-01 to 2025-06-30, same recognition basis as revenue_q1.",
+  "revenue_q3": "Amounts recognized as revenue for services rendered in the quarter 2025-07-01 to 2025-09-30, same recognition basis as revenue_q1. Excludes TXN-J1-0080 (reclassified out per final report AR-2025-0103).",
+  "revenue_q4": "Amounts recognized as revenue for services rendered in the quarter 2025-10-01 to 2025-12-31, same recognition basis as revenue_q1.",
+  "opex_q1": "Operating/maintenance expense lines booked in 2025-01-01 to 2025-03-31 (narrowest booking category — excludes payroll, rent, utilities, insurance, taxes, consulting, and marketing).",
+  "opex_q2": "Operating/maintenance expense lines booked in 2025-04-01 to 2025-06-30, same scope as opex_q1.",
+  "opex_q3": "Operating/maintenance expense lines booked in 2025-07-01 to 2025-09-30, same scope as opex_q1.",
+  "opex_q4": "Operating/maintenance expense lines booked in 2025-10-01 to 2025-12-31, same scope as opex_q1.",
+  "capex": "All sums spent by the Borrower on acquisition, creation, or improvement of fixed assets (основные средства) during the covenant period.",
+  "payroll": "Расходы на оплату труда — payroll/wage expense lines.",
+  "rent": "Арендные платежи — rent payment lines."
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [],
+  "related": []
+ },
+ "adjustments": [
+  {
+   "kind": "exclude",
+   "txn_id": "TXN-J1-0080",
+   "from_cats": [
+    "revenue_q3"
+   ],
+   "reason": "Final agreed-procedures report AR-2025-0103 (referenced by FS Note 10.1, which supersedes the draft interim worksheet AR-2025-5325) concludes this is an advance payment under a warehousing/custody contract for services actually rendered 2026-01-12 to 2026-03-31; it does not belong to the 2025 covenant period.",
+   "source": "7a35bdbeefb1"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "TXN-J1-0097 ($1,682,077.55) proposed reclassification from Операционные расходы (opex) to Маркетинговые расходы (marketing expenses)",
+   "why_ignored": "Draft interim worksheet AR-2025-5325 explicitly states it is 'ЗАМЕНЕНА окончательным отчётом' (superseded by the final report) and that unresolved items are not carried forward unless confirmed in the final report; the final AR-2025-0103 report and FS notes do not carry this reclassification forward, so it does not apply.",
+   "source": "35534d2594da",
+   "txn_id": "TXN-J1-0097",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "marketing_expenses"
+  }
+ ],
+ "fx": {
+  "rule": "For covenant purposes, non-USD amounts are converted using the actual settlement rate realized on the period's transactions; no separate FX rate table is maintained by the auditor (FS Note 9).",
+  "eur_usd_examples": [
+   {
+    "eur": 68204.25,
+    "usd": 75225.92
+   }
+  ]
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "J1"
+}

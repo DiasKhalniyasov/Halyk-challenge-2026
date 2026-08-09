@@ -15,9 +15,11 @@ def scenario_accounts() -> dict:
     m = {}
     with open(LEDGER) as f:
         for r in csv.DictReader(f):
-            sc = r["txn_id"].replace("TXN-", "").rsplit("-", 1)[0]
-            if sc in scenarios and sc not in m:
-                m[sc] = r["account_id"]
+            # match by prefix: handles both TXN-<sc>-NNNN and TXN-<sc>-<TAG>-NN
+            for sc in scenarios:
+                if sc not in m and r["txn_id"].startswith(f"TXN-{sc}-"):
+                    m[sc] = r["account_id"]
+                    break
     missing = scenarios - set(m)
     assert not missing, f"template scenarios absent from ledger: {missing}"
     return m

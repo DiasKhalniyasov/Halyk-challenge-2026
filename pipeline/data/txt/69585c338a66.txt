@@ -1,4 +1,9 @@
-<!-- image -->
+[IMAGE CONTENT]
+ops-7
+Редакция v3 — Контролируемый документ
+
+The image is a document header featuring a dark navy square icon on the left containing a white bar chart symbol (three vertical bars of varying heights). To the right of the icon, the title "ops-7" appears in large bold serif type, with the subtitle "Редакция v3 — Контролируемый документ" below it in smaller gray serif text. A thin horizontal rule runs beneath the text, spanning the width of the header.
+[/IMAGE CONTENT]
 
 ## Стандарт информационной безопасности
 

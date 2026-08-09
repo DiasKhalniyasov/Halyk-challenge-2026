@@ -1,0 +1,130 @@
+{
+ "company": "Aktobe Polymer Industries JSC",
+ "account_id": "ACC-7831",
+ "covenants": {
+  "6.1": {
+   "name": "Максимальные расходы по категории «Операционные расходы»",
+   "formula": "cat('opex')",
+   "compliance_op": "<=",
+   "threshold": "25000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные расходы по указанной статье ... не превышали $25,000,000.00",
+   "notes": "Any amount the Borrower's auditors deem attributable to 'Операционные расходы' counts regardless of original booking account. No final-report reclass into opex was found for this borrower; only a superseded draft proposal touches an unrelated category (revenue->debt), quarantined."
+  },
+  "6.2": {
+   "name": "Максимальный коэффициент долговой нагрузки (Долг/EBITDA)",
+   "formula": "cat('debt_drawdown') / (cat('revenue') - cat('opex') + cat('ebitda_addback'))",
+   "compliance_op": "<=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение совокупного долга к EBITDA не превышало 3.00x ... EBITDA - Выручку за вычетом Операционных расходов ... увеличенную на любые разовые статьи, добавленные аудиторами",
+   "notes": "Debt = Поступления от финансирования drawn in period. EBITDA add-backs limited to one-time items >= $1,200,000 per final audit Note 7 (the $2,341,668.72 decommissioning charge qualifies; the $1,043,772.64 roof repair does not and is NOT added back). Draft TXN-X2-0018 reclass (revenue->debt_drawdown) from interim worksheet AR-2025-0104 is superseded and NOT applied (quarantined) since the final audit report/notes did not carry it forward."
+  },
+  "6.3": {
+   "name": "Платежи связанным сторонам с разрешённой корзиной",
+   "formula": "rp() - min(cat('consulting_related_party'), 500000.0)",
+   "compliance_op": "<=",
+   "threshold": "850000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупными платежами связанным сторонам ... величины $850,000.00, после исключения разрешённой корзины в размере до $500,000.00 таких платежей ... надлежащим образом квалифицированных как Консультационные услуги",
+   "notes": "Related parties defined solely by KYC ownership table at >=30% threshold: Aktobe Capital Advisers LLP (37.4%) and Ilek Trading House LLP (33.1%). Kaspi Industrial Repairs LLP (28.9%) and Aktobe Utilities Services LLP (11.2%) fall below threshold. Zhaiyk Polymer Trading LLP is held indirectly (Group 26.0% of Ilek Grain Ventures LLP, which holds 61.0% of Zhaiyk) giving an effective interest well under 30%, so it is NOT a related party despite the nominal 61.0% figure in the table. Payments to related parties reclassified by auditors OUT of consulting for compliance purposes lose basket eligibility and count in full against the cap (per agreement text); no such reclass instance found in documents provided."
+  },
+  "6.4": {
+   "name": "Условный лимит капитальных затрат (springing covenant)",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "5050000.0",
+   "applies_if": "(cat('debt_drawdown') / (cat('revenue') - cat('opex') + cat('ebitda_addback'))) > 2.40",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Если ... Коэффициент долговой нагрузки ... превышает 2.40x, то ... не допускать превышения совокупными Капитальными затратами за период величины $5,050,000.00",
+   "notes": "Springing test: only binding when the same Debt/EBITDA ratio computed under Pt.6.2 exceeds 2.40x; otherwise reported as informational actual only."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger txns booked as Выручка (revenue) from ordinary trading activity, recognized per IFRS 15, excluding any amounts reclassified only in the superseded interim worksheet (draft reclass not applied).",
+  "opex": "Ledger txns booked strictly as 'Операционные расходы' (operating/maintenance expenses) per the ledger's own category — excludes payroll, rent, utilities, insurance, taxes and consulting, which are separate categories, plus any one-time item amount carved out to ebitda_addback.",
+  "debt_drawdown": "Ledger txns booked as Поступления от финансирования (loan/credit drawdowns received) during the covenant period.",
+  "ebitda_addback": "One-time/non-recurring opex items of at least $1,200,000.00 identified in the FINAL audit Note 7 (Корректировки EBITDA) as add-backs to EBITDA for covenant purposes; items below this threshold are excluded and not added back.",
+  "capex": "Ledger txns booked as Капитальные затраты (capital expenditures / acquisition of fixed and intangible assets).",
+  "consulting_related_party": "Payments (negative txns) to related parties (per KYC threshold) booked/classified as Консультационные услуги (Consulting services), eligible for the up-to-$500,000 permitted basket under Pt.6.3, unless an auditor reclassifies such a payment into a different category for covenant purposes, in which case it is excluded from the basket and counted in full against the cap."
+ },
+ "related_parties": {
+  "threshold_pct": 30.0,
+  "table": [
+   {
+    "name": "Aktobe Capital Advisers LLP",
+    "pct": 37.4
+   },
+   {
+    "name": "Aktobe Utilities Services LLP",
+    "pct": 11.2
+   },
+   {
+    "name": "Ilek Trading House LLP",
+    "pct": 33.1
+   },
+   {
+    "name": "Kaspi Industrial Repairs LLP",
+    "pct": 28.9
+   },
+   {
+    "name": "Zhaiyk Polymer Trading LLP",
+    "pct": 15.86
+   }
+  ],
+  "related": [
+   "Aktobe Capital Advisers LLP",
+   "Ilek Trading House LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Ural Plant Decommissioning LLP",
+    "amount": 2341668.72
+   },
+   "from_cat": "opex",
+   "to_cat": "ebitda_addback",
+   "source": "648f6ceb57d5 (Aral Bastau Audit LLP — Примечания к финансовой отчётности, Примечание 7)",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Reclassification of TXN-X2-0018 ($16,284,733.51) from Выручка (revenue) to Поступления от финансирования (debt_drawdown)",
+   "why_ignored": "Proposed only in interim/draft worksheet AR-2025-0104 explicitly marked 'ЗАМЕНЕНА ОКОНЧАТЕЛЬНЫМ ОТЧЁТОМ' / 'ПРОЕКТ'; not carried forward into the final audit report/notes (648f6ceb57d5), which makes no mention of TXN-X2-0018.",
+   "source": "2a55d8058273",
+   "txn_id": "TXN-X2-0018",
+   "proposed_from_cat": "revenue",
+   "proposed_to_cat": "debt_drawdown"
+  }
+ ],
+ "fx": {
+  "rule": "Non-USD amounts are converted for covenant purposes at the actual settlement rate applied to the transaction in the relevant period (per Treasury memo cc94d4149251); no fixed table of rates is maintained. Bank settlement/conversion fees are excluded from the converted amount.",
+  "eur_usd_examples": [
+   {
+    "eur": 2143386.0,
+    "usd": 2307111.34
+   }
+  ]
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "X2"
+}

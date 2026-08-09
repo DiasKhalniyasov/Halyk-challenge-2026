@@ -15,9 +15,15 @@ OUT = HERE / "data" / "registry.json"
 BATCH = 8
 STALE_RE = re.compile(
     r"НЕДЕЙСТВУЮЩ|НЕ ПРИМЕНЯЕТСЯ|ЗАМЕНЕНА окончательным|заменена окончательным"
-    r"|ПРОЕКТ — ПРОМЕЖУТОЧНАЯ|НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ|рабочим документом",
+    r"|ПРОЕКТ — ПРОМЕЖУТОЧНАЯ|НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ|рабочим документом"
+    # English-language borrowers stamp the same banners in English
+    r"|SUPERSEDED|NOT OPERATIVE|PRIOR-YEAR AGREEMENT|DRAFT [-—] INTERIM"
+    r"|NOT THE\s+AUDITOR|superseded by the final report",
     re.IGNORECASE,
 )
+# covenant period declared in an agreement's preamble, ru and en wordings
+PERIOD_YEAR_RE = re.compile(
+    r"(?:Ковенантн\w+\s+период\w*\s*с|Covenant Period, being)\s*(\d{4})-\d{2}-\d{2}")
 
 from common import scenario_accounts
 
@@ -89,12 +95,29 @@ def main():
             rows.extend(res)
     # code-side staleness signal (banner regex on head of doc)
     by_file = {r["file"]: r for r in rows}
+    year = {}
     for f in files:
-        head = f.read_text()[:800]
+        text = f.read_text()
         r = by_file.get(f.stem)
         if r is not None:
-            r["stale_banner"] = bool(STALE_RE.search(head))
+            r["stale_banner"] = bool(STALE_RE.search(text[:800]))
             r["is_stale"] = r["stale_banner"] or r.get("is_superseded", False)
+            m = PERIOD_YEAR_RE.search(text)
+            if m:
+                year[f.stem] = m.group(1)
+    # a banner can be missing from the text (some are stamped as an image the OCR
+    # drops): among the agreements of one account only the latest covenant period
+    # is operative, so demote every earlier edition regardless of banner
+    latest = {}
+    for r in rows:
+        if r["doc_type"] == "credit_agreement" and r.get("account_id") and r["file"] in year:
+            acc = r["account_id"]
+            latest[acc] = max(latest.get(acc, ""), year[r["file"]])
+    for r in rows:
+        y = year.get(r["file"])
+        if r["doc_type"] == "credit_agreement" and y and y < latest.get(r.get("account_id"), y):
+            r["superseded_by_period"] = True
+            r["is_stale"] = True
     OUT.write_text(json.dumps(rows, ensure_ascii=False, indent=1))
     from collections import Counter
     print(Counter(r["doc_type"] for r in rows))

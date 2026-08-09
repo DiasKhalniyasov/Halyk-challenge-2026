@@ -1,0 +1,126 @@
+{
+ "company": "Qostanay Grain Terminal JSC",
+ "account_id": "ACC-7003",
+ "covenants": {
+  "6.1": {
+   "name": "Максимальный коэффициент долговой нагрузки (Долг/EBITDA)",
+   "formula": "cat('debt_drawdown') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение совокупного долга Заёмщика ... к EBITDA не должно превышать 3.00x. EBITDA рассчитывается как Выручка за вычетом Операционных расходов ... совокупный долг определяется как привлечённое за период финансирование",
+   "notes": "EBITDA narrowly = revenue - opex only (opex = operating/maintenance expense category, excludes payroll/rent/utilities/insurance/taxes/consulting). Debt = financing drawn in the period (debt_drawdown category). One-time hurricane cleanup (TXN-S3-0004, $1,018,162.53) is a final-audit add-back excluded from opex per Note 9.1. TXN-S3-0010 ($512,537.05) considered for capex reclass but final notes (8.2) confirm it stays as opex — no adjustment."
+  },
+  "6.2": {
+   "name": "Максимальные капитальные затраты",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": 2500000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные расходы Qostanay Grain Terminal JSC по статье «Капитальные затраты» ... не превысят $2,500,000.00. ... статья, переквалифицированная по итогам аудита как «Капитальные затраты», включается в расчёт",
+   "notes": "Capex includes final-audit reclassified item: $391,258.30 paid to Temir Engineering Group, moved from Consulting to Capital Expenditures per final agreed-procedures report AR-2025-0521 and FS Notes 8.1/6. TXN-S3-0010 was considered but NOT reclassified (remains opex) per Note 8.2 — excluded from capex."
+  },
+  "6.3": {
+   "name": "Максимальные платежи связанным сторонам",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": 600000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный объём платежей в пользу связанных сторон за период ... не должен превышать $600,000.00. Связанные стороны определяются в соответствии с МСФО (IAS) 24 и сведениями, раскрытыми в досье «Знай своего клиента» (KYC)",
+   "notes": "Related parties per KYC dossier (66e897f4ff13) threshold >=25.0%: only Qaraganda Holdings LLP (34.7%) qualifies. Qostanay Rail Operations LLP (8.6%) and Temir Engineering Group (24.2%, below 25% threshold) do NOT qualify as related parties despite receiving a large payment reclassified into capex — that payment is capex/consulting-related, not a related-party test input unless the KYC threshold is met, which it is not for Temir."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Inflows booked as sales/operating revenue of Qostanay Grain Terminal JSC per ledger categorization (positive txns from customers/off-take contracts).",
+  "opex": "Expenses booked strictly as Операционные расходы (operating/maintenance expenses) — excludes payroll, rent, utilities, insurance, taxes and consulting, which are their own categories.",
+  "capex": "Expenses booked as Капитальные затраты (capital expenditures), including any item reclassified to this category by the FINAL audit report/notes (e.g., Temir Engineering Group $391,258.30, reclassified from Consulting).",
+  "debt_drawdown": "Inflows representing financing/loan proceeds drawn by the Borrower during the covenant period (привлечённое за период финансирование)."
+ },
+ "related_parties": {
+  "threshold_pct": 25.0,
+  "table": [
+   {
+    "name": "Qaraganda Holdings LLP",
+    "pct": 34.7
+   },
+   {
+    "name": "Qostanay Rail Operations LLP",
+    "pct": 8.6
+   },
+   {
+    "name": "Temir Engineering Group",
+    "pct": 24.2
+   }
+  ],
+  "related": [
+   "Qaraganda Holdings LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Temir Engineering Group",
+    "amount": 391258.3
+   },
+   "from_cat": "consulting",
+   "to_cat": "capex",
+   "source": "946893551b57 (final agreed-procedures report AR-2025-0521); confirmed dbe7c27375ef Note 8.1",
+   "basis": "final"
+  },
+  {
+   "kind": "exclude",
+   "txn_id": "TXN-S3-0004",
+   "from_cats": [
+    "opex"
+   ],
+   "reason": "One-time hurricane cleanup, $1,018,162.53, added back to EBITDA per final FS Notes 9.1 (basis final) — excluded from opex to reflect add-back.",
+   "source": "dbe7c27375ef Note 9.1"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "TXN-S3-0059 ($3,440,589.42) proposed reclass from Операционные расходы to Маркетинговые расходы",
+   "why_ignored": "Interim draft worksheet (ПРОЕКТ, ЗАМЕНЕНА окончательным отчётом AR-2025-8687) — superseded and not carried forward in the final report/notes",
+   "source": "aaba04bbc79c",
+   "txn_id": "TXN-S3-0059",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "marketing"
+  },
+  {
+   "desc": "2024-dated credit agreement (666cf022484d) with 2024-01-01/2024-12-31 covenant period and prior thresholds",
+   "why_ignored": "Stamped НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ / НЕ ПРИМЕНЯЕТСЯ — void, superseded by current 2025 agreement (219a55a2f697)",
+   "source": "666cf022484d",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "TXN-S3-0010 ($512,537.05) considered for reclass Операционные расходы -> Капитальные затраты",
+   "why_ignored": "Final notes explicitly declined the reclassification (management explanation retained original classification); not a draft but recorded here as a proposal NOT applied",
+   "source": "dbe7c27375ef Note 8.2",
+   "txn_id": "TXN-S3-0010",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "capex"
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated txns are translated to USD using the National Bank of Kazakhstan (NBK) exchange rate on the transaction/settlement date per FS Note 5 (Пересчёт операций в иностранной валюте).",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "S3"
+}

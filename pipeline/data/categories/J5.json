@@ -1,0 +1,222 @@
+{
+ "TXN-J5-0004": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J5-0051": {
+  "category": "rent",
+  "genuine": false
+ },
+ "TXN-J5-0007": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0033": {
+  "category": "payroll",
+  "genuine": false
+ },
+ "TXN-J5-0055": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J5-0027": {
+  "category": "taxes",
+  "genuine": false
+ },
+ "TXN-J5-0052": {
+  "category": "taxes",
+  "genuine": false
+ },
+ "TXN-J5-0049": {
+  "category": "utilities",
+  "genuine": false
+ },
+ "TXN-J5-0013": {
+  "category": "other",
+  "genuine": true
+ },
+ "TXN-J5-0028": {
+  "category": "payroll",
+  "genuine": false
+ },
+ "TXN-J5-0035": {
+  "category": "taxes",
+  "genuine": false
+ },
+ "TXN-J5-0037": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J5-0017": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0036": {
+  "category": "utilities",
+  "genuine": false
+ },
+ "TXN-J5-0026": {
+  "category": "payroll",
+  "genuine": false
+ },
+ "TXN-J5-0030": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J5-0025": {
+  "category": "utilities",
+  "genuine": false
+ },
+ "TXN-J5-0014": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-J5-0042": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0001": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0008": {
+  "category": "taxes",
+  "genuine": false
+ },
+ "TXN-J5-0048": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0032": {
+  "category": "taxes",
+  "genuine": false
+ },
+ "TXN-J5-0011": {
+  "category": "opex",
+  "genuine": true
+ },
+ "TXN-J5-0053": {
+  "category": "utilities",
+  "genuine": false
+ },
+ "TXN-J5-0010": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0046": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0050": {
+  "category": "taxes",
+  "genuine": false
+ },
+ "TXN-J5-0009": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0003": {
+  "category": "payroll",
+  "genuine": false
+ },
+ "TXN-J5-0019": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0023": {
+  "category": "revenue",
+  "genuine": true
+ },
+ "TXN-J5-0031": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J5-0034": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0039": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0016": {
+  "category": "rent",
+  "genuine": false
+ },
+ "TXN-J5-0024": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0054": {
+  "category": "rent",
+  "genuine": false
+ },
+ "TXN-J5-0018": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0047": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0029": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0044": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0002": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-J5-0015": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0020": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0012": {
+  "category": "rent",
+  "genuine": false
+ },
+ "TXN-J5-0040": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0022": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0006": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-J5-0005": {
+  "category": "insurance",
+  "genuine": false
+ },
+ "TXN-J5-0021": {
+  "category": "taxes",
+  "genuine": false
+ },
+ "TXN-J5-0045": {
+  "category": "marketing",
+  "genuine": false
+ },
+ "TXN-J5-0038": {
+  "category": "rent",
+  "genuine": false
+ },
+ "TXN-J5-0041": {
+  "category": "utilities",
+  "genuine": false
+ },
+ "TXN-J5-0043": {
+  "category": "payroll",
+  "genuine": false
+ }
+}

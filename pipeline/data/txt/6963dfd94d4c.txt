@@ -1,4 +1,9 @@
-<!-- image -->
+[IMAGE CONTENT]
+wip-6
+Операции — SOP-OPS-014 — v2
+
+The image is a header graphic with a square logo on the left consisting of a dark green circle quartered into contrasting light and dark segments, set within a light gray rounded square frame. To the right, bold black text reads "wip-6" with smaller gray subtitle text below reading "Операции — SOP-OPS-014 — v2", all separated from content below by a thin horizontal rule.
+[/IMAGE CONTENT]
 
 ## Стандартная операционная процедура Доступ посетителей и подрядчиков
 

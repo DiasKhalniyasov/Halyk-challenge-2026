@@ -1,0 +1,88 @@
+{
+ "company": "Pavlodar Petrochemical Terminal JSC",
+ "account_id": "ACC-7602",
+ "covenants": {
+  "6.1": {
+   "name": "Двойной поддерживающий тест (Total Debt/EBITDA, раскрываемый показатель)",
+   "formula": "cat('debt_drawdown') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "3.25",
+   "applies_if": "(cat('revenue') - cat('opex')) / cat('interest_expense') < 2.00",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Случай неисполнения обязательств... наступает если и только если... одновременно выполняются оба следующих условия: (a) отношение Общего долга к EBITDA... превышает 3.25x; и (b) отношение EBITDA к Процентным расходам... составляет менее 2.00x... Заёмщик раскрывает отношение Общего долга к EBITDA в качестве проверяемого показателя.",
+   "notes": "AND-type dual test; named/disclosed metric is Total Debt/EBITDA (formula). Other limb (EBITDA/Interest < 2.00) placed in applies_if per rule 11 - only tested (i.e. breach possible) when interest coverage limb is also breached."
+  },
+  "6.2": {
+   "name": "Условие досрочного погашения за счёт денежного потока (DSCR, раскрываемый показатель)",
+   "formula": "(cat('revenue') - cat('opex')) / (cat('interest_expense') + cat('principal_repayment'))",
+   "compliance_op": ">=",
+   "threshold": "1.30 if (cat('debt_drawdown') / (cat('revenue') - cat('opex'))) <= 3.00 else 1e18",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Событие досрочного погашения... наступает... при наступлении любого из следующих обстоятельств: (a) отношение Общего долга к EBITDA... превышает 3.00x; либо (b) Коэффициент покрытия обслуживания долга... составляет менее 1.30x... Коэффициент покрытия обслуживания долга... раскрывается Заёмщиком в качестве проверяемого показателя.",
+   "notes": "OR-type test; named/disclosed metric is DSCR. Other limb (Debt/EBITDA > 3.00) folded into threshold per rule 11 OR pattern - forces breach whenever Debt/EBITDA > 3.00 regardless of DSCR value."
+  },
+  "6.3": {
+   "name": "Минимальная рентабельность по EBITDA",
+   "formula": "(cat('revenue') - cat('opex')) / cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "0.25",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Заёмщик... обязуется не допускать снижения Рентабельности по EBITDA за период... ниже 0.25x, выраженной как кратное к Выручке за этот период.",
+   "notes": "EBITDA margin = (Revenue - Opex)/Revenue per narrow contract definition of EBITDA."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Ledger transactions booked as Выручка (revenue recognized under IFRS 15) for the borrower, ACC-7602, excluding TXN-J2-0043 draft reclassification which was never carried into a final document (see quarantined).",
+  "opex": "Ledger transactions booked as Операционные расходы (operating/maintenance expenses of production facilities). Includes the $664,501.33 payment to Irtysh Engineering Advisers LLP originally booked as Consulting, per final audit report AR-2025-0102 / FS Note 9 reclassification.",
+  "consulting": "Ledger transactions originally booked as Консультационные услуги, before adjustment.",
+  "interest_expense": "Ledger transactions booked as Процентные расходы (interest expense on Финансовая задолженность) for the covenant period.",
+  "debt_drawdown": "Ledger transactions representing the aggregate principal amount of Финансовая задолженность drawn/outstanding for the borrower during the period (Общий долг).",
+  "principal_repayment": "Ledger transactions representing scheduled principal repayments of Финансовая задолженность (плановые погашения основной суммы) during the period."
+ },
+ "related_parties": {
+  "threshold_pct": 0.0,
+  "table": [],
+  "related": []
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Irtysh Engineering Advisers LLP",
+    "amount": 664501.33
+   },
+   "from_cat": "consulting",
+   "to_cat": "opex",
+   "source": "13fb39fe2789 (final AUP report AR-2025-0102) / 37d6361cb201 (FS Note 9)",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Reclassify TXN-J2-0043 ($11,391,318.07) from Выручка (revenue) to Поступления от финансирования (financing proceeds)",
+   "why_ignored": "draft superseded - interim worksheet AR-2025-1504 explicitly marked 'ЗАМЕНЕНА ОКОНЧАТЕЛЬНЫМ ОТЧЁТОМ / ПРОЕКТ'; final report AR-2025-0102 and FS Note 9 do not carry this item forward, so original classification is retained",
+   "source": "d6b4941d1476",
+   "txn_id": "TXN-J2-0043",
+   "proposed_from_cat": "revenue",
+   "proposed_to_cat": "financing_proceeds"
+  }
+ ],
+ "fx": {
+  "rule": "Per Note 5 of the final FS notes (37d6361cb201): transactions in foreign currency are recorded at the exchange rate on the transaction date; monetary EUR balances are not re-translated for covenant testing purposes beyond the booked USD-equivalent amount at transaction date, using rates published by the National Bank of Kazakhstan.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "J2"
+}

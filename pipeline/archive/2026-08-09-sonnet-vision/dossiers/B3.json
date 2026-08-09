@@ -1,0 +1,108 @@
+{
+ "company": "Atyrau Petrochemicals JSC",
+ "account_id": "ACC-7203",
+ "covenants": {
+  "6.1": {
+   "name": "Related-Party Payments Basket",
+   "formula": "rp() - min(cat('consulting_related_party'), 300000.0)",
+   "compliance_op": "<=",
+   "threshold": 250000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения совокупными платежами связанным сторонам ... величины $250,000.00, после исключения разрешённой корзины в размере до $300,000.00 таких платежей ... квалифицированных как Консультационные услуги. Любой платёж связанной стороне, переквалифицированный аудиторами ... в иную категорию ... не подлежит включению в разрешённую корзину и учитывается в полном объёме",
+   "notes": "Related parties per KYC dossier (threshold 20.0% voting rights): Atyrau Management Services LLP (46.3%) and Caspian Trade Partners LLP (21.5%). Caspian Media Group (19.2%) and KazMunayGas Trading (6.4%) are below threshold and NOT related. Final SAP report AR-2025-0107 / FS Note 9 reclassified the $307,147.93 payment to Caspian Trade Partners LLP from Consulting to Operating Expenses ('opex'), so it no longer qualifies for the consulting basket and counts in full within rp(). Draft interim worksheet AR-2025-6681 proposal (unrelated TXN-B3-0010) is quarantined — not applicable here."
+  },
+  "6.2": {
+   "name": "Minimum Post-Personnel Operating Margin",
+   "formula": "(cat('revenue') - cat('payroll') - cat('taxes')) / cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": 0.67,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "операционная маржа после расходов на персонал за период ... составляла не менее 0.67x. ... величину, на которую выручка за период превышает сумму расходов на оплату труда и налогов, отнесённых на Заёмщика ... выраженную в виде доли от выручки",
+   "notes": "Ratio metric (post-personnel operating margin), computed from audited figures (Revenue less Payroll less Taxes, divided by Revenue). No draft/final reclassifications affect revenue, payroll, or taxes categories directly for this borrower besides the quarantined TXN-B3-0010 taxes proposal (ignored)."
+  },
+  "6.3": {
+   "name": "Maximum Marketing Expense",
+   "formula": "cat('marketing')",
+   "compliance_op": "<=",
+   "threshold": 400000.0,
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные расходы Atyrau Petrochemicals JSC по статье «Маркетинговые расходы» за период ... не превысят $400,000.00. ... статья, переквалифицированная по итогам аудита как «Маркетинговые расходы», включается в расчёт, а её первоначальное отражение в учёте во внимание не принимается",
+   "notes": "Only a FINAL audit reclassification into Marketing would count. The only reclassification proposal touching Marketing (TXN-B3-0010, $684,219.35 from Taxes) appeared solely in the superseded interim draft AR-2025-6681 ('ЗАМЕНЕНА окончательным отчётом') and was NOT carried forward into the final SAP report (AR-2025-0107) or the FS Note 9 addendum — it is therefore quarantined and excluded from this calculation."
+  }
+ },
+ "category_definitions": {
+  "consulting_related_party": "Payments (negative txns) from the borrower to related parties (per KYC ownership table, >=20.0% voting rights: Atyrau Management Services LLP, Caspian Trade Partners LLP) booked/retained as 'Консультационские услуги' (Consulting services) in the ordinary course, EXCLUDING any such payment reclassified by the final audit (AR-2025-0107 / FS Note 9) into another category (e.g. the $307,147.93 payment to Caspian Trade Partners LLP, now classified as Operating Expenses).",
+  "opex": "Operating/maintenance expense line items booked as 'Операционные расходы' in the borrower's ledger, including amounts reclassified into this category by the final SAP report/FS notes (e.g. $307,147.93 to Caspian Trade Partners LLP).",
+  "revenue": "Inflow transactions booked as 'Выручка' (revenue) from ordinary course sales of goods/services.",
+  "payroll": "Outflow transactions booked as 'Расходы на оплату труда' / payroll and personnel compensation.",
+  "taxes": "Outflow transactions booked as 'Налоги' (taxes and other obligatory budget payments).",
+  "marketing": "Outflow transactions booked as 'Маркетинговые расходы' (marketing expenses), including any items reclassified into this category by a FINAL audit report or FS notes (none apply for this borrower; the only proposal was in a superseded draft)."
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "Atyrau Management Services LLP",
+    "pct": 46.3
+   },
+   {
+    "name": "Caspian Media Group LLP",
+    "pct": 19.2
+   },
+   {
+    "name": "Caspian Trade Partners LLP",
+    "pct": 21.5
+   },
+   {
+    "name": "KazMunayGas Trading JSC",
+    "pct": 6.4
+   }
+  ],
+  "related": [
+   "Atyrau Management Services LLP",
+   "Caspian Trade Partners LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Caspian Trade Partners LLP",
+    "amount": 307147.93
+   },
+   "from_cat": "consulting_related_party",
+   "to_cat": "opex",
+   "source": "26b972a6747b (AR-2025-0107 final SAP report); d8e89e347635 (FS Note 9 addendum)",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Reclassify TXN-B3-0010 (originally Taxes, $684,219.35) to Marketing Expenses",
+   "why_ignored": "draft superseded — proposed only in interim worksheet AR-2025-6681, explicitly stamped 'ЗАМЕНЕНА окончательным отчётом'; not carried forward in the final AR-2025-0107 report or in FS Note 9 addendum",
+   "source": "2204ebfc719c",
+   "txn_id": "TXN-B3-0010",
+   "proposed_from_cat": "taxes",
+   "proposed_to_cat": "marketing"
+  }
+ ],
+ "fx": {
+  "rule": "Per Note 5 (пересчёт операций в иностранной валюте): EUR-denominated transactions are translated to USD at the National Bank of Kazakhstan (NBRK) exchange rate prevailing on the transaction date; monetary balances are retranslated at period-end rates with FX differences taken to profit or loss. No specific EUR/USD example rate is printed in any provided document.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "B3"
+}

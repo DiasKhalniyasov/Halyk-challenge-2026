@@ -1,0 +1,89 @@
+{
+ "company": "Turkestan Grain Holding JSC",
+ "account_id": "ACC-7303",
+ "covenants": {
+  "6.1": {
+   "name": "Group-Level Capital Expenditure Cap",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "20000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не допускать превышения совокупными Капитальными затратами консолидированной Группы за период ... величины $20,000,000.00. Настоящий ковенант оценивается на уровне консолидированной Группы ... собственный леджер Заёмщика занижает показатель Группы.",
+   "notes": "Clause explicitly requires consolidated GROUP capex, not the Заёмщик's own ledger (which the agreement itself says understates the Group figure). No consolidated financial statement for the Turkestan Grain Holding Group (parent-level FS) was provided in the corpus, so no ext() figure could be sourced. formula falls back to the borrower's own ledger capex category as the only available proxy pending the missing document; this likely understates the true (Group) metric per the agreement's own caveat. Flagged in need_files."
+  },
+  "6.2": {
+   "name": "Insurance Cover Linked to Capital Expenditure",
+   "formula": "cat('insurance')",
+   "compliance_op": ">=",
+   "threshold": "250000.0",
+   "applies_if": "cat('capex') > 1500000.0",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Если совокупные капитальные затраты Заёмщика ... превышают $1,500,000.00, Заёмщик обязуется поддерживать страховые премии в размере не менее $250,000.00 за указанный период.",
+   "notes": "Capex here is the borrower's OWN (not Group) capex per its audited accounts, distinct from 6.1. Springing covenant: insurance-premium floor only tested if borrower-level capex exceeds $1,500,000; otherwise reported as COMPLIANT but actual insurance spend still reported. Draft reclass of TXN-F3-0043 (insurance premium $284,617.42 -> marketing) proposed in the interim worksheet (b97ebd475865) is superseded and NOT applied (see quarantined); final audit notes (e2822cd2d8cb) state no reclassifications were required, so TXN-F3-0043 remains classified as insurance."
+  },
+  "6.3": {
+   "name": "Maximum Payments to Related Parties",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "280000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный размер Ограниченных платежей, совершённых Turkestan Grain Holding JSC в пользу любой связанной стороны в период с 2025-01-01 по 2025-12-31, не превышал $280,000.00. Контрагент признаётся связанной стороной, если он идентифицирован в качестве таковой в досье KYC Заёмщика; назначение платежа ... значения не имеет.",
+   "notes": "Related-party status determined ONLY by the KYC ownership table (>=25% voting rights threshold per this dossier), irrespective of ledger payment descriptions. rp() sums abs amounts of borrower payments (negative txns) to counterparties on the related list. Sub-account ACC-7303-06 (Turkestan Grain Holding LLP affiliate, per e57240f389df) is not the borrower's own ledger but payments TO it from the borrower would count as related-party payments if that entity is/represents a related party per KYC (not itself listed in the KYC table by name, so excluded unless matched to Syrdarya Capital L.L.P.)."
+  }
+ },
+ "category_definitions": {
+  "capex": "Acquisitions/additions of property, plant & equipment and other non-current/capital assets booked by the borrower, per its own ledger/audited accounts (used as the borrower-level proxy for 6.1's Group figure and directly for 6.2's borrower-level test).",
+  "insurance": "Insurance premium payments booked by the borrower (property, liability, and other required coverage under Статья 12), per the ledger's own 'insurance' booking category; excludes marketing, consulting, or other unrelated categories."
+ },
+ "related_parties": {
+  "threshold_pct": 25.0,
+  "table": [
+   {
+    "name": "Bühler Grain Systems LLP",
+    "pct": 9.8
+   },
+   {
+    "name": "Syrdarya Capital L.L.P.",
+    "pct": 32.1
+   },
+   {
+    "name": "Turkestan Rail Operations LLP",
+    "pct": 24.6
+   }
+  ],
+  "related": [
+   "Syrdarya Capital L.L.P."
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Reclassification of TXN-F3-0043 (Insurance premium, $284,617.42) from Insurance to Marketing expense, proposed on the interim classification worksheet.",
+   "why_ignored": "Draft/interim worksheet ('РАБОЧИЙ ДОКУМЕНТ ... ЗАМЕНЕНА ОКОНЧАТЕЛЬНЫМ ОТЧЁТОМ', not the final result) — superseded by the final audit notes (e2822cd2d8cb), which state 'Переклассификаций за ковенантный период не требовалось.' The reclass was not carried forward into the final report, so it does not apply.",
+   "source": "b97ebd475865",
+   "txn_id": "TXN-F3-0043",
+   "proposed_from_cat": "insurance",
+   "proposed_to_cat": "marketing"
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated ledger txns converted to USD using the National Bank of Kazakhstan (NBK) reference exchange rate on the transaction settlement date, per Статья 5 (Примечание 5) of the accounting policy and Статья 19 of the credit agreement (currency conversion at Bank's applicable rate for non-loan-currency payments). No explicit EUR/USD conversion examples were printed in the documents provided.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [
+  "Consolidated Group financial statements for Turkestan Grain Holding JSC (parent/Group level), required to compute the true Covenant 6.1 metric (\"совокупные Капитальные затраты консолидированной Группы\"); not present in the given corpus (only the standalone borrower audit notes e2822cd2d8cb and standalone credit agreement d66851e8945e were provided; no financial_statement document tagged for Turkestan Grain Holding Group appears in the INDEX)."
+ ],
+ "scenario": "F3"
+}
