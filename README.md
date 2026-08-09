@@ -1,6 +1,13 @@
 if you have anytroubles feel free to reach out @dias_kh in Telegram
 
 
+run logs:
+- pipeline/archive/2026-08-09-opus-vision/ 
+- pipeline/archive/2026-08-09-sonnet-vision/ 
+
+
+pipleing -> ocr (docling + claude for non readable images) - > create json db like files so agent can read everything related to cerating company/case -> run pi agent to answer 
+
 # Halyk Covenant Pipeline — Runbook
 
 One command turns a folder of dirty PDFs + a transaction ledger into `submission.json`
