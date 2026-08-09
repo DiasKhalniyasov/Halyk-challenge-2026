@@ -1,3 +1,6 @@
+if you have anytroubles feel free to reach out @dias_kh in Telegram
+
+
 # Halyk Covenant Pipeline — Runbook
 
 One command turns a folder of dirty PDFs + a transaction ledger into `submission.json`
