@@ -1,0 +1,282 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "The 1 January 2025 Bank Loan Agreement for Ekibastuz Energy JSC account ACC-7201 is the operative agreement for the covenant period 2025-01-01 through 2025-12-31.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "Кредитор готов предоставить заём при условии соблюдения Заёмщиком финансовых ковенантов, установленных настоящим Договором, в течение Ковенантного периода с 2025-01-01 по 2025-12-31;",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "doc_selection",
+  "claim": "The 1 January 2024 Bank Loan Agreement for account ACC-7201 is marked as superseded and inapplicable because it was replaced by the current-period agreement.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "b084add0e80a",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "negative",
+  "claim": "No document provided supersedes the 1 January 2025 Bank Loan Agreement for account ACC-7201.",
+  "clause": "all",
+  "status": "undetermined",
+  "quote": "Настоящий Договор действует до полного исполнения сторонами принятых на себя обязательств.",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.1, the Interest Coverage Ratio must not fall below 2.00x for 2025-01-01 through 2025-12-31, so the threshold is a coefficient and not a dollar amount.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1  Минимальный коэффициент покрытия процентов. Заёмщик, Ekibastuz Energy JSC, обязуется не допускать снижения Коэффициента покрытия процентов ниже величины  2.00x  за период   с   2025-01-01   по   2025-12-31.",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S5",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.1, the Interest Coverage Ratio equals EBITDA divided by Interest Expense, where EBITDA equals Revenue less Operating Expenses for the period.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Для   целей   настоящего   ковенанта   Коэффициент   покрытия процентов означает отношение показателя EBITDA (Выручка за вычетом Операционных расходов) к Процентным расходам за период",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.1, Revenue, Operating Expenses, and Interest Expense are determined from the borrower's audited reporting after any auditor-accepted reclassification of costs into Interest Expense for covenant purposes.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "определяемых на основании аудированной отчётности Заёмщика с учётом любой переквалификации затрат в состав Процентных расходов, принятой аудиторами Заёмщика для целей соблюдения ковенанта.",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.2, neither the payroll-expense line nor the utilities-expense line may exceed $1,500,000.00 during 2025-01-01 through 2025-12-31.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Заёмщик, Ekibastuz Energy JSC, обязуется не допускать, чтобы какая-либо отдельная статья накладных расходов превышала  $1,500,000.00  за период   с   2025-01-01   по   2025-12-31. Для   целей   настоящего   ковенанта   отдельными   статьями накладных расходов признаются, по отдельности, а не в совокупности: (а) расходы на оплату труда и (б) расходы на коммунальные услуги",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.2, compliance is tested against the larger of payroll expense and utilities expense separately, and their sum is not the covenant measure.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Соблюдение проверяется по наибольшей из указанных сумм; их сумма не является показателем настоящего ковенанта.",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.2, payroll expense and utilities expense are determined from the borrower's audited reporting.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "расходы на оплату труда и (б) расходы на коммунальные услуги, определяемые по аудированной отчётности Заёмщика.",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.3, aggregate payments by Ekibastuz Energy JSC to affiliated and related parties must not exceed $500,000.00 during 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "За период с 2025-01-01 по 2025-12-31 совокупные платежи Заёмщика (Ekibastuz Energy JSC) в адрес аффилированных и связанных сторон не   должны   превышать $500,000.00.",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.3, a counterparty's related-party status must be determined using the disclosures in the borrower's KYC file.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Принадлежность   контрагента   к   связанным   сторонам устанавливается с учётом раскрытий в комплаенс-досье Заёмщика.",
+  "source": "b38facf69a94",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "doc_selection",
+  "claim": "Altyn-Tau Audit LLP agreed-upon-procedures report AR-2025-0634 is the auditor's final position for covenant testing and replaces interim schedules issued during the work.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "Приведённые ниже выводы являются окончательной позицией аудитора для целей проверки ковенантов.",
+  "source": "448b59e12768",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "doc_selection",
+  "claim": "Altyn-Tau Audit LLP interim classification schedule AR-2025-7031 is a draft working document, is not the auditor's final position, and is fully replaced by the final agreed-upon-procedures report.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "Настоящая ведомость полностью заменяется отчётом о выполнении согласованных процедур, выпускаемым по завершении работы.",
+  "source": "2762d1c605e6",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "doc_selection",
+  "claim": "The 2025 financial-statement notes state that the conclusion concerning the $592,296.10 Irtysh Advisory Bureau item is contained in final report AR-2025-0634 and is not repeated in the notes.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Вывод по данной сумме изложен в отчёте о выполнении согласованных процедур № AR-2025-0634 и в настоящих примечаниях не повторяется.",
+  "source": "a16d7a619f87",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "adjustment",
+  "claim": "Final report AR-2025-0634 establishes that the $592,296.10 paid to Irtysh Advisory Bureau, initially recorded as consulting services, is reclassified as Interest Expense for covenant purposes.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Сумма в размере $592,296.10, выплаченная контрагенту Irtysh Advisory Bureau, первоначально учтённая как Консультационные услуги, переклассифицирована для целей соблюдения ковенантов как Процентные расходы.",
+  "source": "448b59e12768",
+  "refutation": ""
+ },
+ {
+  "id": "S16",
+  "kind": "external_value",
+  "claim": "The final auditor-established amount to be treated as Interest Expense for the Irtysh Advisory Bureau reclassification is $592,296.10.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Сумма в размере $592,296.10, выплаченная контрагенту Irtysh Advisory Bureau",
+  "source": "448b59e12768",
+  "refutation": ""
+ },
+ {
+  "id": "S17",
+  "kind": "negative",
+  "claim": "No final audit document provided establishes any further reclassification into Interest Expense affecting clause 6.1 beyond the $592,296.10 Irtysh Advisory Bureau reclassification in AR-2025-0634.",
+  "clause": "6.1",
+  "status": "undetermined",
+  "quote": "В случаях, когда полученные доказательства не позволили сделать однозначный вывод, первоначальная классификация сохраняется и в настоящем отчёте не приводится.",
+  "source": "448b59e12768",
+  "refutation": ""
+ },
+ {
+  "id": "S18",
+  "kind": "negative",
+  "claim": "The draft AR-2025-7031 statement that transaction TXN-B1-0023 for $6,166,592.66 should be reclassified from Operating Expenses to utilities is not a final auditor-established adjustment for clause 6.2.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ. Направлена для обсуждения и заменена окончательным отчётом о выполнении согласованных процедур. НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ ПОЗИЦИЕЙ АУДИТОРА.",
+  "source": "2762d1c605e6",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "negative",
+  "claim": "No final audit document provided establishes a reclassification affecting the payroll-expense or utilities-expense measures in clause 6.2.",
+  "clause": "6.2",
+  "status": "undetermined",
+  "quote": "В случаях, когда полученные доказательства не позволили сделать однозначный вывод, первоначальная классификация сохраняется и в настоящем отчёте не приводится.",
+  "source": "448b59e12768",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "related_party",
+  "claim": "The KYC file KYC-ACC-7201-2025 provides that an organization is a related party for purposes of the Agreement when the Group owns 20.0% or more of its voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Организации, в которых Группа владеет 20.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "c66b5b638410",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "related_party",
+  "claim": "The KYC file states that the ownership percentages shown are the Group's direct and indirect holdings of voting rights in the listed counterparty organizations as of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки.",
+  "source": "c66b5b638410",
+  "refutation": ""
+ },
+ {
+  "id": "S22",
+  "kind": "external_value",
+  "claim": "The KYC file reports that the Group holds 31.4% of the voting rights in Ertis Capital, LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Ertis Capital, LLP          | 31.4%                  |",
+  "source": "c66b5b638410",
+  "refutation": ""
+ },
+ {
+  "id": "S23",
+  "kind": "related_party",
+  "claim": "Ertis Capital, LLP is a related party for clause 6.3 because the KYC file reports Group voting-right ownership of 31.4%, which is at least the 20.0% threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Ertis Capital, LLP          | 31.4%                  |\n\nОрганизации, в которых Группа владеет 20.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "c66b5b638410",
+  "refutation": ""
+ },
+ {
+  "id": "S24",
+  "kind": "external_value",
+  "claim": "The KYC file reports that the Group holds 18.6% of the voting rights in Irtysh Advisory Bureau.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Irtysh Advisory Bureau      | 18.6%                  |",
+  "source": "c66b5b638410",
+  "refutation": ""
+ },
+ {
+  "id": "S25",
+  "kind": "related_party",
+  "claim": "Irtysh Advisory Bureau is not a related party under the KYC rule for clause 6.3 because the reported Group voting-right ownership of 18.6% is below 20.0%.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "| Irtysh Advisory Bureau      | 18.6%                  |\n\nОрганизации, в которых Группа владеет 20.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "c66b5b638410",
+  "refutation": "An 18.6% holding does not satisfy the KYC file’s stated 20.0% recognition criterion, but the claim overstates that this conclusively establishes non-related-party status under the Agreement. The active agreement defines a related party by reference both to IAS 24 and to KYC disclosures; the KYC threshold is not stated to be the exclusive test, and IAS 24 could independently result in related-party status."
+ },
+ {
+  "id": "S26",
+  "kind": "external_value",
+  "claim": "The KYC file reports that the Group holds 12.5% of the voting rights in Pavlodar Plant Services LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Pavlodar Plant Services LLP | 12.5%                  |",
+  "source": "c66b5b638410",
+  "refutation": ""
+ },
+ {
+  "id": "S27",
+  "kind": "related_party",
+  "claim": "Pavlodar Plant Services LLP is not a related party under the KYC rule for clause 6.3 because the reported Group voting-right ownership of 12.5% is below 20.0%.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "| Pavlodar Plant Services LLP | 12.5%                  |\n\nОрганизации, в которых Группа владеет 20.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "c66b5b638410",
+  "refutation": "The reported 12.5% is below the KYC file’s 20.0% recognition criterion, but that does not conclusively prove the entity is not a related party under clause 6.3. The active agreement incorporates both IAS 24 and KYC disclosures, and the KYC threshold is not expressed as an exclusive definition."
+ },
+ {
+  "id": "S28",
+  "kind": "negative",
+  "claim": "No other counterparty is identified in the provided KYC ownership table as meeting the 20.0% Group voting-right threshold for related-party treatment under clause 6.3.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Организация                 | Доля голосующих прав   |\n| Ertis Capital, LLP          | 31.4%                  |\n| Irtysh Advisory Bureau      | 18.6%                  |\n| Pavlodar Plant Services LLP | 12.5%                  |\n\nОрганизации, в которых Группа владеет 20.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "c66b5b638410",
+  "refutation": ""
+ }
+]

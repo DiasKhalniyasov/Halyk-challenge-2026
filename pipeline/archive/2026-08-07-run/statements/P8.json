@@ -1,0 +1,242 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "The 1 January 2025 Loan Agreement for ACC-7808 is the active agreement for the covenant period from 2025-01-01 through 2025-12-31.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НАСТОЯЩИЙ ДОГОВОР БАНКОВСКОГО ЗАЙМА (далее - «Договор») заключён 1 января 2025 года между Kyzylorda Drilling Services JSC ... имеющим банковский счёт ACC-7808 ... соблюдения Заёмщиком финансовых ковенантов, установленных настоящим Договором, в течение Ковенантного периода с 2025-01-01 по 2025-12-31;",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "doc_selection",
+  "claim": "The 1 January 2024 ACC-7808 Loan Agreement is marked as superseded and inapplicable because it was replaced and restated by the current-period agreement.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "edfab0e95f79",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "negative",
+  "claim": "No supplied document supersedes the active 1 January 2025 ACC-7808 Loan Agreement.",
+  "clause": "all",
+  "status": "undetermined",
+  "quote": "Настоящий Договор действует до полного исполнения сторонами принятых на себя обязательств.",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "doc_selection",
+  "claim": "The Turan Verity Audit LLP notes to Kyzylorda Drilling Services JSC's 2025 financial statements, signed by Nurzhan Ospanov on 31 December 2025, are the final audit document to use for covenant verification.",
+  "clause": "all",
+  "status": "refuted",
+  "quote": "Следует руководствоваться исключительно окончательным отчётом, на который имеется ссылка в примечаниях к финансовой отчётности.",
+  "source": "6387d5cd9c00",
+  "refutation": "The cited language is in a document expressly identified as a draft working paper, not in the signed notes. It says to rely exclusively on a final agreed-upon-procedures report referenced in the financial-statement notes; it does not establish that the supplied signed notes themselves are that final report or the exclusive final audit document."
+ },
+ {
+  "id": "S5",
+  "kind": "doc_selection",
+  "claim": "The document AR-2025-6894 is a draft interim working paper, is not the auditor's final position, and was replaced by the final agreed-upon-procedures report.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ. Направлена для обсуждения и заменена окончательным отчётом о выполнении согласованных процедур. НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ ПОЗИЦИЕЙ АУДИТОРА.",
+  "source": "6387d5cd9c00",
+  "refutation": ""
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 requires that Aggregate Personnel Obligations as of 2025-12-31 must not exceed $4,000,000.00.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1  Максимальные совокупные обязательства по персоналу. Заёмщик, Kyzylorda Drilling Services JSC, обязуется не допускать, чтобы Совокупные обязательства по персоналу по состоянию на 2025-12-31 превышали $4,000,000.00.",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, Aggregate Personnel Obligations equal all payroll expenses incurred by the borrower from 2025-01-01 through 2025-12-31 whether or not recorded in its operating records, plus the aggregate obligation under any severance, redundancy, or personnel-retention program in force on 2025-12-31 and disclosed in the borrower's financial-statement notes, whether or not due for payment.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Для целей настоящего ковенанта Совокупные обязательства по персоналу означают сумму (а) всех расходов на оплату труда, понесённых Заёмщиком за период с 2025-01-01 по 2025-12-31, независимо от того, отражены ли соответствующие суммы в его операционных записях, и (б) совокупного обязательства Заёмщика по любой программе выходных пособий, сокращения или удержания персонала, действующей на 2025-12-31, как раскрыто в примечаниях к отчётности Заёмщика, независимо от наступления срока платежа по такой программе.",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "adjustment",
+  "claim": "The final audit notes establish a $918,447.52 aggregate obligation under a severance program for clause 6.1 that is disclosed but not recorded as a separate transaction in the accounting ledger.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "(7.1) Для целей агрегирования по ковенантам совокупное обязательство по программе выходных пособий в размере $918,447.52 раскрывается и не отражается отдельной операцией в бухгалтерской книге.",
+  "source": "bf9b7bffc514",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "adjustment",
+  "claim": "The final audit notes establish that transaction TXN-P8-0031 with Kyzylorda Drilling Personnel LLP was omitted from the ledger export and was an actual $884,204.16 expense.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "(8.1) Операция TXN-P8-0031 (Kyzylorda Drilling Personnel LLP): сумма не отражена в выгрузке реестра; фактическая сумма операции составляет $884,204.16 (расход).",
+  "source": "bf9b7bffc514",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "negative",
+  "claim": "No supplied final audit document establishes any adjustment other than the $918,447.52 severance-program obligation and the $884,204.16 TXN-P8-0031 expense that affects the clause 6.1 calculation.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "## Примечание 7 - Раскрытия для агрегирования ковенантов\n\n(7.1) Для целей агрегирования по ковенантам совокупное обязательство по программе выходных пособий в размере $918,447.52 раскрывается и не отражается отдельной операцией в бухгалтерской книге.\n\n## Примечание 8 - Суммы, не отражённые в выгрузке реестра\n\n(8.1) Операция TXN-P8-0031 (Kyzylorda Drilling Personnel LLP): сумма не отражена в выгрузке реестра; фактическая сумма операции составляет $884,204.16 (расход).",
+  "source": "bf9b7bffc514",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 requires that aggregate expenses classified as \"Capital expenditures\" for 2025-01-01 through 2025-12-31 must not exceed $2,100,000.00.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Пункт 6.2  Максимальные расходы по категории. Заёмщик, Kyzylorda Drilling Services JSC, обязуется не допускать, чтобы совокупный объём расходов по статье «Капитальные затраты» за период с 2025-01-01 по 2025-12-31 превышал $2,100,000.00.",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "clause_terms",
+  "claim": "For clause 6.2, expense classification follows the borrower's audited financial statements, and every amount that the borrower's auditors reclassify into \"Capital expenditures\" is included regardless of its original ledger classification.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Для целей настоящего ковенанта расходы классифицируются в соответствии с аудированной финансовой отчётностью Заёмщика; любая сумма, переклассифицированная аудиторами Заёмщика в категорию «Капитальные затраты», включается в настоящий расчёт независимо от её первоначального отражения в учёте Заёмщика.",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "negative",
+  "claim": "No supplied final audit document establishes any reclassification or other adjustment affecting the clause 6.2 Capital-expenditures calculation.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "## Примечание 7 - Раскрытия для агрегирования ковенантов\n\n(7.1) Для целей агрегирования по ковенантам совокупное обязательство по программе выходных пособий в размере $918,447.52 раскрывается и не отражается отдельной операцией в бухгалтерской книге.\n\n## Примечание 8 - Суммы, не отражённые в выгрузке реестра\n\n(8.1) Операция TXN-P8-0031 (Kyzylorda Drilling Personnel LLP): сумма не отражена в выгрузке реестра; фактическая сумма операции составляет $884,204.16 (расход).",
+  "source": "bf9b7bffc514",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 requires that aggregate Restricted Payments to related parties for 2025-01-01 through 2025-12-31 must not exceed 0.04 times revenue for that same period.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Заёмщик, Kyzylorda Drilling Services JSC, обязуется не допускать, чтобы совокупные Ограниченные платежи в пользу аффилированных лиц за период с 2025-01-01 по 2025-12-31 превышали 0.04x от выручки за тот же период.",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "clause_terms",
+  "claim": "The clause 6.3 limit is a coefficient equal to 0.04x, or 4% of same-period revenue, and is not a fixed-dollar limit.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "превышали 0.04x от выручки за тот же период.",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ },
+ {
+  "id": "S16",
+  "kind": "clause_terms",
+  "claim": "For clause 6.3, related-party status is determined under the related-party policy in the borrower's KYC file rather than by the purpose of a payment.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Отнесение контрагента к аффилированным лицам определяется в соответствии с политикой в отношении связанных сторон, зафиксированной в досье Заёмщика по идентификации клиента, а не назначением платежа.",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ },
+ {
+  "id": "S17",
+  "kind": "related_party",
+  "claim": "The KYC file dated 31 December 2025 treats an organization as a related party for the Agreement when the Group holds 38.0% or more of its voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Организации, в которых Группа владеет 38.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "22c1707dad45",
+  "refutation": ""
+ },
+ {
+  "id": "S18",
+  "kind": "related_party",
+  "claim": "The ownership percentages in the KYC table are the Group's direct and indirect voting-rights interests in each counterparty as of the KYC review date.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки.\n\n| Организация                      | Доля голосующих прав   |",
+  "source": "22c1707dad45",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "related_party",
+  "claim": "Kyzylorda Drilling Personnel LLP is a related party for clause 6.3 because the Group holds 36.2% of its voting rights and the KYC threshold is 38.0% or more only if the table percentage is interpreted as meeting the stated threshold; however, on the stated figures 36.2% is below 38.0% and it is therefore not a related party.",
+  "clause": "6.3",
+  "status": "fails",
+  "quote": "| Kyzylorda Drilling Personnel LLP | 36.2%                  |\n\nОрганизации, в которых Группа владеет 38.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "22c1707dad45",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "related_party",
+  "claim": "Syrdarya Capital Holding, LLP is a related party for clause 6.3 because the Group holds 44.6% of its voting rights, which is at least the 38.0% KYC threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Syrdarya Capital Holding, LLP    | 44.6%                  |\n\nОрганизации, в которых Группа владеет 38.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "22c1707dad45",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "related_party",
+  "claim": "Ural Rig Manufacturing LLP is not a related party for clause 6.3 because the Group holds 10.7% of its voting rights, which is below the 38.0% KYC threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Ural Rig Manufacturing LLP       | 10.7%                  |\n\nОрганизации, в которых Группа владеет 38.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "22c1707dad45",
+  "refutation": ""
+ },
+ {
+  "id": "S22",
+  "kind": "adjustment",
+  "claim": "The final audit notes establish that TXN-P8-0031 was a $884,204.16 expense paid to Kyzylorda Drilling Personnel LLP but do not establish that this counterparty meets the KYC's 38.0% related-party threshold.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "(8.1) Операция TXN-P8-0031 (Kyzylorda Drilling Personnel LLP): сумма не отражена в выгрузке реестра; фактическая сумма операции составляет $884,204.16 (расход).",
+  "source": "bf9b7bffc514",
+  "refutation": "The audit note establishes an omitted $884,204.16 expense associated with TXN-P8-0031, but it does not state that the expense was paid. An expense is not necessarily a payment, so the quote does not establish the claim's \"paid to\" assertion. The note also contains no KYC voting-rights analysis."
+ },
+ {
+  "id": "S23",
+  "kind": "negative",
+  "claim": "No supplied final audit document establishes any further adjustment affecting the clause 6.3 related-party-payment numerator or the same-period revenue denominator.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "## Примечание 7 - Раскрытия для агрегирования ковенантов\n\n(7.1) Для целей агрегирования по ковенантам совокупное обязательство по программе выходных пособий в размере $918,447.52 раскрывается и не отражается отдельной операцией в бухгалтерской книге.\n\n## Примечание 8 - Суммы, не отражённые в выгрузке реестра\n\n(8.1) Операция TXN-P8-0031 (Kyzylorda Drilling Personnel LLP): сумма не отражена в выгрузке реестра; фактическая сумма операции составляет $884,204.16 (расход).",
+  "source": "bf9b7bffc514",
+  "refutation": ""
+ },
+ {
+  "id": "S24",
+  "kind": "external_value",
+  "claim": "The clause 6.3 denominator requires the borrower's revenue for the period from 2025-01-01 through 2025-12-31, and no numerical revenue amount is stated in the supplied agreement, KYC file, or audit documents.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Заёмщик, Kyzylorda Drilling Services JSC, обязуется не допускать, чтобы совокупные Ограниченные платежи в пользу аффилированных лиц за период с 2025-01-01 по 2025-12-31 превышали 0.04x от выручки за тот же период.",
+  "source": "61dfc54675dc",
+  "refutation": ""
+ }
+]

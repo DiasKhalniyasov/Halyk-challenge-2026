@@ -1,0 +1,372 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "The 1 January 2025 Bank Loan Agreement for account ACC-7809 is the agreement governing the covenant period from 2025-01-01 through 2025-12-31.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "Кредитор готов предоставить заём при условии соблюдения Заёмщиком финансовых ковенантов, установленных настоящим Договором, в течение Ковенантного периода с 2025-01-01 по 2025-12-31;",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "doc_selection",
+  "claim": "The 1 January 2024 Bank Loan Agreement is marked as an invalid 2024 edition replaced and restated by the current-period agreement and is not applicable.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "832e580c962f",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "negative",
+  "claim": "Clause 25.7 of the 2025 Bank Loan Agreement states that the agreement together with its appendices and supplementary agreements is the complete agreement and cancels all prior arrangements on its subject matter.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "Пункт 25.7  Недействительность отдельных положений и полнота договора. Настоящий Договор вместе с приложениями и дополнительными соглашениями составляет полное соглашение сторон и отменяет все предшествующие договорённости по его предмету;",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "doc_selection",
+  "claim": "Auditor document AR-2025-1023 is explicitly a draft interim working paper, not the auditor's final position, and is replaced in full by the final agreed-upon-procedures report.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ. Направлена для обсуждения и заменена окончательным отчётом о выполнении согласованных процедур. НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ ПОЗИЦИЕЙ АУДИТОРА.",
+  "source": "265c91f8f86c",
+  "refutation": ""
+ },
+ {
+  "id": "S5",
+  "kind": "doc_selection",
+  "claim": "The Sary-Arka Assurance LLP 2025 financial-statement notes, signed by audit partner Bekzat Amanzholov on 31 December 2025, contain the covenant-compliance supplement to be used for covenant verification.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "ДОПОЛНЕНИЕ О СОБЛЮДЕНИИ КОВЕНАНТОВ\n\nПриведённые ниже раскрытия дополняют примечания выше и подготовлены аудитором исключительно для целей проверки ковенантов по Договору банковского займа.\n\nЗа аудитора и от его имени Sary-Arka Assurance LLP\n\nБекзат Аманжолов\n\nПартнёр по аудиту · Chartered Accountants & Statutory Auditors 31 декабря 2025 года",
+  "source": "7903e7d18e94",
+  "refutation": ""
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "Under clause 6.1, the tested numerator is the aggregate value of capital assets transferred to Unrestricted Subsidiaries during 2025-01-01 through 2025-12-31.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "совокупная стоимость капитальных активов, переданных Неограниченным дочерним организациям за период с 2025-01-01 по 2025-12-31",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "Under clause 6.1, the tested denominator is Zhezkazgan Mining Services JSC's aggregate capital expenditures during 2025-01-01 through 2025-12-31.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "0.15x совокупных капитальных затрат Заёмщика за этот период.",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 is satisfied only if the aggregate value of capital assets transferred to Unrestricted Subsidiaries does not exceed 0.15 times aggregate capital expenditures.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "обязуется не допускать, чтобы совокупная стоимость капитальных активов, переданных Неограниченным дочерним организациям за период с 2025-01-01 по 2025-12-31, превышала 0.15x совокупных капитальных затрат Заёмщика за этот период.",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "clause_terms",
+  "claim": "The 0.15 threshold in clause 6.1 is a coefficient expressed as 0.15x, rather than a US-dollar amount.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "превышала 0.15x совокупных капитальных затрат Заёмщика",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, a transfer to a subsidiary that remains Restricted is excluded from the calculation.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "передача дочерней организации, сохраняющей статус Ограниченной, в расчёт не включается.",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, an Unrestricted Subsidiary is a subsidiary having that status and therefore outside the lender's security perimeter according to the KYC file.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Неограниченной дочерней организацией признаётся дочерняя организация, получившая соответствующий статус и, следовательно, находящаяся вне обеспечения Кредитора, согласно досье идентификации клиента;",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "external_value",
+  "claim": "The KYC file defines a subsidiary as outside the security perimeter and Unrestricted when the percentage of that subsidiary's assets pledged as security is below 50.0%.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Дочерние организации, у которых доля активов в залоге ниже 50.0%, находятся вне периметра обеспечения и для целей Договора рассматриваются как неограниченные.",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "external_value",
+  "claim": "The KYC file reports that 87.6% of Zhezkazgan Conveyor Assets LLP's assets are pledged as security.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "| Zhezkazgan Conveyor Assets LLP     | 87.6%                   |",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "related_party",
+  "claim": "Because 87.6% of Zhezkazgan Conveyor Assets LLP's assets are pledged, it is not an Unrestricted Subsidiary under the KYC rule that requires a pledged-asset percentage below 50.0%.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "| Zhezkazgan Conveyor Assets LLP     | 87.6%                   |\n\nДочерние организации, у которых доля активов в залоге ниже 50.0%, находятся вне периметра обеспечения и для целей Договора рассматриваются как неограниченные.",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "external_value",
+  "claim": "The KYC file reports that 11.4% of Zhezkazgan Processing Holdings LLP's assets are pledged as security.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "| Zhezkazgan Processing Holdings LLP | 11.4%                   |",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S16",
+  "kind": "related_party",
+  "claim": "Because 11.4% of Zhezkazgan Processing Holdings LLP's assets are pledged, it is an Unrestricted Subsidiary under the KYC rule that requires a pledged-asset percentage below 50.0%.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "| Zhezkazgan Processing Holdings LLP | 11.4%                   |\n\nДочерние организации, у которых доля активов в залоге ниже 50.0%, находятся вне периметра обеспечения и для целей Договора рассматриваются как неограниченные.",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S17",
+  "kind": "clause_terms",
+  "claim": "Under clause 6.2, the tested metric is aggregate revenue recorded in the line item labelled \"Revenue\" for 2025-01-01 through 2025-12-31.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "совокупная выручка по статье «Выручка» за период с 2025-01-01 по 2025-12-31",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S18",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 requires aggregate Revenue to be at least US$6,900,000.00.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "составляла не менее $6,900,000.00.",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "clause_terms",
+  "claim": "The US$6,900,000.00 threshold in clause 6.2 is a dollar minimum, not a coefficient.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "составляла не менее $6,900,000.00.",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 excludes from Revenue any amounts that the borrower's auditors reclassify out of the Revenue category.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Суммы, переклассифицированные аудиторами Заёмщика из указанной категории, исключаются из расчёта.",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "adjustment",
+  "claim": "The signed 2025 audit notes establish that no reclassifications were required for the covenant period.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "7903e7d18e94",
+  "refutation": ""
+ },
+ {
+  "id": "S22",
+  "kind": "negative",
+  "claim": "No final audit document establishes any Revenue reclassification adjustment affecting clause 6.2 beyond the final audit statement that no reclassifications were required.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "7903e7d18e94",
+  "refutation": ""
+ },
+ {
+  "id": "S23",
+  "kind": "negative",
+  "claim": "The draft auditor working paper's proposed reclassification of transaction TXN-P9-0025 from capital expenditures to payroll expense in the amount of US$418,204.37 is not a final covenant adjustment because the paper states that it was replaced by the final report.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Настоящая ведомость полностью заменяется отчётом о выполнении согласованных процедур, выпускаемым по завершении работы.\n\n(4.1) Операция TXN-P9-0025, первоначально учтённая как Капитальные затраты ($418,204.37), переклассифицирована для целей соблюдения ковенантов как Расходы на оплату труда.",
+  "source": "265c91f8f86c",
+  "refutation": ""
+ },
+ {
+  "id": "S24",
+  "kind": "clause_terms",
+  "claim": "Under clause 6.3, the tested metric is the aggregate amount of Restricted Payments made to related parties during 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "В период с 2025-01-01 по 2025-12-31 Zhezkazgan Mining Services JSC не вправе совершать Ограниченные платежи в пользу связанных сторон",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S25",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 is satisfied only if aggregate Restricted Payments to related parties do not exceed US$225,000.00.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "на совокупную сумму свыше $225,000.00.",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S26",
+  "kind": "clause_terms",
+  "claim": "The US$225,000.00 threshold in clause 6.3 is a dollar maximum, not a coefficient.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "на совокупную сумму свыше $225,000.00.",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S27",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 requires payments to any counterparty classified as a related party in the KYC file to be included regardless of the payment's accounting description.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Платежи в адрес контрагентов, отнесённых к связанным сторонам в досье идентификации клиента, включаются в указанную совокупную сумму независимо от их описания в учёте",
+  "source": "c2c9382c9168",
+  "refutation": ""
+ },
+ {
+  "id": "S28",
+  "kind": "related_party",
+  "claim": "The KYC file classifies an organization as a related party for agreement purposes when the Group holds 34.0% or more of its voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Организации, в которых Группа владеет 34.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S29",
+  "kind": "related_party",
+  "claim": "The percentages in the KYC ownership table are the Group's direct and indirect holdings of voting rights in the counterparty organizations as of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки.\n\n| Счёт                        | ACC-7809                                        |\n| Регистрационный номер досье | KYC-ACC-7809-2025                               |\n| Дата проверки               | 31 декабря 2025 года                            |",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S30",
+  "kind": "external_value",
+  "claim": "The KYC file reports that the Group holds 6.9% of the voting rights in Kazakhmys Smelting JSC.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Kazakhmys Smelting JSC | 6.9%                   |",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S31",
+  "kind": "related_party",
+  "claim": "Kazakhmys Smelting JSC is not a related party for clause 6.3 because the Group's 6.9% voting-rights holding is below the KYC threshold of 34.0%.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Kazakhmys Smelting JSC | 6.9%                   |\n\nОрганизации, в которых Группа владеет 34.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S32",
+  "kind": "external_value",
+  "claim": "The KYC file reports that the Group holds 39.7% of the voting rights in Ulytau Capital LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Ulytau Capital LLP.    | 39.7%                  |",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S33",
+  "kind": "related_party",
+  "claim": "Ulytau Capital LLP is a related party for clause 6.3 because the Group's 39.7% voting-rights holding is at least the KYC threshold of 34.0%.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Ulytau Capital LLP.    | 39.7%                  |\n\nОрганизации, в которых Группа владеет 34.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S34",
+  "kind": "external_value",
+  "claim": "The KYC file reports that the Group holds 31.4% of the voting rights in Ural Haul Systems LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Ural Haul Systems LLP  | 31.4%                  |",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S35",
+  "kind": "related_party",
+  "claim": "Ural Haul Systems LLP is not a related party for clause 6.3 because the Group's 31.4% voting-rights holding is below the KYC threshold of 34.0%.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Ural Haul Systems LLP  | 31.4%                  |\n\nОрганизации, в которых Группа владеет 34.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "aaf665cbc612",
+  "refutation": ""
+ },
+ {
+  "id": "S36",
+  "kind": "negative",
+  "claim": "No final audit document establishes any adjustment affecting clause 6.1 beyond the final audit statement that no reclassifications were required for the covenant period.",
+  "clause": "6.1",
+  "status": "refuted",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "7903e7d18e94",
+  "refutation": "The cited final audit statement addresses only reclassifications. It does not establish the broader negative proposition that no final audit document establishes any adjustment affecting clause 6.1."
+ },
+ {
+  "id": "S37",
+  "kind": "negative",
+  "claim": "No final audit document establishes any adjustment affecting clause 6.3 beyond the final audit statement that no reclassifications were required for the covenant period.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "7903e7d18e94",
+  "refutation": "The final audit statement says only that no reclassifications were required. That does not prove that no final audit document establishes any other adjustment affecting clause 6.3."
+ }
+]

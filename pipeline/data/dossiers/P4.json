@@ -1,0 +1,105 @@
+{
+ "company": "Aktobe Grain Terminal JSC",
+ "account_id": "ACC-7804",
+ "covenants": {
+  "6.1": {
+   "name": "Минимальная скорректированная рентабельность по EBITDA (Adjusted EBITDA / Revenue)",
+   "formula": "(cat('revenue') - cat('opex') + ext('addback_demurrage_settlement') + ext('addback_flood_remediation')) / cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "0.28",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение Скорректированной EBITDA к Выручке составляло не менее 0.28x. Скорректированная EBITDA рассчитывается как Выручка за вычетом Операционных расходов с прибавлением разовых статей",
+   "notes": "NARROW TERM: EBITDA = Выручка − Операционные расходы only; payroll, rent, utilities, insurance, taxes, consulting are separate categories and are NOT subtracted. Add-backs per FINAL FS notes (2ed0b2ee4b57), Примечание 8: materiality floor $300,000.00 — Zhaiyk Dredging $251,338.94 is BELOW the floor and is NOT added back; Aral Freight Arbitration Bureaux $342,905.28 and Ilek Restoration Works LLP $481,247.63 qualify. Add-backs apply only insofar as these one-off items are booked in 'opex' (the only category the formula subtracts)."
+  },
+  "6.2": {
+   "name": "Максимальные капитальные затраты",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "1800000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные расходы по указанной статье, понесённые в период с 2025-01-01 по 2025-12-31, не превышали $1,800,000.00",
+   "notes": "Dollar-amount limit ⇒ metric is a sum, not a ratio. Any amount the auditors classify as «Капитальные затраты» counts regardless of the account it was originally booked to; the FINAL notes (2ed0b2ee4b57) contain no such reclassification, so ledger capex stands."
+  },
+  "6.3": {
+   "name": "Maximum Related-Party Payments as a Proportion of Revenue",
+   "formula": "rp() / cat('revenue')",
+   "compliance_op": "<=",
+   "threshold": "0.04",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные Ограниченные платежи в пользу аффилированных лиц ... не превышали 0.04x от выручки за тот же период",
+   "notes": "Related-party status is determined ONLY by the KYC dossier (9f1a89a5ed42) ownership table and its own 30.0% threshold — not by payment descriptions. Only outbound payments (negative txns) from ACC-7804 count; sub-account ACC-7804-0N transactions are affiliates' own and are excluded, though payments FROM the borrower TO them count."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Positive inflow transactions from the borrower's core grain-terminal operations (handling, storage, transshipment, sales) booked as revenue under IFRS 15.",
+  "opex": "Lines booked strictly as operating/maintenance expenses of the terminal (repairs, dredging/maintenance works, materials, fuel, freight/demurrage, remediation, other day-to-day running costs). EXCLUDES payroll, rent, utilities, insurance, taxes, consulting and capital expenditure.",
+  "capex": "Payments for acquisition, construction, modernisation or major upgrade of property, plant and equipment and other non-current assets (asset transfers), booked as capital expenditure.",
+  "payroll": "Wages, salaries, bonuses and payroll-related social contributions to employees.",
+  "rent": "Lease/rent payments for land, premises, silos, or equipment.",
+  "utilities": "Electricity, heat, water, gas and communication service payments.",
+  "insurance": "Insurance premiums (property, liability, statutory insurance).",
+  "taxes": "Taxes and other obligatory budget payments.",
+  "consulting": "Professional, advisory, legal and audit service fees."
+ },
+ "related_parties": {
+  "threshold_pct": 30.0,
+  "table": [
+   {
+    "name": "Aktobe Elevator Services LLP",
+    "pct": 28.6
+   },
+   {
+    "name": "Aral Capital Partners, LLP",
+    "pct": 33.4
+   },
+   {
+    "name": "Ural Conveyor Works LLP",
+    "pct": 7.3
+   }
+  ],
+  "related": [
+   "Aral Capital Partners, LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "2024 credit agreement (superseded edition) covenant thresholds and 2024-01-01..2024-12-31 covenant period — not used; all thresholds and the covenant period are taken from the CURRENT 2025 agreement 3a4aa2dbd6c4.",
+   "why_ignored": "stale edition",
+   "source": "aaff7bd53ea8",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "Proposed EBITDA add-back of $251,338.94 (Очистка причального дна от наносов, Zhaiyk Dredging LLP) — NOT applied.",
+   "why_ignored": "below the $300,000.00 materiality floor stated in the FINAL notes; clause 6.1 excludes immaterial items from add-back",
+   "source": "2ed0b2ee4b57",
+   "txn_id": "",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "opex_addback"
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated ledger transactions are translated to USD at the National Bank of Kazakhstan cross rate in effect on the transaction/settlement date (FS Note 5, 2ed0b2ee4b57); resulting FX differences go to profit or loss and are not covenant categories.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "addback_demurrage_settlement": 342905.28,
+  "addback_flood_remediation": 481247.63
+ },
+ "need_files": [],
+ "scenario": "P4"
+}

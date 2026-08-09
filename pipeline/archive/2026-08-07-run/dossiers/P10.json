@@ -1,0 +1,112 @@
+{
+ "company": "Karaganda Logistics Terminal JSC",
+ "account_id": "ACC-7810",
+ "covenants": {
+  "6.1": {
+   "name": "Minimum insurance coverage of premises-maintenance expenses",
+   "formula": "cat('insurance') / (cat('rent') + cat('utilities'))",
+   "compliance_op": ">=",
+   "threshold": "0.20",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение Страховых премий к сумме Арендных и Коммунальных расходов составляло не менее 0.20x",
+   "notes": "Insurance, rent and utilities are narrow ledger categories. The final audit reclassifies the $142,118.64 Tengiz Risk Engineering Bureau payment from opex to insurance. TXN-P10-0012 remains opex because its proposed insurance reclassification was rejected by the final auditor."
+  },
+  "6.2": {
+   "name": "Minimum revenue less the larger overhead item",
+   "formula": "cat('revenue') - max(cat('payroll'), cat('taxes'))",
+   "compliance_op": ">=",
+   "threshold": "5000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Выручка за вычетом наибольшей из величин Расходов на оплату труда и Налогов составляла не менее $5,000,000.00",
+   "notes": "Only payroll and taxes are compared; the smaller of those two categories is excluded. No other expense category is deducted."
+  },
+  "6.3": {
+   "name": "Maximum related-party payments as a proportion of revenue",
+   "formula": "rp() / cat('revenue')",
+   "compliance_op": "<=",
+   "threshold": "0.05",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные Ограниченные платежи в пользу аффилированных лиц составили более 0.05x от выручки",
+   "notes": "rp() includes only negative borrower-account payments to entities meeting the KYC dossier's own 36.0% voting-rights threshold. Payment descriptions do not determine related-party status. Saryarka Terminal Properties LLP is not related under that threshold despite the final auditor's review of TXN-P10-0021."
+  }
+ },
+ "category_definitions": {
+  "insurance": "Negative borrower-ledger transactions booked as insurance premiums (Страховые премии), including the final-audit reclassified Tengiz Risk Engineering Bureau risk-survey payment.",
+  "rent": "Negative borrower-ledger transactions booked specifically as rent or lease expense (Арендные расходы).",
+  "utilities": "Negative borrower-ledger transactions booked specifically as utilities expense (Коммунальные расходы).",
+  "revenue": "Positive borrower-ledger transactions booked as revenue (Выручка).",
+  "payroll": "Negative borrower-ledger transactions booked specifically as employee payroll, wages, salaries or remuneration expense (Расходы на оплату труда).",
+  "taxes": "Negative borrower-ledger transactions booked specifically as taxes or mandatory tax payments (Налоги).",
+  "opex": "Negative borrower-ledger transactions booked specifically as operating expenses (Операционные расходы), including operating and maintenance services; excludes payroll, rent, utilities, insurance, taxes and other separately booked categories."
+ },
+ "related_parties": {
+  "threshold_pct": 36.0,
+  "table": [
+   {
+    "name": "Saryarka Capital Partners LLP",
+    "pct": 42.3
+   },
+   {
+    "name": "Karaganda Energy Supply JSC",
+    "pct": 12.1
+   },
+   {
+    "name": "Saryarka Terminal Properties LLP",
+    "pct": 33.5
+   }
+  ],
+  "related": [
+   "Saryarka Capital Partners LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Tengiz Risk Engineering Bureau",
+    "amount": 142118.64
+   },
+   "from_cat": "opex",
+   "to_cat": "insurance",
+   "source": "4db1d630055f",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Any covenant thresholds, periods, definitions or calculations from the 2024 credit-agreement edition.",
+   "why_ignored": "stale edition marked \"НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ\" and \"НЕ ПРИМЕНЯЕТСЯ\"; superseded by the current 2025 agreement.",
+   "source": "a2ca5ce24acb",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  },
+  {
+   "desc": "Proposed reclassification of TXN-P10-0012 ($118,447.52) from operating expenses to insurance premiums.",
+   "why_ignored": "The final audit report states that the original operating-expense classification is retained and no covenant adjustment is made.",
+   "source": "4db1d630055f",
+   "txn_id": "TXN-P10-0012",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "insurance"
+  }
+ ],
+ "fx": {
+  "rule": "EUR-denominated borrower transactions are translated to USD using the National Bank exchange rate applicable on the transaction/settlement date, consistent with final financial-statement Note 5.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "P10"
+}

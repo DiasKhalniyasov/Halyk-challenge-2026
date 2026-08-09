@@ -1,0 +1,97 @@
+{
+ "company": "Zhezkazgan Mining Services JSC",
+ "account_id": "ACC-7809",
+ "covenants": {
+  "6.1": {
+   "name": "Maximum capital assets transferred to unrestricted subsidiaries",
+   "formula": "cat('asset_transfers_to_unrestricted_subs') / (cat('asset_transfers_to_unrestricted_subs') + cat('asset_transfers_to_restricted_subs') + cat('other_capex'))",
+   "compliance_op": "<=",
+   "threshold": "0.15",
+   "applies_if": "True",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупная стоимость капитальных активов, переданных Неограниченным дочерним организациям ... не превышала 0.15x совокупных капитальных затрат Заёмщика",
+   "notes": "Metric is the ratio because the limit is 0.15x. The numerator includes only capital-asset transfers to subsidiaries identified in the KYC dossier as outside the security perimeter: subsidiaries with pledged-asset share below 50.0%. The denominator includes the numerator and all other capital expenditure components, consistent with the subset-of-total rule. Zhezkazgan Processing Holdings LLP is unrestricted under the KYC security-perimeter table; Zhezkazgan Conveyor Assets LLP is restricted and its transfers do not enter the numerator."
+  },
+  "6.2": {
+   "name": "Minimum revenue in the Revenue category",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "6900000.00",
+   "applies_if": "True",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупная выручка по статье «Выручка» ... составляла не менее $6,900,000.00",
+   "notes": "Use only borrower-account inflows booked in the narrow ledger category revenue. Auditor-reclassified amounts would be excluded, but the final covenant addendum states: «Переклассификаций за ковенантный период не требовалось.» Therefore no final reclassifications apply."
+  },
+  "6.3": {
+   "name": "Maximum restricted payments to related parties",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "225000.00",
+   "applies_if": "True",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не вправе совершать Ограниченные платежи в пользу связанных сторон на совокупную сумму свыше $225,000.00",
+   "notes": "rp() includes only negative borrower transactions paid to counterparties that meet the KYC dossier's own 34.0% voting-rights threshold, irrespective of payment description or ledger category. Borrower sub-accounts ACC-7809-0N are affiliates and are excluded as borrower transactions; a payment from ACC-7809 to a qualifying related-party affiliate remains a related-party payment."
+  }
+ },
+ "category_definitions": {
+  "asset_transfers_to_unrestricted_subs": "Negative borrower transactions representing transfers or disposals of capital assets to a subsidiary classified as unrestricted under the KYC security-perimeter table, i.e., a subsidiary whose pledged-asset share is below 50.0%.",
+  "asset_transfers_to_restricted_subs": "Negative borrower transactions representing transfers or disposals of capital assets to a subsidiary classified as restricted under the KYC security-perimeter table, i.e., a subsidiary whose pledged-asset share is 50.0% or greater.",
+  "other_capex": "Negative borrower transactions booked as capital expenditures or acquisition, construction, improvement, or other investment in capital assets, excluding capital-asset transfers classified as asset_transfers_to_unrestricted_subs or asset_transfers_to_restricted_subs.",
+  "revenue": "Positive borrower transactions booked specifically in the ledger's Revenue / Выручка category; excludes all other inflows, including financing, asset-sale, reimbursement, and non-revenue receipts."
+ },
+ "related_parties": {
+  "threshold_pct": 34.0,
+  "table": [
+   {
+    "name": "Kazakhmys Smelting JSC",
+    "pct": 6.9
+   },
+   {
+    "name": "Ulytau Capital LLP.",
+    "pct": 39.7
+   },
+   {
+    "name": "Ural Haul Systems LLP",
+    "pct": 31.4
+   }
+  ],
+  "related": [
+   "Ulytau Capital LLP."
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Proposed reclassification of TXN-P9-0025, amount $418,204.37, from capital expenditures to payroll expenses for covenant purposes.",
+   "why_ignored": "draft superseded",
+   "source": "265c91f8f86c",
+   "txn_id": "TXN-P9-0025",
+   "proposed_from_cat": "capex",
+   "proposed_to_cat": "payroll"
+  },
+  {
+   "desc": "Any covenant thresholds or terms appearing in the 2024 loan-agreement edition.",
+   "why_ignored": "stale edition",
+   "source": "832e580c962f",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Use the USD amount recorded for each borrower ledger transaction. For a EUR-denominated transaction, convert using the transaction-date exchange rate evidenced in the ledger or source document; no EUR/USD rate is inferred from the provided documents.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "P9"
+}

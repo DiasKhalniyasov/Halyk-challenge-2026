@@ -1,0 +1,222 @@
+{
+ "TXN-P8-0007": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0001": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0012": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0004": {
+  "category": "opex",
+  "genuine": false
+ },
+ "TXN-P8-0005": {
+  "category": "payroll",
+  "genuine": true
+ },
+ "TXN-P8-0024": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0002": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0050": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0038": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0020": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0013": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0023": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0008": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0055": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0021": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0006": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0028": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0017": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0015": {
+  "category": "revenue",
+  "genuine": true
+ },
+ "TXN-P8-0014": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0048": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0049": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0040": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0030": {
+  "category": "capex",
+  "genuine": true
+ },
+ "TXN-P8-0022": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0045": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0041": {
+  "category": "opex",
+  "genuine": false
+ },
+ "TXN-P8-0053": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0003": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0011": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0054": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0016": {
+  "category": "consulting",
+  "genuine": true
+ },
+ "TXN-P8-0026": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0027": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0032": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0039": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0044": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0046": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0052": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0029": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0033": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0037": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0018": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0036": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0042": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0031": {
+  "category": "payroll",
+  "genuine": true
+ },
+ "TXN-P8-0025": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0047": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0019": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0051": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0010": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0009": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0035": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0034": {
+  "category": "other",
+  "genuine": false
+ },
+ "TXN-P8-0043": {
+  "category": "other",
+  "genuine": false
+ }
+}

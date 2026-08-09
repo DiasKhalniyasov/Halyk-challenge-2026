@@ -1,0 +1,106 @@
+{
+ "company": "Aktobe Grain Terminal JSC",
+ "account_id": "ACC-7804",
+ "covenants": {
+  "6.1": {
+   "name": "Minimum Adjusted EBITDA Margin",
+   "formula": "(cat('revenue') - cat('opex') + cat('ebitda_addback')) / cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "0.28",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение Скорректированной EBITDA к Выручке составляло не менее 0.28x",
+   "notes": "Adjusted EBITDA is Revenue less only ledger-booked operating/maintenance expenses, plus final-auditor-approved one-time add-backs. The final audit report identifies $342,905.28 of demurrage-dispute settlement and $481,247.63 of flood-restoration expense as qualifying because each exceeds the $300,000 materiality threshold. The $251,338.94 dredging item does not qualify and is not added back. Payroll, rent, utilities, insurance, taxes and consulting are not included in opex unless the clause expressly names them."
+  },
+  "6.2": {
+   "name": "Maximum Capital Expenditures",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "1800000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные расходы по указанной статье ... не превышали $1,800,000.00",
+   "notes": "Includes all borrower expenditures booked as capital expenditures and any expenditure that the final auditors expressly classify as capital expenditures regardless of its original account. No final-audit capex reclassification was disclosed in the supplied final notes."
+  },
+  "6.3": {
+   "name": "Maximum Related-Party Payments as a Proportion of Revenue",
+   "formula": "rp() / cat('revenue')",
+   "compliance_op": "<=",
+   "threshold": "0.04",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные Ограниченные платежи в пользу аффилированных лиц ... не превышали 0.04x от выручки",
+   "notes": "rp() includes only negative borrower-account payments to counterparties meeting the KYC dossier's 30.0% voting-rights threshold. Payment narrative does not determine related-party status. Transactions on ACC-7804-0N or other sub-accounts are excluded as affiliate-account transactions, although payments from ACC-7804 to a KYC-related counterparty remain included."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Positive inflows to ACC-7804 booked by the borrower as revenue from customers during the covenant period.",
+  "opex": "Negative ACC-7804 transactions booked specifically as operating expenses or maintenance expenses. Excludes payroll, rent, utilities, insurance, taxes, consulting and other separately booked expense categories.",
+  "ebitda_addback": "Final-auditor-approved qualifying one-time expense add-backs injected through final audit adjustments, but only for underlying items deducted through the opex category.",
+  "capex": "Negative ACC-7804 transactions booked as capital expenditures, including any transaction the final auditors expressly reclassify to capital expenditures."
+ },
+ "related_parties": {
+  "threshold_pct": 30.0,
+  "table": [
+   {
+    "name": "Aktobe Elevator Services LLP",
+    "pct": 28.6
+   },
+   {
+    "name": "Aral Capital Partners, LLP",
+    "pct": 33.4
+   },
+   {
+    "name": "Ural Conveyor Works LLP",
+    "pct": 7.3
+   }
+  ],
+  "related": [
+   "Aral Capital Partners, LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "include",
+   "amount": 342905.28,
+   "category": "ebitda_addback",
+   "counterparty": "Aral Freight Arbitration Bureaux",
+   "reason": "Final audit covenant add-back: settlement of demurrage dispute; item exceeds the disclosed $300,000.00 materiality threshold.",
+   "source": "2ed0b2ee4b57"
+  },
+  {
+   "kind": "include",
+   "amount": 481247.63,
+   "category": "ebitda_addback",
+   "counterparty": "Ilek Restoration Works LLP",
+   "reason": "Final audit covenant add-back: remediation of flood consequences at the silo complex; item exceeds the disclosed $300,000.00 materiality threshold.",
+   "source": "2ed0b2ee4b57"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "2024 credit-agreement edition and any covenant thresholds or testing period stated in it.",
+   "why_ignored": "stale edition",
+   "source": "aaff7bd53ea8",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Convert EUR-denominated borrower transactions to USD using the National Bank exchange rate applicable on the transaction/settlement date, consistent with the final financial-statement note on foreign-currency transactions.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "P4"
+}

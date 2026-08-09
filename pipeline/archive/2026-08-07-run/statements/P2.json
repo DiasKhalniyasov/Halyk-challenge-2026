@@ -1,0 +1,302 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "The 2024 loan agreement is expressly marked inactive and replaced by the active agreement for the current period, so it does not govern ACC-7802's 2025 covenant test.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "5f1aff0e8590",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "doc_selection",
+  "claim": "The loan agreement dated 1 January 2025 for Almaty Cold Chain JSC account ACC-7802 is the active agreement governing the covenant period from 2025-01-01 through 2025-12-31.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НАСТОЯЩИЙ ДОГОВОР БАНКОВСКОГО ЗАЙМА (далее - «Договор») заключён 1 января 2025 года между Almaty Cold Chain JSC ... имеющим банковский счёт ACC-7802 у Кредитора... Ковенантного периода с 2025-01-01 по 2025-12-31;",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "negative",
+  "claim": "No provided document supersedes or amends the 1 January 2025 loan agreement for ACC-7802.",
+  "clause": "all",
+  "status": "undetermined",
+  "quote": "Любое изменение настоящего Договора оформляется письменным дополнительным соглашением, подписанным уполномоченными представителями обеих сторон и являющимся неотъемлемой частью настоящего Договора.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "doc_selection",
+  "claim": "The Zhetysu Audit & Advisory LLP financial-report notes for the year ended 31 December 2025, signed by engagement auditor Zhanna Oralbai and dated 31 December 2025, are the final audit document for the 2025 covenant review.",
+  "clause": "all",
+  "status": "refuted",
+  "quote": "Приведённые ниже раскрытия дополняют примечания выше и подготовлены аудитором исключительно для целей проверки ковенантов по Договору банковского займа. ... За аудитора и от его имени Zhetysu Audit & Advisory LLP Жанна Оралбай Аудитор, руководитель задания · Statutory Auditors ... 31 декабря 2025 года",
+  "source": "3fd0d34546b5",
+  "refutation": "The document does not establish that it is the final audit document. It describes itself as notes accompanying management reporting, albeit with covenant-specific disclosures prepared by the auditor. Neither the word nor a finality mechanism is stated."
+ },
+ {
+  "id": "S5",
+  "kind": "doc_selection",
+  "claim": "No provided audit document is identified as a draft that supersedes, replaces, or changes the signed Zhetysu Audit & Advisory LLP 2025 audit document.",
+  "clause": "all",
+  "status": "undetermined",
+  "quote": "За аудитора и от его имени Zhetysu Audit & Advisory LLP Жанна Оралбай Аудитор, руководитель задания · Statutory Auditors",
+  "source": "3fd0d34546b5",
+  "refutation": ""
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, the tested metric is the ratio of ACC's revenue plus financing receipts to ACC's operating expenditures plus capital expenditures for 2025-01-01 through 2025-12-31.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1 Minimum Cover of Applications by Sources. Отношение суммы выручки и поступлений по финансированию Заёмщика (Almaty Cold Chain JSC) к сумме операционных и капитальных затрат за период с 2025-01-01 по 2025-12-31 должно составлять не менее 1.20x.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 is satisfied only if its revenue-and-financing-receipts to operating-and-capital-expenditures ratio is at least 1.20x.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Отношение суммы выручки и поступлений по финансированию Заёмщика (Almaty Cold Chain JSC) к сумме операционных и капитальных затрат за период с 2025-01-01 по 2025-12-31 должно составлять не менее 1.20x.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "clause_terms",
+  "claim": "The 1.20x threshold in clause 6.1 is a coefficient threshold rather than a dollar-denominated threshold.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "должно составлять не менее 1.20x.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "clause_terms",
+  "claim": "For clause 6.2, capital expenditures equal amounts classified as capital expenditures in ACC's audited financial statements, plus amounts independently reclassified into capital expenditures by ACC's auditor and less amounts independently reclassified out of capital expenditures by ACC's auditor.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Для целей настоящего ковенанта под расходами по статье «Капитальные затраты» понимаются суммы, отнесённые к данной статье в аудированной финансовой отчётности Заёмщика, включая суммы, переквалифицированные в неё независимым аудитором Заёмщика, и за вычетом сумм, переквалифицированных аудитором из данной статьи.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 is satisfied only if adjusted aggregate capital expenditures for 2025-01-01 through 2025-12-31 do not exceed $3,000,000.00.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Almaty Cold Chain JSC не вправе допускать, чтобы такие совокупные расходы за период с 2025-01-01 по 2025-12-31 превысили $3,000,000.00.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "clause_terms",
+  "claim": "The $3,000,000.00 limit in clause 6.2 is a dollar-denominated maximum, not a coefficient threshold.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "не превысили $3,000,000.00.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "clause_terms",
+  "claim": "For clause 6.3, the tested numerator is ACC's aggregate Restricted payments to counterparties that qualify as affiliated persons for 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Заёмщик, Almaty Cold Chain JSC, обязуется не допускать, чтобы совокупные Ограниченные платежи в пользу аффилированных лиц за период с 2025-01-01 по 2025-12-31 превышали 0.03x от выручки за тот же период.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "clause_terms",
+  "claim": "For clause 6.3, whether a counterparty is an affiliated person is determined by the related-party policy in ACC's KYC file and not by the payment purpose.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Отнесение контрагента к аффилированным лицам определяется в соответствии с политикой в отношении связанных сторон, зафиксированной в досье Заёмщика по идентификации клиента, а не назначением платежа.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 is satisfied only if aggregate Restricted payments to affiliated persons do not exceed 0.03x of revenue for the same 2025 period.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "совокупные Ограниченные платежи в пользу аффилированных лиц за период с 2025-01-01 по 2025-12-31 превышали 0.03x от выручки за тот же период.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "clause_terms",
+  "claim": "The 0.03x limit in clause 6.3 is a coefficient of revenue rather than a dollar-denominated payment cap.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "превышали 0.03x от выручки за тот же период.",
+  "source": "b2519c8e3ea4",
+  "refutation": ""
+ },
+ {
+  "id": "S16",
+  "kind": "related_party",
+  "claim": "Under KYC file KYC-ACC-7802-2025, an entity is a related party for purposes of the loan agreement when the Group holds 25.0% or more of its voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Организации; в которых Группа владеет 25.0% и более голосующих прав; признаются связанными сторонами для целей Договора.",
+  "source": "63e162bd710b",
+  "refutation": ""
+ },
+ {
+  "id": "S17",
+  "kind": "related_party",
+  "claim": "The KYC ownership percentages are the Group's direct and indirect participation interests in each counterparty, expressed in the table as voting-rights percentages as of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Дата проверки | 31 декабря 2025 года ... Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки: | Организация | Доля голосующих прав |",
+  "source": "63e162bd710b",
+  "refutation": ""
+ },
+ {
+  "id": "S18",
+  "kind": "external_value",
+  "claim": "The KYC ownership table reports that the Group holds 8.6% of the voting rights in Almaty Chill Logistics LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Almaty Chill Logistics LLP | 8.6% |",
+  "source": "63e162bd710b",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "related_party",
+  "claim": "Almaty Chill Logistics LLP is not a related party for clause 6.3 because the Group's 8.6% voting-rights interest is below the KYC threshold of 25.0%.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Almaty Chill Logistics LLP | 8.6% | ... Организации; в которых Группа владеет 25.0% и более голосующих прав; признаются связанными сторонами для целей Договора.",
+  "source": "63e162bd710b",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "external_value",
+  "claim": "The KYC ownership table reports that the Group holds 23.4% of the voting rights in Tien Shan Advisory Bureau.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Tien Shan Advisory Bureau | 23.4% |",
+  "source": "63e162bd710b",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "related_party",
+  "claim": "Tien Shan Advisory Bureau is not a related party for clause 6.3 because the Group's 23.4% voting-rights interest is below the KYC threshold of 25.0%.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Tien Shan Advisory Bureau | 23.4% | ... Организации; в которых Группа владеет 25.0% и более голосующих прав; признаются связанными сторонами для целей Договора.",
+  "source": "63e162bd710b",
+  "refutation": ""
+ },
+ {
+  "id": "S22",
+  "kind": "external_value",
+  "claim": "The KYC ownership table reports that the Group holds 31.2% of the voting rights in Zhetysu Capital Partners LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Zhetysu Capital Partners LLP | 31.2% |",
+  "source": "63e162bd710b",
+  "refutation": ""
+ },
+ {
+  "id": "S23",
+  "kind": "related_party",
+  "claim": "Zhetysu Capital Partners LLP is a related party for clause 6.3 because the Group's 31.2% voting-rights interest meets or exceeds the KYC threshold of 25.0%.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Zhetysu Capital Partners LLP | 31.2% | ... Организации; в которых Группа владеет 25.0% и более голосующих прав; признаются связанными сторонами для целей Договора.",
+  "source": "63e162bd710b",
+  "refutation": ""
+ },
+ {
+  "id": "S24",
+  "kind": "adjustment",
+  "claim": "The final 2025 audit document reclassifies $1,104,663.28 paid to Tien Shan Advisory Bureau, originally recorded as Consulting Services, as operating expenditures for covenant purposes.",
+  "clause": "6.1",
+  "status": "refuted",
+  "quote": "(9.1) Сумма в размере $1,104,663.28, выплаченная контрагенту Tien Shan Advisory Bureau, первоначально учтённая как Консультационные услуги, переклассифицирована для целей соблюдения ковенантов как Операционные расходы.",
+  "source": "3fd0d34546b5",
+  "refutation": "Although the document expressly records the $1,104,663.28 reclassification to operating expenses for covenant purposes, it does not establish that the document is final. It identifies the material as notes accompanying management reporting."
+ },
+ {
+  "id": "S25",
+  "kind": "external_value",
+  "claim": "The final 2025 audit document establishes a $1,104,663.28 covenant-purpose operating-expenditure reclassification relating to Tien Shan Advisory Bureau.",
+  "clause": "6.1",
+  "status": "refuted",
+  "quote": "Сумма в размере $1,104,663.28, выплаченная контрагенту Tien Shan Advisory Bureau, первоначально учтённая как Консультационные услуги, переклассифицирована для целей соблюдения ковенантов как Операционные расходы.",
+  "source": "3fd0d34546b5",
+  "refutation": "The stated reclassification and amount are supported, but characterizing this as a final 2025 audit document is not supported by the document, which describes the notes as accompanying management reporting."
+ },
+ {
+  "id": "S26",
+  "kind": "adjustment",
+  "claim": "The final 2025 audit document establishes no reclassification into or out of capital expenditures for purposes of clause 6.2.",
+  "clause": "6.2",
+  "status": "undetermined",
+  "quote": "(9.1) Сумма в размере $1,104,663.28 ... переклассифицирована для целей соблюдения ковенантов как Операционные расходы.",
+  "source": "3fd0d34546b5",
+  "refutation": ""
+ },
+ {
+  "id": "S27",
+  "kind": "adjustment",
+  "claim": "The final 2025 audit document establishes no adjustment to revenue or to Restricted payments for purposes of clause 6.3.",
+  "clause": "6.3",
+  "status": "undetermined",
+  "quote": "(9.1) Сумма в размере $1,104,663.28 ... переклассифицирована для целей соблюдения ковенантов как Операционные расходы.",
+  "source": "3fd0d34546b5",
+  "refutation": ""
+ },
+ {
+  "id": "S28",
+  "kind": "negative",
+  "claim": "No final audit document provided establishes any further adjustment affecting the clause 6.1 numerator or denominator beyond the $1,104,663.28 operating-expenditure reclassification.",
+  "clause": "6.1",
+  "status": "undetermined",
+  "quote": "Примечание 9 - Переклассификации для целей соблюдения ковенантов ... (9.1) Сумма в размере $1,104,663.28 ... переклассифицирована для целей соблюдения ковенантов как Операционные расходы.",
+  "source": "3fd0d34546b5",
+  "refutation": ""
+ },
+ {
+  "id": "S29",
+  "kind": "negative",
+  "claim": "No final audit document provided establishes any further adjustment affecting clause 6.2 capital expenditures.",
+  "clause": "6.2",
+  "status": "undetermined",
+  "quote": "(9.1) Сумма в размере $1,104,663.28 ... переклассифицирована для целей соблюдения ковенантов как Операционные расходы.",
+  "source": "3fd0d34546b5",
+  "refutation": ""
+ },
+ {
+  "id": "S30",
+  "kind": "negative",
+  "claim": "No final audit document provided establishes any adjustment affecting clause 6.3 revenue, Restricted payments, or related-party classification.",
+  "clause": "6.3",
+  "status": "undetermined",
+  "quote": "(9.1) Сумма в размере $1,104,663.28 ... переклассифицирована для целей соблюдения ковенантов как Операционные расходы.",
+  "source": "3fd0d34546b5",
+  "refutation": ""
+ }
+]

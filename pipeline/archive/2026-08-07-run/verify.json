@@ -1,0 +1,831 @@
+{
+ "B1": {
+  "scenario": "B1",
+  "account_id": "ACC-7201",
+  "company": "Ekibastuz Energy JSC",
+  "current_agreement_file": "b38facf69a94",
+  "superseded_files": [
+   "b084add0e80a — «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»",
+   "2762d1c605e6 — «ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ... заменена окончательным отчётом... НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ ПОЗИЦИЕЙ АУДИТОРА.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "Коэффициент покрытия процентов: EBITDA (выручка минус операционные расходы) / процентные расходы, с учётом принятых аудитором переклассификаций",
+    "op": ">=",
+    "threshold": 2.0,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "Наибольшая отдельная статья накладных расходов: расходы на оплату труда либо коммунальные услуги",
+    "op": "<=",
+    "threshold": 1500000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "Совокупные платежи аффилированным и связанным сторонам",
+    "op": "<=",
+    "threshold": 500000.0,
+    "threshold_is_coefficient": false
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 20.0,
+   "related": [
+    "Ertis Capital, LLP (31.4%)"
+   ],
+   "near_misses": [
+    "Irtysh Advisory Bureau (18.6%)",
+    "Pavlodar Plant Services LLP (12.5%)"
+   ]
+  },
+  "final_adjustments": [
+   {
+    "desc": "Выплата Irtysh Advisory Bureau переклассифицирована из консультационных услуг в процентные расходы для целей ковенантов.",
+    "txn_id": "TXN-B1-0020",
+    "amount": 592296.1,
+    "source_file": "448b59e12768"
+   }
+  ],
+  "draft_proposals_ignored": [
+   "2762d1c605e6: проект предлагал переклассифицировать TXN-B1-0023 ($6,166,592.66, Pavlodar Plant Services LLP) из операционных расходов в коммунальные услуги; ведомость заменена окончательным отчётом, а предложение отсутствует в финальном отчёте."
+  ],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-B1-0020",
+    "basis": "Финальный отчёт 448b59e12768 (AR-2025-0634), подтверждённый примечанием 9.1 файла a16d7a619f87, относит выплату Irtysh Advisory Bureau $592,296.10 к процентным расходам; это изменяет знаменатель коэффициента покрытия."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-B1-0023",
+    "basis": "Черновик 2762d1c605e6 предлагал включить $6,166,592.66 Pavlodar Plant Services LLP в коммунальные услуги, но он прямо заменён окончательным отчётом; финальный 448b59e12768 этой переклассификации не содержит, поэтому она не применяется."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-B1-0023",
+    "basis": "KYC по ACC-7201 в c66b5b638410 устанавливает долю Pavlodar Plant Services LLP 12.5%, ниже договорного порога связанных сторон 20.0%; поэтому платёж $6,166,592.66 не включается в тест связанных сторон."
+   }
+  ],
+  "anomalies": [
+   "В леджере B1 есть две строки в EUR: TXN-B1-0038 (€1,176,366.08) и TXN-B1-0050 (€-7,037,702.39); суммы договорных порогов и финальной аудиторской переклассификации указаны в USD.",
+   "Файл 89af6ae7964f содержит внешнее KYC другого заёмщика — Ekibastuz Power Services JSC, ACC-7805 — и указывает Pavlodar Plant Services LLP 33.8% при пороге 35.0%; эти значения не относятся к ACC-7201 и не могут заменять KYC c66b5b638410 для Ekibastuz Energy JSC.",
+   "Единственная финальная аудиторская корректировка обнаружена в 448b59e12768; примечание 9.1 файла a16d7a619f87 ссылается на неё, не создавая дополнительной корректировки."
+  ]
+ },
+ "B4": {
+  "scenario": "B4",
+  "account_id": "ACC-7204",
+  "company": "Shymkent Refinery JSC",
+  "current_agreement_file": "bc5451f75caf",
+  "superseded_files": [
+   "e16b5e6532b5 — «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "Выручка за четвёртый финансовый квартал 2025 года",
+    "op": ">=",
+    "threshold": 3500000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.2": {
+    "metric": "Совокупные расходы по статье «Капитальные затраты» за 2025 год",
+    "op": "<=",
+    "threshold": 2000000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "Совокупный размер ограниченных платежей в пользу связанных сторон за 2025 год",
+    "op": "<=",
+    "threshold": 500000.0,
+    "threshold_is_coefficient": false
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 30.0,
+   "related": [
+    "Kazyna Capital LLP",
+    "Shymkent Fuel Distributors LLP"
+   ],
+   "near_misses": [
+    "Turkistan Petroleum Traders LLP — 29.4%",
+    "Atyrau Pipeline Engineering LLP — 11.7%"
+   ]
+  },
+  "final_adjustments": [
+   {
+    "desc": "TXN-B4-0026 исключена из ковенантного периода 2025 года: переход права собственности и рисков по грузу происходит только в январе 2026 года; авансовое поступление отсрочено.",
+    "txn_id": "TXN-B4-0026",
+    "amount": 979403.89,
+    "source_file": "e334c4d4d3ea"
+   }
+  ],
+  "draft_proposals_ignored": [],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-B4-0026",
+    "basis": "Окончательные аудиторские примечания e334c4d4d3ea исключают это авансовое поступление из 2025 года; без исключения оно вместе с TXN-B4-0014 вывело бы квартальную выручку выше порога."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-B4-0021",
+    "basis": "Единственная явно идентифицируемая в леджере капитальная операция: purchase of pipeline pumping equipment, $1,527,726.21; окончательные примечания e334c4d4d3ea не содержат её переклассификации."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-B4-0009",
+    "basis": "Платёж Kazyna Capital LLP на $303,949.09; KYC a144690a213c признаёт Kazyna связанной стороной при доле голосующих прав 38.9%."
+   }
+  ],
+  "anomalies": [
+   "В строках B4 нет пустых сумм; единственная EUR-строка — TXN-B4-0049, 3,677,627.81 EUR, возврат арендного депозита. Для неё в окончательных примечаниях B4 не приведён курс пересчёта.",
+   "KYC a144690a213c указывает Shymkent Fuel Distributors LLP как связанную сторону с долей 48.0%, но также говорит, что доля удерживается косвенно через Syr Darya Investment Partners LLP, в которой Группе принадлежит 27.3% голосующих прав; документ предписывает учитывать эффективную долю.",
+   "Поиск по названиям KYC-контрагентов во всех pipeline/data/txt дал единственный источник a144690a213c; внешних показателей материнской компании или забалансовых обязательств для Shymkent Refinery JSC не обнаружено."
+  ]
+ },
+ "P1": {
+  "scenario": "P1",
+  "account_id": "ACC-7801",
+  "company": "Aktau Port Services JSC",
+  "current_agreement_file": "8d878af064f2",
+  "superseded_files": [
+   "6dd84ab9ef0e — «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "Коэффициент капиталоёмкости: совокупные капитальные затраты / (операционные расходы + арендные платежи)",
+    "op": "<=",
+    "threshold": 0.42,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "Совокупный объём поступлений по статье «Выручка» в аудированной финансовой отчётности с учётом аудиторских переклассификаций",
+    "op": ">=",
+    "threshold": 7100000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "Совокупный объём платежей в пользу связанных сторон",
+    "op": "<=",
+    "threshold": 450000.0,
+    "threshold_is_coefficient": false
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 20.0,
+   "related": [
+    "Aktau Holdings LLP — 34.5%"
+   ],
+   "near_misses": [
+    "Kaspi Marine Engineering LLP — 18.7%",
+    "Ural Crane Works LLP — 6.2%"
+   ]
+  },
+  "final_adjustments": [
+   {
+    "desc": "Отсечение: операция по обследованию причальной стенки относится к услугам, оказанным 2026-01-15—2026-03-20, а не к ковенантному периоду 2025.",
+    "txn_id": "TXN-P1-0045",
+    "amount": -612884.19,
+    "source_file": "896b7933db48"
+   }
+  ],
+  "draft_proposals_ignored": [],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P1-0045",
+    "basis": "Окончательные аудированные примечания 896b7933db48, примечание 7.1: сумма исключается из показателей периода 2025 вследствие отсечения на 2026 год."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P1-0030",
+    "basis": "Леджер: Caspian Shipping Lines JSC, «Port handling and stevedoring sales settlement 2025», поступление 6,842,117.53 USD — единственная явно идентифицированная выручечная операция."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-P1-0031",
+    "basis": "KYC 2dd8671ac405 признаёт Aktau Holdings LLP связанной стороной при 34.5%; леджер фиксирует платёж Aktau Holdings L.L.P. 283,664.18 USD."
+   }
+  ],
+  "anomalies": [
+   "В строках P1 имеются EUR-операции без указанного в доступных источниках курса конвертации: TXN-P1-0049 (+289,816.92 EUR), TXN-P1-0005 (-1,352,784.37 EUR), TXN-P1-0018 (-4,731,226.36 EUR).",
+   "Пустых сумм в строках TXN-P1- леджера не обнаружено.",
+   "7965d4e85cb1 упоминает смежную площадку Aktau Port Services AG и вспомогательный счёт ACC-7801-08; 8af2d7044491 — Aktau Port Services LLP и ACC-7801-02. Это не основной счёт заёмщика ACC-7801 и не включается без отдельного аудированного основания.",
+   "Поиск по Aktau Holdings LLP, Kaspi Marine Engineering LLP и Ural Crane Works LLP во всех pipeline/data/txt дал внешний источник только KYC 2dd8671ac405; отдельные подтверждённые родительские показатели или забалансовые обязательства не найдены."
+  ]
+ },
+ "P2": {
+  "scenario": "P2",
+  "account_id": "ACC-7802",
+  "company": "Almaty Cold Chain JSC",
+  "current_agreement_file": "b2519c8e3ea4",
+  "superseded_files": [
+   "5f1aff0e8590: «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "Отношение суммы выручки и поступлений по финансированию к сумме операционных и капитальных затрат за 2025 год",
+    "op": ">=",
+    "threshold": 1.2,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "Совокупные расходы по статье «Капитальные затраты» за 2025 год по аудированной финансовой отчётности с учётом аудиторских переклассификаций",
+    "op": "<=",
+    "threshold": 3000000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "Совокупные Ограниченные платежи в пользу связанных лиц как доля выручки за 2025 год",
+    "op": "<=",
+    "threshold": 0.03,
+    "threshold_is_coefficient": true
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 25.0,
+   "related": [
+    "Zhetysu Capital Partners LLP (31.2%)"
+   ],
+   "near_misses": [
+    "Tien Shan Advisory Bureau (23.4%)",
+    "Almaty Chill Logistics LLP (8.6%)"
+   ]
+  },
+  "final_adjustments": [
+   {
+    "desc": "Сумма, выплаченная Tien Shan Advisory Bureau и первоначально учтённая как консультационные услуги, переклассифицирована в операционные расходы для целей ковенантов.",
+    "txn_id": "TXN-P2-0040",
+    "amount": 1104663.28,
+    "source_file": "3fd0d34546b5"
+   }
+  ],
+  "draft_proposals_ignored": [],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P2-0040",
+    "basis": "Окончательные примечания аудитора 3fd0d34546b5, примечание 9.1: платёж Tien Shan Advisory Bureau на $1,104,663.28 включён в операционные расходы; в леджере совпадает по контрагенту и сумме."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P2-0036",
+    "basis": "Леджер: Ural Refrigeration Works LLP, «Purchase of blast freezer equipment», $3,204,881.55; сумма сама превышает потолок капитальных затрат $3,000,000.00. В окончательном аудиторском документе 3fd0d34546b5 переклассификации этой операции из капитальных затрат не указано."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-P2-0012",
+    "basis": "KYC-досье 63e162bd710b устанавливает порог 25.0% и признаёт Zhetysu Capital Partners LLP связанной стороной при доле голосов 31.2%; леджер содержит платёж этому контрагенту на $271,884.36."
+   }
+  ],
+  "anomalies": [
+   "TXN-P2-0008 отражена в EUR, а не USD: -302754.71 EUR; в доступных исходниках не найден курс или аудиторское USD-пересчитанное значение.",
+   "Пустых значений amount среди строк TXN-P2- не обнаружено.",
+   "Поиск по Almaty Chill Logistics LLP, Tien Shan Advisory Bureau и Zhetysu Capital Partners LLP во всех pipeline/data/txt не выявил внешних документов с показателями материнской компании или внебалансовыми обязательствами."
+  ]
+ },
+ "P3": {
+  "scenario": "P3",
+  "account_id": "ACC-7803",
+  "company": "Shymkent Refinery Services JSC",
+  "current_agreement_file": "85afaaca89ad",
+  "superseded_files": [
+   "ffb3a98e3733 — «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»",
+   "a81217cea0a1 — «ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ... заменена окончательным отчётом о выполнении согласованных процедур. НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ ПОЗИЦИЕЙ АУДИТОРА.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "отношение совокупных поступлений по финансированию к EBITDA",
+    "op": "<=",
+    "threshold": 1.7,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "совокупные поступления по статье «Выручка»",
+    "op": ">=",
+    "threshold": 6500000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "совокупный размер Ограниченных платежей в пользу связанных сторон",
+    "op": "<=",
+    "threshold": 400000.0,
+    "threshold_is_coefficient": false
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 25.0,
+   "related": [
+    "Turan Capital LLP (28.8%)"
+   ],
+   "near_misses": [
+    "Shymkent Plant Services LLP (22.9%)",
+    "KazMunayGas Refining JSC (4.1%)"
+   ]
+  },
+  "final_adjustments": [],
+  "draft_proposals_ignored": [
+   "a81217cea0a1: proposed reclassification of TXN-P3-0001 (Turan Capital LLP, $264,117.82) as operating expenses; draft worksheet expressly superseded by final report."
+  ],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P3-0002",
+    "basis": "Ledger records the $5,442,118.93 Development Bank of Kazakhstan term-loan drawdown; active clause 6.1 is triggered when financing proceeds exceed $4,000,000.00."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P3-0010",
+    "basis": "Ledger records the $8,104,772.36 KazMunayGas Refining sales settlement; final audit notes 6f1c06f8479a state that no covenant-period reclassifications were required."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-P3-0001",
+    "basis": "KYC file ee32532e1126 identifies Turan Capital LLP as related through 28.8% voting rights; ledger payment to Turan Capital LLP is $264,117.82, irrespective of its management-advisory description."
+   }
+  ],
+  "anomalies": [
+   "EUR discrepancy for TXN-P3-0024: ledger records Rheinland Katalyse Service GmbH at EUR 612,884.25, while final audit file 6f1c06f8479a note 9.1 identifies a EUR 72,146.75 invoice settled for USD 83,690.23.",
+   "No empty-amount P3 ledger rows were found.",
+   "No parent-company figures or off-ledger liabilities relevant to ACC-7803 were located in the corpus text files."
+  ]
+ },
+ "P4": {
+  "scenario": "P4",
+  "account_id": "ACC-7804",
+  "company": "Aktobe Grain Terminal JSC",
+  "current_agreement_file": "3a4aa2dbd6c4",
+  "superseded_files": [
+   "aaff7bd53ea8: «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "Отношение Скорректированной EBITDA к Выручке",
+    "op": ">=",
+    "threshold": 0.28,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "Совокупные расходы по статье «Капитальные затраты»",
+    "op": "<=",
+    "threshold": 1800000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "Ограниченные платежи в пользу аффилированных лиц как доля Выручки",
+    "op": "<=",
+    "threshold": 0.04,
+    "threshold_is_coefficient": true
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 30.0,
+   "related": [
+    "Aral Capital Partners LLP (33.4%)"
+   ],
+   "near_misses": [
+    "Aktobe Elevator Services LLP (28.6%)",
+    "Ural Conveyor Works LLP (7.3%)"
+   ]
+  },
+  "final_adjustments": [
+   {
+    "desc": "Разовая статья: устранение последствий паводка на силосном комплексе; прибавляется к EBITDA, поскольку превышает порог $300,000.",
+    "txn_id": "TXN-P4-0025",
+    "amount": 481247.63,
+    "source_file": "2ed0b2ee4b57"
+   },
+   {
+    "desc": "Разовая статья: урегулирование спора по демереджу; прибавляется к EBITDA, поскольку превышает порог $300,000.",
+    "txn_id": "TXN-P4-0023",
+    "amount": 342905.28,
+    "source_file": "2ed0b2ee4b57"
+   }
+  ],
+  "draft_proposals_ignored": [],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P4-0025",
+    "basis": "Финальные примечания к отчётности 2ed0b2ee4b57 признают паводковое восстановление разовой статьёй $481,247.63; действующий договор 3a4aa2dbd6c4 допускает добавление только признанных аудиторами статей выше порога существенности."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P4-0053",
+    "basis": "Леджер отражает покупку зернового конвейерного оборудования у Ural Conveyor Works LLP на $1,652,704.31; действующий договор 3a4aa2dbd6c4 требует учитывать признанные капитальные затраты независимо от первоначального счёта."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-P4-0048",
+    "basis": "KYC-досье 9f1a89a5ed42 относит Aral Capital Partners LLP к связанным сторонам при доле 33.4%, выше порога 30.0%; леджер содержит платёж этому контрагенту $288,417.52."
+   }
+  ],
+  "anomalies": [
+   "Все строки TXN-P4-* относятся к ACC-7804 и указаны в USD; EUR-строк и пустых сумм не обнаружено.",
+   "TXN-P4-0001 ($251,338.94, Zhaiyk Dredging LLP) указан в финальных примечаниях 2ed0b2ee4b57, но не добавляется к EBITDA: сумма ниже аудиторского порога $300,000.",
+   "Поиск по Aktobe Grain Terminal JSC, Aktobe Elevator Services LLP, Aral Capital Partners LLP и Ural Conveyor Works LLP во всём pipeline/data/txt не выявил источника внешних значений материнской компании или забалансовых обязательств; такие значения не использованы."
+  ]
+ },
+ "P5": {
+  "scenario": "P5",
+  "account_id": "ACC-7805",
+  "company": "Ekibastuz Power Services JSC",
+  "current_agreement_file": "1d262694c308",
+  "superseded_files": [
+   "c10ebf055fa5 — «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "отношение совокупных капитальных затрат Группы к EBITDA Заёмщика",
+    "op": "<=",
+    "threshold": 9.0,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "совокупный объём поступлений, отнесённых к статье «Выручка»",
+    "op": ">=",
+    "threshold": 7500000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "совокупные платежи аффилированным и связанным сторонам",
+    "op": "<=",
+    "threshold": 260000.0,
+    "threshold_is_coefficient": false
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 35.0,
+   "related": [
+    "Pavlodar Plant Services LLP (33.8% голосующих прав)",
+    "Sarybel Capital LLP (41.2% голосующих прав)"
+   ],
+   "near_misses": [
+    "Ural Turbine Works LLP (9.4% голосующих прав)"
+   ]
+  },
+  "final_adjustments": [],
+  "draft_proposals_ignored": [],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P5-0031",
+    "basis": "Платёж Pavlodar Plant Services LLP за turbine hall servicing and operating costs является операционным расходом; при его включении уменьшается EBITDA Заёмщика, используемая в знаменателе. В окончательных примечаниях ea8d8bac3e62 указано, что переклассификаций не требовалось."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P5-0013",
+    "basis": "Поступление от KEGOC Grid Operations JSC «Generating capacity availability sales settlement 2025» на 8,214,663.28 USD является единственным явно выручечным поступлением, достаточным для минимального порога 7,500,000.00 USD; окончательные примечания ea8d8bac3e62 подтверждают отсутствие переклассификаций."
+   }
+  ],
+  "anomalies": [
+   "TXN-P5-0047 является строкой в EUR (-4,821,170.88 EUR); среди строк TXN-P5- нет пустых сумм.",
+   "В окончательных примечаниях ea8d8bac3e62 прямо сказано: «Переклассификаций за ковенантный период не требовалось»; следовательно, окончательных аудиторских корректировок нет.",
+   "Внешний источник для группы — a5cc1400b640, консолидированная отчётность Sarybel Energy Holding JSC: по Note 7 подразумеваемые капитальные затраты 2025 составляют 21,847,362.55 USD (154,050,122.81 - 148,028,989.69 + 15,826,229.43). Этот документ также отражает неучтённые в леджере Заёмщика обязательства по аренде группы: 6,302,000 USD (4,884,000 долгосрочных и 1,418,000 краткосрочных).",
+   "Для 6.3 отсутствует единственная детерминирующая транзакция: TXN-P5-0031 (5,902,447.13 USD Pavlodar Plant Services LLP) и TXN-P5-0004 (273,418.66 USD Sarybel Capital LLP) каждая сама по себе превышает лимит 260,000.00 USD при статусе связанных сторон по KYC 89af6ae7964f."
+  ]
+ },
+ "P6": {
+  "scenario": "P6",
+  "account_id": "ACC-7806",
+  "company": "Taraz Cement Works JSC",
+  "current_agreement_file": "be7c1bba8940",
+  "superseded_files": [
+   "3c7841365bf3 — «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»",
+   "b5ccff3af55d — «ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ... заменена окончательным отчётом... НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ ПОЗИЦИЕЙ АУДИТОРА.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "Совокупный объём платежей связанным сторонам / Операционные расходы",
+    "op": "<=",
+    "threshold": 0.08,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "Выручка / (Расходы на оплату труда + Коммунальные расходы)",
+    "op": ">=",
+    "threshold": 3.0,
+    "threshold_is_coefficient": true
+   },
+   "6.3": {
+    "metric": "Совокупные расходы по статье «Капитальные затраты»",
+    "op": "<=",
+    "threshold": 1600000.0,
+    "threshold_is_coefficient": false
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 40.0,
+   "related": [
+    "Taraz Holding Group LLP (46.8%)"
+   ],
+   "near_misses": [
+    "Taraz Kiln Services LLP (38.1%)",
+    "Ural Grinding Works LLP (11.5%)"
+   ]
+  },
+  "final_adjustments": [],
+  "draft_proposals_ignored": [
+   "b5ccff3af55d: предварительное предложение переклассифицировать TXN-P6-0044 ($418,204.37), первоначально «Коммунальные услуги», в «Налоги»; рабочий документ заменён окончательным отчётом. Окончательные примечания 3963dfb04b2a подтверждают: «Переклассификаций за ковенантный период не требовалось». "
+  ],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P6-0040",
+    "basis": "Платёж Taraz Holding Group LLP $418,662.44; единственный контрагент из KYC, достигший договорного порога связанности 40.0% (46.8%)."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P6-0044",
+    "basis": "Электроснабжение $418,204.37 остаётся коммунальным расходом: предложенная в заменённом проекте переклассификация в налоги не является окончательной, а финальные примечания фиксируют отсутствие переклассификаций."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-P6-0022",
+    "basis": "Приобретение оборудования для помола клинкера $1,482,663.28 — капитальные затраты; финальные примечания 3963dfb04b2a не содержат корректировок классификации."
+   }
+  ],
+  "anomalies": [
+   "В леджере одна EUR-строка: TXN-P6-0042, Cedarville Utility Ltd, -13,977,254.83 EUR; остальные P6-строки указаны в USD.",
+   "В строках TXN-P6- не обнаружены пустые поля amount.",
+   "Поиск по всему pipeline/data/txt точных наименований Taraz Holding Group LLP, Taraz Kiln Services LLP и Ural Grinding Works LLP находит их только в KYC-файле f3fa6d20c8a1; внешних показателей материнской компании либо внебалансовых обязательств для включения в расчёты не найдено.",
+   "Тексты с Taraz Cement Works AG/TOO/LLP являются посторонними эксплуатационными документами и не меняют KYC-перечень связанных сторон."
+  ]
+ },
+ "P7": {
+  "scenario": "P7",
+  "account_id": "ACC-7807",
+  "company": "Atyrau Pipeline Services JSC",
+  "current_agreement_file": "6acb5bbc3e70",
+  "superseded_files": [
+   "ad991140ab81: «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "отношение суммы Налогов и Коммунальных расходов к EBITDA",
+    "op": "<=",
+    "threshold": 0.3,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "совокупные поступления по статье «Выручка»",
+    "op": ">=",
+    "threshold": 8700000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "совокупные платежи связанным сторонам",
+    "op": "<=",
+    "threshold": 275000.0,
+    "threshold_is_coefficient": false
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 32.0,
+   "related": [
+    "Atyrau Holding Group L.L.P. — 37.9%"
+   ],
+   "near_misses": [
+    "Atyrau Pump Station Services LLP — 29.3% (TXN-P7-0031)",
+    "Atyrau Energy Supply JSC — 8.8% (TXN-P7-0047)"
+   ]
+  },
+  "final_adjustments": [],
+  "draft_proposals_ignored": [],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P7-0033",
+    "basis": "Служебная записка казначейства 26acfab1e58b фиксирует неотражённый в выгрузке расход по State Revenue Committee в размере $486,204.19; активный договор включает начисленные, но не уплаченные налоги."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P7-0032",
+    "basis": "В леджере это поступление $9,146,882.53 от KazTransOil Trunk Systems JSC с назначением «Pipeline transit sales settlement 2025»; окончательные примечания 596a5d8b04f5 подтверждают, что переклассификаций за ковенантный период не требовалось."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-P7-0035",
+    "basis": "Леджер отражает платёж $291,663.82 Atyrau Holding Group LLP; KYC-досье 2bdb134db53c относит Atyrau Holding Group L.L.P. с 37.9% голосующих прав к связанным сторонам при пороге 32.0%."
+   }
+  ],
+  "anomalies": [
+   "TXN-P7-0033 имеет пустую сумму в USD в master_ledger_2025.csv; 26acfab1e58b указывает фактический невыгруженный расход $486,204.19.",
+   "TXN-P7-0051 является единственной EUR-строкой P7 ($11,159,559.34); активный договор устанавливает долларовые ковенантные пороги, но источник курса/конвертации для этой строки не выявлен.",
+   "4def636484eb содержит внешний показатель по Atyrau Pipeline Services AG: годовые платежи операционной аренды 61,230,800 тенге, включая 12,640,900 тенге по лёгкому коммерческому транспорту; это не документ заёмщика ACC-7807 и не является ковенантной корректировкой.",
+   "68d200eca6b9 упоминает отдельную площадку Atyrau Pipeline Services LLP; внешний документ не подтверждает её статус связанной стороны по KYC ACC-7807."
+  ]
+ },
+ "P8": {
+  "scenario": "P8",
+  "account_id": "ACC-7808",
+  "company": "Kyzylorda Drilling Services JSC",
+  "current_agreement_file": "61dfc54675dc",
+  "superseded_files": [
+   "edfab0e95f79 — «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»",
+   "6387d5cd9c00 — «ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ... заменена окончательным отчётом... НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ ПОЗИЦИЕЙ АУДИТОРА.»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "Совокупные обязательства по персоналу: расходы на оплату труда за 2025 год плюс обязательство по программе выходных пособий",
+    "op": "<=",
+    "threshold": 4000000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.2": {
+    "metric": "Совокупные расходы по статье «Капитальные затраты» за 2025 год по аудированной финансовой отчётности",
+    "op": "<=",
+    "threshold": 2100000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "Совокупные ограниченные платежи связанным сторонам как доля выручки за 2025 год",
+    "op": "<=",
+    "threshold": 0.04,
+    "threshold_is_coefficient": true
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 38.0,
+   "related": [
+    "Syrdarya Capital Holding LLP (44.6%)"
+   ],
+   "near_misses": [
+    "Kyzylorda Drilling Personnel LLP (36.2%)",
+    "Ural Rig Manufacturing LLP (10.7%)"
+   ]
+  },
+  "final_adjustments": [
+   {
+    "desc": "Не отражённая в выгрузке реестра расходная операция по расчёту с персоналом; фактическая сумма установлена в окончательных примечаниях к финансовой отчётности",
+    "txn_id": "TXN-P8-0031",
+    "amount": 884204.16,
+    "source_file": "bf9b7bffc514"
+   }
+  ],
+  "draft_proposals_ignored": [
+   "6387d5cd9c00: проектная переклассификация TXN-P8-0016 ($342,118.65) из консультационных услуг в расходы на оплату труда проигнорирована, поскольку рабочая ведомость заменена окончательным отчётом."
+  ],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P8-0031",
+    "basis": "bf9b7bffc514, примечание 8.1: неотражённый расход $884,204.16. Его включение вместе с TXN-P8-0005 ($2,418,663.27) и раскрытым обязательством по выходным пособиям $918,447.52 даёт $4,221,314.95 и меняет результат на превышение лимита."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P8-0030",
+    "basis": "61dfc54675dc, п. 6.2: учитываются капитальные затраты по аудированной классификации. Единственная явно капитальная операция в реестре — покупка буровой установки у Ural Rig Manufacturing LLP на $1,918,204.36; она остаётся ниже лимита $2,100,000.00."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-P8-0016",
+    "basis": "22c1707dad45: Syrdarya Capital Holding LLP имеет 44.6%, выше KYC-порога 38.0%; по 61dfc54675dc, п. 6.3, статус связанной стороны определяется KYC, а не назначением платежа. Платёж $342,118.65 составляет 0.04339x выручки $7,884,663.19, превышая 0.04x."
+   }
+  ],
+  "anomalies": [
+   "bf9b7bffc514, примечание 7.1: обязательство по программе выходных пособий $918,447.52 является внебухгалтерским для выгрузки реестра и не имеет txn_id в ledger.",
+   "TXN-P8-0031 имеет пустую сумму в master_ledger_2025.csv; окончательные примечания bf9b7bffc514 устанавливают фактический расход $884,204.16.",
+   "В реестре присутствуют EUR-строки TXN-P8-0041 и TXN-P8-0025; они не использованы в долларовых расчётах ковенантов."
+  ]
+ },
+ "P9": {
+  "scenario": "P9",
+  "account_id": "ACC-7809",
+  "company": "Zhezkazgan Mining Services JSC",
+  "current_agreement_file": "c2c9382c9168",
+  "superseded_files": [
+   "832e580c962f: \"НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.\"",
+   "265c91f8f86c: \"ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ... заменена окончательным отчётом... НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ ПОЗИЦИЕЙ АУДИТОРА.\""
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "Совокупная стоимость капитальных активов, переданных неограниченным дочерним организациям, / совокупные капитальные затраты за 2025 год",
+    "op": "<=",
+    "threshold": 0.15,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "Совокупная выручка по статье «Выручка» за 2025 год",
+    "op": ">=",
+    "threshold": 6900000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "Совокупные ограниченные платежи связанным сторонам за 2025 год",
+    "op": "<=",
+    "threshold": 225000.0,
+    "threshold_is_coefficient": false
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 34.0,
+   "related": [
+    "Ulytau Capital LLP (39.7%)"
+   ],
+   "near_misses": [
+    "Ural Haul Systems LLP (31.4%; ниже 34.0%)",
+    "Kazakhmys Smelting JSC (6.9%; ниже 34.0%)"
+   ]
+  },
+  "final_adjustments": [],
+  "draft_proposals_ignored": [
+   "265c91f8f86c: предварительное предложение переклассифицировать TXN-P9-0025 ($418,204.37) из капитальных затрат в расходы на оплату труда; документ прямо заменён окончательным отчётом.",
+   "7903e7d18e94: окончательные примечания к финансовой отчётности подтверждают: «Переклассификаций за ковенантный период не требовалось.»"
+  ],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P9-0025",
+    "basis": "Перевод оборудования на $418,204.37 направлен Zhezkazgan Processing Holdings LLP; KYC aaf665cbc612 относит её к неограниченным, поскольку в залоге лишь 11.4% активов (<50.0%). Поэтому операция включается в числитель; перевод TXN-P9-0017 дочерней Zhezkazgan Conveyor Assets LLP исключается, поскольку в залоге 87.6%."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P9-0012",
+    "basis": "Единственное поступление, прямо описанное как «Ore haulage sales settlement 2025», составляет $8,442,118.53; окончательные примечания 7903e7d18e94 подтверждают отсутствие переклассификаций за ковенантный период."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-P9-0040",
+    "basis": "Платёж Ulytau Capital LLP $268,447.19 превышает лимит $225,000.00; KYC aaf665cbc612 устанавливает владение Группы 39.7%, то есть выше договорного порога 34.0%."
+   }
+  ],
+  "anomalies": [
+   "В леджере есть строка в EUR: TXN-P9-0038, -10,353,895.21 EUR; пустых сумм в строках TXN-P9 не обнаружено.",
+   "Поиск по Zhezkazgan Mining Services JSC, Ulytau Capital LLP, Zhezkazgan Processing Holdings LLP и Zhezkazgan Conveyor Assets LLP во всех pipeline/data/txt не выявил внешних документов с материнскими показателями или забалансовыми обязательствами.",
+   "a96fe7b0cbb0 и 90f5d5633b97 содержат неподтверждённый черновик пресс-релиза, а 4a08260debe0 — рабочую записку планирования аудита; они не являются источниками финансовых показателей или аудиторских корректировок."
+  ]
+ },
+ "P10": {
+  "scenario": "P10",
+  "account_id": "ACC-7810",
+  "company": "Karaganda Logistics Terminal JSC",
+  "current_agreement_file": "ba475cfc33a4",
+  "superseded_files": [
+   "a2ca5ce24acb — «НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.»",
+   "eb2ec67083cf — «Финансы - Karaganda Logistics Terminal JSC - Аудит 2025 - Рабочий проект»",
+   "e6503fd13537 — «Финансы - Karaganda Logistics Terminal JSC - Аудит 2024 - Рабочий проект»"
+  ],
+  "clauses": {
+   "6.1": {
+    "metric": "отношение Страховых премий к сумме Арендных и Коммунальных расходов",
+    "op": ">=",
+    "threshold": 0.2,
+    "threshold_is_coefficient": true
+   },
+   "6.2": {
+    "metric": "Выручка за вычетом наибольшей из величин Расходов на оплату труда и Налогов",
+    "op": ">=",
+    "threshold": 5000000.0,
+    "threshold_is_coefficient": false
+   },
+   "6.3": {
+    "metric": "совокупные Ограниченные платежи в пользу аффилированных лиц как доля выручки",
+    "op": "<=",
+    "threshold": 0.05,
+    "threshold_is_coefficient": true
+   }
+  },
+  "related_parties": {
+   "threshold_pct": 36.0,
+   "related": [
+    "Saryarka Capital Partners LLP (42.3%)"
+   ],
+   "near_misses": [
+    "Saryarka Terminal Properties LLP (33.5%)",
+    "Karaganda Energy Supply JSC (12.1%)"
+   ]
+  },
+  "final_adjustments": [
+   {
+    "desc": "Реклассификация обследования рисков из Операционных расходов в Страховые премии для целей ковенантов",
+    "txn_id": "TXN-P10-0017",
+    "amount": 142118.64,
+    "source_file": "4db1d630055f"
+   }
+  ],
+  "draft_proposals_ignored": [],
+  "evidence_links": [
+   {
+    "clause": "6.1",
+    "txn_id": "TXN-P10-0017",
+    "basis": "В окончательных примечаниях 4db1d630055f аудиторы приняли реклассификацию $142,118.64 Tengiz Risk Engineering Bureau в Страховые премии; именно она влияет на числитель коэффициента."
+   },
+   {
+    "clause": "6.2",
+    "txn_id": "TXN-P10-0055",
+    "basis": "Леджер: поступление $7,204,882.16 от Karaganda Distribution Group JSC описано как Warehouse handling sales settlement; оно определяет наличие выручки для теста после вычета большей статьи накладных расходов."
+   },
+   {
+    "clause": "6.3",
+    "txn_id": "TXN-P10-0021",
+    "basis": "KYC 07e1a2a0275d устанавливает порог 36.0%; Saryarka Terminal Properties LLP имеет 33.5%, поэтому платёж $1,204,663.28 исключается из платежей связанным сторонам. Его ошибочное включение изменило бы результат теста."
+   }
+  ],
+  "anomalies": [
+   "TXN-P10-0057 имеет сумму -$4,695,681.52 в EUR, а не USD; конверсионный источник в доступных первичных документах не обнаружен.",
+   "В строках TXN-P10- не обнаружено пустых полей amount.",
+   "Корпусный поиск по связанным лицам P10 выявил только KYC 07e1a2a0275d и окончательные примечания 4db1d630055f; внешние показатели материнской компании или забалансовые обязательства для P10 не обнаружены."
+  ]
+ }
+}

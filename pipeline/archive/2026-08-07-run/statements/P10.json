@@ -1,0 +1,262 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "The active agreement for ACC-7810 is the Bank Loan Agreement dated 1 January 2025, whose covenant period is 2025-01-01 through 2025-12-31.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НАСТОЯЩИЙ ДОГОВОР БАНКОВСКОГО ЗАЙМА (далее - «Договор») заключён 1 января 2025 года между Karaganda Logistics Terminal JSC ... имеющим банковский счёт ACC-7810 у Кредитора... Кредитор готов предоставить заём при условии соблюдения Заёмщиком финансовых ковенантов, установленных настоящим Договором, в течение Ковенантного периода с 2025-01-01 по 2025-12-31;",
+  "source": "ba475cfc33a4",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "negative",
+  "claim": "The 2024 Bank Loan Agreement is expressly marked as superseded and inapplicable, and no other supplied document supersedes the 1 January 2025 Bank Loan Agreement.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "a2ca5ce24acb",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "doc_selection",
+  "claim": "The Sary-Arka Assurance LLP 2025 financial-statement notes are a final audit document because they are signed for the auditor by audit partner Madina Akhmetova and dated 31 December 2025.",
+  "clause": "all",
+  "status": "undetermined",
+  "quote": "За аудитора и от его имени\n\nSary-Arka Assurance LLP\n\nМадина Ахметова Партнёр по аудиту · Chartered Accountants & Statutory Auditors 31 декабря 2025 года",
+  "source": "4db1d630055f",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "doc_selection",
+  "claim": "No supplied audit document is identified as a draft; the supplied 2025 Sary-Arka Assurance LLP notes are the audit document to use for covenant adjustments.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "Приведённые ниже раскрытия дополняют примечания выше и подготовлены аудитором исключительно для целей проверки ковенантов по Договору банковского займа.",
+  "source": "4db1d630055f",
+  "refutation": ""
+ },
+ {
+  "id": "S5",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.1, the metric is Insurance Premiums divided by the sum of Rent Expenses and Utility Expenses for 2025-01-01 through 2025-12-31.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1   Минимальное страховое покрытие расходов на содержание помещений. На протяжении периода с 2025-01-01 по 2025-12-31 Karaganda Logistics Terminal JSC обеспечивает, чтобы отношение Страховых премий к сумме Арендных и Коммунальных расходов составляло не менее 0.20x.",
+  "source": "ba475cfc33a4",
+  "refutation": ""
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.1, the Insurance Premiums-to-(Rent Expenses plus Utility Expenses) ratio must be at least 0.20x, so 0.20x is a coefficient threshold rather than a dollar threshold.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "отношение Страховых премий к сумме Арендных и Коммунальных расходов составляло не менее 0.20x.",
+  "source": "ba475cfc33a4",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.1, auditor-accepted reclassifications are included in the calculation and auditor-considered but rejected reclassifications are excluded.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Учитываются реклассификации, принятые аудиторами Заёмщика; реклассификации, рассмотренные и отклонённые аудиторами, в расчёт не принимаются.",
+  "source": "ba475cfc33a4",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.2, the metric is Revenue minus the greater of Payroll Expenses and Taxes for 2025-01-01 through 2025-12-31.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Пункт 6.2  Минимальная выручка за вычетом наибольшей статьи накладных расходов. На протяжении периода с 2025-01-01 по 2025-12-31 Karaganda Logistics Terminal JSC обеспечивает, чтобы Выручка за вычетом наибольшей из величин Расходов на оплату труда и Налогов составляла не менее $5,000,000.00.",
+  "source": "ba475cfc33a4",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.2, Revenue minus the greater of Payroll Expenses and Taxes must be at least $5,000,000.00, and the lesser of Payroll Expenses and Taxes is excluded from the deduction.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Выручка за вычетом наибольшей из величин Расходов на оплату труда и Налогов составляла не менее $5,000,000.00. Меньшая из двух величин в расчёт не принимается.",
+  "source": "ba475cfc33a4",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.3, the metric is aggregate Restricted Payments to affiliated counterparties divided by Revenue for 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "За период с 2025-01-01 по 2025-12-31 Karaganda Logistics Terminal JSC не вправе допускать, чтобы совокупные Ограниченные платежи в пользу аффилированных лиц составили более 0.05x от выручки за тот же период.",
+  "source": "ba475cfc33a4",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.3, aggregate Restricted Payments to affiliated counterparties must not exceed 0.05x of Revenue, so 0.05x is a maximum coefficient threshold rather than a dollar threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "совокупные Ограниченные платежи в пользу аффилированных лиц составили более 0.05x от выручки за тот же период.",
+  "source": "ba475cfc33a4",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.3, a counterparty is affiliated if it is recorded as a related party in the borrower's KYC file, irrespective of how the transaction is described in the borrower's accounting records.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Контрагент считается аффилированным лицом, если он учтён как связанная сторона в досье «Знай своего клиента» (KYC) Заёмщика, независимо от описания соответствующей операции в учёте Заёмщика.",
+  "source": "ba475cfc33a4",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "related_party",
+  "claim": "The KYC file dated 31 December 2025 states that an organization is a related party for agreement purposes when the Group holds 36.0% or more of its voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Дата проверки               | 31 декабря 2025 года                            |\n\nОрганизации, в которых Группа владеет 36.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "07e1a2a0275d",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "related_party",
+  "claim": "The KYC ownership percentages are the Group's direct and indirect voting-rights interests in counterparties as of the KYC review date of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки.",
+  "source": "07e1a2a0275d",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "external_value",
+  "claim": "The KYC file reports that the Group holds 42.3% of the voting rights in Saryarka Capital Partners LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| \"Saryarka Capital Partners\" LLP  | 42.3%                  |",
+  "source": "07e1a2a0275d",
+  "refutation": ""
+ },
+ {
+  "id": "S16",
+  "kind": "related_party",
+  "claim": "Saryarka Capital Partners LLP is a related party for clause 6.3 because the KYC reports Group voting rights of 42.3%, which is at least the 36.0% KYC threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| \"Saryarka Capital Partners\" LLP  | 42.3%                  |\n\nОрганизации, в которых Группа владеет 36.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "07e1a2a0275d",
+  "refutation": ""
+ },
+ {
+  "id": "S17",
+  "kind": "external_value",
+  "claim": "The KYC file reports that the Group holds 12.1% of the voting rights in Karaganda Energy Supply JSC.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Karaganda Energy Supply JSC      | 12.1%                  |",
+  "source": "07e1a2a0275d",
+  "refutation": ""
+ },
+ {
+  "id": "S18",
+  "kind": "related_party",
+  "claim": "Karaganda Energy Supply JSC is not a related party for clause 6.3 because the KYC reports Group voting rights of 12.1%, which is below the 36.0% KYC threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Karaganda Energy Supply JSC      | 12.1%                  |\n\nОрганизации, в которых Группа владеет 36.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "07e1a2a0275d",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "external_value",
+  "claim": "The KYC file reports that the Group holds 33.5% of the voting rights in Saryarka Terminal Properties LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Saryarka Terminal Properties LLP | 33.5%                  |",
+  "source": "07e1a2a0275d",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "related_party",
+  "claim": "Saryarka Terminal Properties LLP is not a related party for clause 6.3 because the KYC reports Group voting rights of 33.5%, which is below the 36.0% KYC threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Saryarka Terminal Properties LLP | 33.5%                  |\n\nОрганизации, в которых Группа владеет 36.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "07e1a2a0275d",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "adjustment",
+  "claim": "The final 2025 audit notes establish that $142,118.64 paid to Tengiz Risk Engineering Bureau, originally recorded as Operating Expenses, is reclassified as Insurance Premiums for covenant purposes.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "(7.1) Сумма в размере $142,118.64, выплаченная контрагенту Tengiz Risk Engineering Bureau, первоначально учтённая как Операционные расходы, переклассифицирована для целей соблюдения ковенантов как Страховые премии.",
+  "source": "4db1d630055f",
+  "refutation": ""
+ },
+ {
+  "id": "S22",
+  "kind": "adjustment",
+  "claim": "The final 2025 audit notes establish that transaction TXN-P10-0012 for $118,447.52 remains classified as Operating Expenses and receives no covenant adjustment or reclassification to Insurance Premiums.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "(7.2) Операция TXN-P10-0012, первоначально учтённая как Операционные расходы ($118,447.52), рассматривалась на предмет возможной переклассификации как Страховые премии; по итогам разъяснений руководства первоначальная классификация (Операционные расходы) сохраняется, и корректировка для целей ковенантов не производилась.",
+  "source": "4db1d630055f",
+  "refutation": ""
+ },
+ {
+  "id": "S23",
+  "kind": "adjustment",
+  "claim": "The final 2025 audit notes establish that transaction TXN-P10-0021 for $1,204,663.28 with Saryarka Terminal Properties LLP requires no covenant adjustment and retains its original classification.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "(8.1) Операция TXN-P10-0021 ($1,204,663.28, Saryarka Terminal Properties LLP) была запрошена кредитором и проверена; корректировка для целей ковенантов не требуется, и её первоначальная классификация сохраняется.",
+  "source": "4db1d630055f",
+  "refutation": ""
+ },
+ {
+  "id": "S24",
+  "kind": "negative",
+  "claim": "No final supplied audit document establishes any further adjustment affecting clause 6.1 beyond the $142,118.64 Tengiz Risk Engineering Bureau reclassification and the expressly rejected $118,447.52 TXN-P10-0012 reclassification.",
+  "clause": "6.1",
+  "status": "undetermined",
+  "quote": "## Примечание 7 - Переклассификации для целей соблюдения ковенантов\n\n(7.1) Сумма в размере $142,118.64... переклассифицирована для целей соблюдения ковенантов как Страховые премии. ... (7.2) Операция TXN-P10-0012... первоначальная классификация (Операционные расходы) сохраняется, и корректировка для целей ковенантов не производилась.",
+  "source": "4db1d630055f",
+  "refutation": ""
+ },
+ {
+  "id": "S25",
+  "kind": "negative",
+  "claim": "No final supplied audit document establishes any adjustment affecting clause 6.2.",
+  "clause": "6.2",
+  "status": "undetermined",
+  "quote": "## Примечание 7 - Переклассификации для целей соблюдения ковенантов\n\n(7.1) ... переклассифицирована для целей соблюдения ковенантов как Страховые премии.",
+  "source": "4db1d630055f",
+  "refutation": ""
+ },
+ {
+  "id": "S26",
+  "kind": "negative",
+  "claim": "No final supplied audit document establishes any adjustment affecting clause 6.3.",
+  "clause": "6.3",
+  "status": "undetermined",
+  "quote": "## Примечание 8 - Прочие рассмотренные вопросы\n\n(8.1) Операция TXN-P10-0021 ($1,204,663.28, Saryarka Terminal Properties LLP) была запрошена кредитором и проверена; корректировка для целей ковенантов не требуется, и её первоначальная классификация сохраняется.",
+  "source": "4db1d630055f",
+  "refutation": ""
+ }
+]

@@ -1,0 +1,99 @@
+{
+ "company": "Aktau Port Services JSC",
+ "account_id": "ACC-7801",
+ "covenants": {
+  "6.1": {
+   "name": "Maximum Capital Intensity Ratio",
+   "formula": "cat('capex') / (cat('opex') + cat('rent'))",
+   "compliance_op": "<=",
+   "threshold": "0.42",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Коэффициент капиталоёмкости означает отношение совокупных капитальных затрат за период к сумме операционных расходов и арендных платежей за тот же период.",
+   "notes": "The metric is a ratio because the limit is 0.42x. Use only borrower ACC-7801 transactions, excluding affiliate sub-account transactions. Final-audit reclassifications apply in both numerator and denominator; the final audit instead provides a cutoff exclusion for TXN-P1-0045."
+  },
+  "6.2": {
+   "name": "Minimum Revenue by Category",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "7100000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Aktau Port Services JSC обязуется поддерживать совокупный объём таких поступлений за период с 2025-01-01 по 2025-12-31 на уровне не менее $7,100,000.00.",
+   "notes": "Revenue is measured using the audited financial-statement category after covenant-purpose audit reclassifications and cutoff adjustments. TXN-P1-0045 is excluded because the final audit states that its underlying services were rendered during 2026."
+  },
+  "6.3": {
+   "name": "Maximum Related-Party Payments",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "450000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Заёмщик ... обязуется не допускать, чтобы совокупный объём платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $450,000.00.",
+   "notes": "rp() includes only negative borrower-account payments to counterparties identified as related by the KYC ownership table at its 20.0% threshold. Payment descriptions do not determine related-party status. Transactions posted in ACC-7801-0N affiliate sub-accounts are not borrower transactions."
+  }
+ },
+ "category_definitions": {
+  "capex": "Negative borrower ACC-7801 transactions booked as capital expenditures or purchases/construction of capital assets.",
+  "opex": "Negative borrower ACC-7801 transactions booked specifically as operating expenses or maintenance expenses. Excludes payroll, rent, utilities, insurance, taxes, consulting, financing, and capital expenditures.",
+  "rent": "Negative borrower ACC-7801 transactions booked as rental, lease, or premises-rent payments.",
+  "revenue": "Positive borrower ACC-7801 transactions booked as revenue, after final-audit covenant adjustments; excludes revenue transactions whose underlying services fall outside the covenant period."
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "Aktau Holdings LLP",
+    "pct": 34.5
+   },
+   {
+    "name": "Kaspi Marine Engineering LLP",
+    "pct": 18.7
+   },
+   {
+    "name": "Ural Crane Works LLP",
+    "pct": 6.2
+   }
+  ],
+  "related": [
+   "Aktau Holdings LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "exclude",
+   "txn_id": "TXN-P1-0045",
+   "from_cats": [
+    "revenue"
+   ],
+   "reason": "Final audit cutoff finding: invoice dated 2025-08-12 relates to berth-wall inspection services performed from 2026-01-15 through 2026-03-20, outside the 2025 covenant period.",
+   "source": "896b7933db48"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "All covenant terms and thresholds in the 2024 credit-agreement edition are disregarded.",
+   "why_ignored": "Stale agreement expressly marked \"НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ\" and \"НЕ ПРИМЕНЯЕТСЯ\"; replaced by the current 2025 agreement.",
+   "source": "6dd84ab9ef0e",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Translate EUR-denominated transactions using the National Bank exchange rate applicable on the relevant transaction/settlement date, consistent with Final Audit Note 5; no numeric EUR/USD rate is literally printed in the provided documents.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "P1"
+}

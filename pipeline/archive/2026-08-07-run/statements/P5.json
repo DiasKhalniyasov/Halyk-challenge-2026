@@ -1,0 +1,312 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "Document 1d262694c308 is the active loan agreement for Ekibastuz Power Services JSC account ACC-7805 for the covenant period from 2025-01-01 through 2025-12-31.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НАСТОЯЩИЙ ДОГОВОР БАНКОВСКОГО ЗАЙМА ... заключён 1 января 2025 года между Ekibastuz Power Services JSC ... имеющим банковский счёт ACC-7805 ... ПРИНИМАЯ ВО ВНИМАНИЕ , что Кредитор готов предоставить заём при условии соблюдения Заёмщиком финансовых ковенантов, установленных настоящим Договором, в течение Ковенантного периода с 2025-01-01 по 2025-12-31;",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "doc_selection",
+  "claim": "Document c10ebf055fa5 is explicitly marked as the inactive 2024 edition replaced and restated by the active agreement for the current period and therefore does not govern clauses 6.1, 6.2, or 6.3 for 2025.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "c10ebf055fa5",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "negative",
+  "claim": "No supplied document other than the active 2025 agreement in document 1d262694c308 supersedes or amends its clauses 6.1, 6.2, or 6.3.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "c10ebf055fa5",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "doc_selection",
+  "claim": "Document ea8d8bac3e62 is the final 2025 audit document because it is issued in the name of Zhetysu Audit & Advisory LLP and signed for the auditor on 31 December 2025.",
+  "clause": "all",
+  "status": "refuted",
+  "quote": "За аудитора и от его имени\n\n## Zhetysu Audit & Advisory LLP\n\n... Бекзат Аманжолов\n\nРуководитель аудиторской группы · Statutory Auditors 31 декабря 2025 года",
+  "source": "ea8d8bac3e62",
+  "refutation": "The document does not identify itself as a final audit report. It says that its notes accompany management reporting, and contains no audit opinion or express final-status designation. A signature by a person acting for an auditor on 31 December does not by itself prove finality."
+ },
+ {
+  "id": "S5",
+  "kind": "negative",
+  "claim": "No supplied document is identified as a draft audit document for Ekibastuz Power Services JSC for the year ended 31 December 2025.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "АУДИТОРСКОЕ ДЕЛО №ACC-7805/2025 ФИН. ГОД\n\n## Примечания к финансовой отчётности\n\nEkibastuz Power Services JSC · За год, закончившийся 31 декабря 2025 года",
+  "source": "ea8d8bac3e62",
+  "refutation": ""
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 applies throughout the period from 2025-01-01 through 2025-12-31.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1  Максимальное отношение капитальных затрат Группы к EBITDA Заёмщика. На протяжении периода с 2025-01-01 по 2025-12-31",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, the numerator is aggregate Group capital expenditure determined from the consolidated financial statements of the Group's ultimate parent and includes expenditure of all Group members.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Капитальные затраты Группы определяются по консолидированной отчётности конечной материнской компании Группы и включают затраты всех участников Группы;",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, EBITDA of Ekibastuz Power Services JSC equals Revenue less Operating Expenses according to the borrower's own financial statements.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "EBITDA Заёмщика рассчитывается по его собственной отчётности как Выручка за вычетом Операционных расходов.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 is satisfied only if aggregate Group capital expenditure divided by the borrower's EBITDA does not exceed 9.00x.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Ekibastuz Power Services JSC обеспечивает, чтобы отношение совокупных капитальных затрат Группы к EBITDA Заёмщика не превышало  9.00x.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "clause_terms",
+  "claim": "The 9.00x limit in clause 6.1 is a ratio coefficient rather than a dollar amount.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Максимальное отношение капитальных затрат Группы к EBITDA Заёмщика. ... отношение совокупных капитальных затрат Группы к EBITDA Заёмщика не превышало  9.00x.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 applies to aggregate qualifying Revenue receipts for the period from 2025-01-01 through 2025-12-31.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Ekibastuz Power Services JSC обязуется поддерживать совокупный объём таких поступлений за период с 2025-01-01 по 2025-12-31",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "clause_terms",
+  "claim": "For clause 6.2, qualifying Revenue receipts are amounts classified in the Revenue line of the borrower's audited financial statements after auditor reclassifications made for covenant-compliance purposes.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "под поступлениями по статье «Выручка» понимаются суммы, отнесённые к данной статье в аудированной финансовой отчётности Заёмщика с учётом переквалификаций, произведённых аудиторами Заёмщика для целей соблюдения ковенантов.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 is satisfied only if aggregate qualifying Revenue receipts are at least $7,500,000.00.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Ekibastuz Power Services JSC обязуется поддерживать совокупный объём таких поступлений за период с 2025-01-01 по 2025-12-31 на уровне не менее $7,500,000.00.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "clause_terms",
+  "claim": "The $7,500,000.00 minimum in clause 6.2 is a dollar amount rather than a ratio coefficient.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "на уровне не менее $7,500,000.00.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 applies to aggregate payments made by Ekibastuz Power Services JSC to affiliated and related parties during the period from 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "За период с 2025-01-01 по 2025-12-31 совокупные платежи Заёмщика (Ekibastuz Power Services JSC) в адрес аффилированных и связанных сторон",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S16",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 is satisfied only if the aggregate payments described in that clause do not exceed $260,000.00.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "совокупные платежи Заёмщика (Ekibastuz Power Services JSC) в адрес аффилированных и связанных сторон не должны превышать  $260,000.00.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S17",
+  "kind": "clause_terms",
+  "claim": "The $260,000.00 maximum in clause 6.3 is a dollar amount rather than a ratio coefficient.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "совокупные платежи Заёмщика ... не должны превышать  $260,000.00.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S18",
+  "kind": "related_party",
+  "claim": "Clause 6.3 requires counterparty related-party status to be determined with regard to the disclosures in the borrower's compliance dossier.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Принадлежность контрагента к связанным сторонам устанавливается с учётом раскрытий в комплаенс-досье Заёмщика.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "related_party",
+  "claim": "The KYC dossier in document 89af6ae7964f treats an organization as a related party for purposes of the agreement when the Group holds 35.0% or more of its voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Организации, в которых Группа владеет 35.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "89af6ae7964f",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "related_party",
+  "claim": "The ownership percentages in the KYC table are the Group's direct and indirect voting-rights interests in each counterparty as of the KYC review date of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки.",
+  "source": "89af6ae7964f",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "related_party",
+  "claim": "Pavlodar Plant Services LLP is not a related party for clause 6.3 because the KYC dossier reports that the Group holds 33.8% of its voting rights, below the 35.0% threshold.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "| Pavlodar Plant Services LLP | 33.8%                  |\n\nОрганизации, в которых Группа владеет 35.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "89af6ae7964f",
+  "refutation": "A holding below the KYC dossier’s 35.0% recognition threshold does not conclusively establish that Pavlodar is not a related party under clause 6.3. The agreement defines a related party by both IAS 24 and compliance-dossier disclosures; IAS 24 or other relevant disclosures could independently make a counterparty related."
+ },
+ {
+  "id": "S22",
+  "kind": "related_party",
+  "claim": "Sarybel Capital LLP is a related party for clause 6.3 because the KYC dossier reports that the Group holds 41.2% of its voting rights, meeting the 35.0% threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Sarybel Capital LLP.        | 41.2%                  |\n\nОрганизации, в которых Группа владеет 35.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "89af6ae7964f",
+  "refutation": ""
+ },
+ {
+  "id": "S23",
+  "kind": "related_party",
+  "claim": "Ural Turbine Works LLP is not a related party for clause 6.3 because the KYC dossier reports that the Group holds 9.4% of its voting rights, below the 35.0% threshold.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "| Ural Turbine Works LLP      | 9.4%                   |\n\nОрганизации, в которых Группа владеет 35.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "89af6ae7964f",
+  "refutation": "A 9.4% interest below the dossier threshold does not establish that Ural is not a related party for clause 6.3, because the agreement additionally relies on IAS 24 and the dossier may not be an exhaustive statement of all IAS 24 relationships."
+ },
+ {
+  "id": "S24",
+  "kind": "adjustment",
+  "claim": "The final audit document ea8d8bac3e62 states in its covenant-compliance supplement that no reclassifications were required for the covenant period.",
+  "clause": "6.2",
+  "status": "refuted",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "ea8d8bac3e62",
+  "refutation": "Although the document states that no reclassifications were required, it is not established as a final audit document: it describes itself as notes accompanying management reporting and contains no final audit opinion or final-status designation."
+ },
+ {
+  "id": "S25",
+  "kind": "negative",
+  "claim": "No final audit document among the supplied documents establishes any further adjustment affecting clause 6.1.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Приведённые ниже раскрытия дополняют примечания выше и подготовлены аудитором исключительно для целей проверки ковенантов по Договору банковского займа.\n\nПереклассификаций за ковенантный период не требовалось.",
+  "source": "ea8d8bac3e62",
+  "refutation": ""
+ },
+ {
+  "id": "S26",
+  "kind": "negative",
+  "claim": "No final audit document among the supplied documents establishes any further adjustment affecting clause 6.2 beyond the stated absence of required reclassifications.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "ea8d8bac3e62",
+  "refutation": ""
+ },
+ {
+  "id": "S27",
+  "kind": "negative",
+  "claim": "No final audit document among the supplied documents establishes any adjustment affecting clause 6.3.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Приведённые ниже раскрытия дополняют примечания выше и подготовлены аудитором исключительно для целей проверки ковенантов по Договору банковского займа.\n\nПереклассификаций за ковенантный период не требовалось.",
+  "source": "ea8d8bac3e62",
+  "refutation": ""
+ },
+ {
+  "id": "S28",
+  "kind": "external_value",
+  "claim": "The 2025 aggregate Group capital-expenditure amount required as the clause 6.1 numerator must be obtained from the consolidated financial statements of the Group's ultimate parent, and no such numeric amount is supplied in the borrower documents.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Капитальные затраты Группы определяются по консолидированной отчётности конечной материнской компании Группы и включают затраты всех участников Группы;",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S29",
+  "kind": "negative",
+  "claim": "No supplied document provides the borrower's 2025 Revenue amount or 2025 Operating Expenses amount needed to calculate EBITDA for clause 6.1.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "EBITDA Заёмщика рассчитывается по его собственной отчётности как Выручка за вычетом Операционных расходов.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S30",
+  "kind": "negative",
+  "claim": "No supplied document provides the aggregate 2025 qualifying Revenue amount needed to test the $7,500,000.00 minimum in clause 6.2.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Ekibastuz Power Services JSC обязуется поддерживать совокупный объём таких поступлений за период с 2025-01-01 по 2025-12-31 на уровне не менее $7,500,000.00.",
+  "source": "1d262694c308",
+  "refutation": ""
+ },
+ {
+  "id": "S31",
+  "kind": "negative",
+  "claim": "No supplied document provides the aggregate 2025 payments by Ekibastuz Power Services JSC to Sarybel Capital LLP or to any other affiliated or related party needed to test clause 6.3.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "За период с 2025-01-01 по 2025-12-31 совокупные платежи Заёмщика (Ekibastuz Power Services JSC) в адрес аффилированных и связанных сторон не должны превышать  $260,000.00.",
+  "source": "1d262694c308",
+  "refutation": ""
+ }
+]

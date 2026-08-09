@@ -1,0 +1,101 @@
+{
+ "company": "Shymkent Refinery JSC",
+ "account_id": "ACC-7204",
+ "covenants": {
+  "6.1": {
+   "name": "Minimum fourth-quarter revenue",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "3500000.0",
+   "applies_if": null,
+   "period": [
+    "2025-10-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "обеспечить Выручку за четвёртый финансовый квартал ... не менее $3,500,000.00",
+   "notes": "Only revenue recognized in Q4 2025 is counted. The agreement requires audited-reporting accrual and period-reclassification adjustments. Final covenant addendum excludes TXN-B4-0026 from the 2025 covenant period because title and risks transfer in January 2026."
+  },
+  "6.2": {
+   "name": "Maximum capital expenditures",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "2000000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные расходы ... с 2025-01-01 по 2025-12-31 превысили $2,000,000.00",
+   "notes": "Counts only amounts booked to the Capital Expenditures category, including final independent-auditor reclassifications into capex and excluding final auditor reclassifications out of capex. No such final capex reclassification is disclosed in the supplied final notes."
+  },
+  "6.3": {
+   "name": "Maximum restricted payments to related parties",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "500000.0",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный размер Ограниченных платежей в пользу связанных сторон ... не превышал $500,000.00",
+   "notes": "Counts only negative borrower-account payments to counterparties that meet the KYC dossier's 30.0% related-party threshold, irrespective of payment description. ACC-7204 sub-account transactions are not borrower transactions; however, a payment from ACC-7204 to a qualifying related party is included."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Positive borrower ledger inflows booked as revenue from customers or sales. For covenant 6.1, include only revenue recognized within the applicable Q4 period after final audit cut-off, accrual, and period-reclassification adjustments.",
+  "capex": "Negative borrower ledger transactions booked specifically as capital expenditures or acquisition/construction of capital assets. Do not include operating expenses, payroll, rent, utilities, taxes, insurance, consulting, financing, or other non-capital categories unless finally reclassified into capex by the independent auditor."
+ },
+ "related_parties": {
+  "threshold_pct": 30.0,
+  "table": [
+   {
+    "name": "Atyrau Pipeline Engineering LLP",
+    "pct": 11.7
+   },
+   {
+    "name": "Kazyna Capital LLP",
+    "pct": 38.9
+   },
+   {
+    "name": "Shymkent Fuel Distributors LLP",
+    "pct": 13.104
+   },
+   {
+    "name": "Turkistan Petroleum Traders LLP",
+    "pct": 29.4
+   }
+  ],
+  "related": [
+   "Kazyna Capital LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "exclude",
+   "txn_id": "TXN-B4-0026",
+   "from_cats": [
+    "revenue"
+   ],
+   "reason": "Final audit covenant addendum excludes the 2025-11-20 advance receipt from the 2025 covenant period because title and risks transfer only in January 2026.",
+   "source": "e334c4d4d3ea"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "All covenant thresholds, periods, and provisions in the 2024 loan-agreement edition are disregarded.",
+   "why_ignored": "stale edition",
+   "source": "e16b5e6532b5",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "USD ledger amounts are used directly. EUR-denominated transactions, if any, must be translated into USD using the applicable National Bank exchange rate on the transaction/settlement date, consistent with final financial-statement Note 5; no EUR/USD numerical conversion is printed in the supplied documents.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "B4"
+}

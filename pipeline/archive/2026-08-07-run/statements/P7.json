@@ -1,0 +1,252 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "The active agreement for ACC-7807 is the executed Bank Loan Agreement dated 1 January 2025 in document 6acb5bbc3e70, whose covenant period is 2025-01-01 through 2025-12-31.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "КОНФИДЕНЦИАЛЬНО · ИСПОЛНИТЕЛЬНЫЙ ЭКЗЕМПЛЯР ·\n\nЗАЁМ № ACC-7807\n\n## ДОГОВОР БАНКОВСКОГО ЗАЙМА\n\nСтарший обеспеченный заём г . Алматы · от 1 января 2025 года\n\n...в течение Ковенантного периода с 2025-01-01 по 2025-12-31;",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "doc_selection",
+  "claim": "Document ad991140ab81 is the inactive 2024 edition of the ACC-7807 Bank Loan Agreement and expressly states that it was replaced by the current-period active agreement.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "ad991140ab81",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "negative",
+  "claim": "No supplied agreement document supersedes the 1 January 2025 ACC-7807 Bank Loan Agreement in document 6acb5bbc3e70.",
+  "clause": "all",
+  "status": "undetermined",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "ad991140ab81",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "doc_selection",
+  "claim": "Document 596a5d8b04f5 is the final 2025 audit document because it is issued by Turan Verity Audit LLP, signed for the auditor by engagement leader Erzhan Saparbekov, and dated 31 December 2025.",
+  "clause": "all",
+  "status": "refuted",
+  "quote": "## Turan Verity Audit LLP\n\n...АУДИТОРСКОЕ ДЕЛО №ACC-7807/2025 ФИН. ГОД\n\n...За аудитора и от его имени\n\nTuran Verity Audit LLP\n\nЕржан Сапарбеков\n\nАудитор, руководитель задания · Registered Auditors 31 декабря 2025 года",
+  "source": "596a5d8b04f5",
+  "refutation": "Although it is signed by Turan Verity Audit LLP and dated 31 December 2025, the document does not call itself final audited financial statements. It instead says the notes accompany management reporting, so the quote does not establish final-audit status."
+ },
+ {
+  "id": "S5",
+  "kind": "doc_selection",
+  "claim": "No supplied 2025 audit document is labelled as a draft; document 596a5d8b04f5 is the supplied final audit document for the year ended 31 December 2025.",
+  "clause": "all",
+  "status": "refuted",
+  "quote": "АУДИТОРСКОЕ ДЕЛО №ACC-7807/2025 ФИН. ГОД\n\n## Примечания к финансовой отчётности\n\nAtyrau Pipeline Services JSC · За год, закончившийся 31 декабря 2025 года\n\n...За аудитора и от его имени\n\nTuran Verity Audit LLP",
+  "source": "596a5d8b04f5",
+  "refutation": "No supplied document is labelled draft, but the assertion that document 596a5d8b04f5 is a final audit document is not established. The document describes itself as notes accompanying management reporting rather than final audited financial statements."
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.1, compliance requires the ratio of the sum of Taxes and Utility Expenses to EBITDA for 2025-01-01 through 2025-12-31 not to exceed 0.30x.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1 Максимальное отношение налоговой и коммунальной нагрузки к EBITDA. На протяжении периода с 2025-01-01 по 2025-12-31 Atyrau Pipeline Services JSC обеспечивает, чтобы отношение суммы Налогов и Коммунальных расходов к EBITDA не превышало 0.30x.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "The 0.30x limit in active clause 6.1 is a maximum coefficient ratio, not a dollar-denominated limit.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1 Максимальное отношение налоговой и коммунальной нагрузки к EBITDA. На протяжении периода с 2025-01-01 по 2025-12-31 Atyrau Pipeline Services JSC обеспечивает, чтобы отношение суммы Налогов и Коммунальных расходов к EBITDA не превышало 0.30x.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.1, taxes accrued but unpaid during the covenant period are included on the same basis as paid taxes, and their amount must be supported by the borrower's treasury accounting records.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Начисленные, но не уплаченные в течение периода налоги учитываются наравне с уплаченными; их величина подтверждается учётными данными казначейства Заёмщика.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "clause_terms",
+  "claim": "The active agreement does not separately define EBITDA, so the EBITDA used in clause 6.1 must be identified from the applicable IFRS-based financial-reporting records rather than from an express EBITDA definition in the agreement.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Термины, написанные с заглавной буквы и не определённые в настоящем Договоре, имеют значение, придаваемое им Международными стандартами финансовой отчётности, применяемыми в Республики Казахстан, при их последовательном применении.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "external_value",
+  "claim": "Treasury memorandum TRE-ACC-7807-2025 in document 26acfab1e58b states that unexported transaction TXN-P7-0033 with the State Revenue Committee was an expense of $486,204.19.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "(1) Операция TXN-P7-0033 (State Revenue Committee): сумма не отражена в выгрузке реестра; фактическая сумма операции составляет $486,204.19 (расход).",
+  "source": "26acfab1e58b",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.2, aggregate receipts classified under the line item «Revenue» for 2025-01-01 through 2025-12-31 must be at least $8,700,000.00.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Пункт 6.2 Минимальная выручка по категории. Atyrau Pipeline Services JSC обязуется обеспечить, чтобы совокупные поступления по статье «Выручка» за период с 2025-01-01 по 2025-12-31 составляли не менее $8,700,000.00.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "clause_terms",
+  "claim": "The $8,700,000.00 threshold in active clause 6.2 is a minimum dollar amount, not a coefficient or ratio.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Пункт 6.2 Минимальная выручка по категории. Atyrau Pipeline Services JSC обязуется обеспечить, чтобы совокупные поступления по статье «Выручка» за период с 2025-01-01 по 2025-12-31 составляли не менее $8,700,000.00.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "clause_terms",
+  "claim": "Active clause 6.2 permits only amounts classified as «Revenue» in the borrower's audited financial statements to be included in the revenue calculation.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "При расчёте учитываются только суммы, отнесённые к указанной статье в аудированной финансовой отчётности Заёмщика;",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "clause_terms",
+  "claim": "Active clause 6.2 excludes from the revenue calculation any amount that the borrower's auditors reclassify into another category.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "сумма, переквалифицированная аудиторами Заёмщика в иную категорию, из расчёта исключается.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "adjustment",
+  "claim": "The final 2025 audit document 596a5d8b04f5 states that no reclassifications were required for the covenant period, so it establishes no revenue reclassification adjustment under clause 6.2.",
+  "clause": "6.2",
+  "status": "refuted",
+  "quote": "## ДОПОЛНЕНИЕ О СОБЛЮДЕНИИ КОВЕНАНТОВ\n\nПриведённые ниже раскрытия дополняют примечания выше и подготовлены аудитором исключительно для целей проверки ковенантов по Договору банковского займа.\n\n## Переклассификаций за ковенантный период не требовалось.",
+  "source": "596a5d8b04f5",
+  "refutation": "The document states that no reclassifications were required, but it does not establish that it is a final audit document; it says its notes accompany management reporting."
+ },
+ {
+  "id": "S16",
+  "kind": "negative",
+  "claim": "No supplied final audit document establishes any further adjustment affecting the clause 6.1 Taxes-and-Utility-Expenses-to-EBITDA calculation.",
+  "clause": "6.1",
+  "status": "refuted",
+  "quote": "## ДОПОЛНЕНИЕ О СОБЛЮДЕНИИ КОВЕНАНТОВ\n\nПриведённые ниже раскрытия дополняют примечания выше и подготовлены аудитором исключительно для целей проверки ковенантов по Договору банковского займа.\n\n## Переклассификаций за ковенантный период не требовалось.",
+  "source": "596a5d8b04f5",
+  "refutation": "The cited audit disclosure only addresses reclassifications. It does not state that there were no other adjustments affecting the clause 6.1 calculation, so it cannot prove the claimed universal negative."
+ },
+ {
+  "id": "S17",
+  "kind": "negative",
+  "claim": "No supplied final audit document establishes any further adjustment affecting the clause 6.2 audited-Revenue calculation beyond the stated absence of required reclassifications.",
+  "clause": "6.2",
+  "status": "refuted",
+  "quote": "## Переклассификаций за ковенантный период не требовалось.",
+  "source": "596a5d8b04f5",
+  "refutation": "The cited statement establishes only that reclassifications were not required. It does not establish that no other adjustment could affect the clause 6.2 audited-Revenue calculation."
+ },
+ {
+  "id": "S18",
+  "kind": "negative",
+  "claim": "No supplied final audit document establishes any adjustment affecting the clause 6.3 aggregate payments-to-related-parties calculation.",
+  "clause": "6.3",
+  "status": "undetermined",
+  "quote": "## Примечание 6 - Операции со связанными сторонами\n\nВ ходе обычной хозяйственной деятельности Общество совершает операции со связанными сторонами, включая организации под общим контролем и ключевой управленческий персонал, раскрытие которых производится в соответствии с МСФО (IAS) 24 «Раскрытие информации о связанных сторонах».",
+  "source": "596a5d8b04f5",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "clause_terms",
+  "claim": "Under active clause 6.3, absent the lender's express written consent, the borrower may not directly or indirectly transfer or otherwise provide related parties aggregate amounts exceeding $275,000.00 during 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Пункт 6.3 Максимальные платежи связанным сторонам. Ограничение платежей связанным сторонам. За исключением случаев, прямо согласованных Кредитором в письменной форме, Atyrau Pipeline Services JSC не вправе прямо или косвенно перечислять, передавать или иным образом предоставлять связанным сторонам суммы, совокупный размер которых за период с 2025-01-01 по 2025-12-31 превышает $275,000.00.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "clause_terms",
+  "claim": "The $275,000.00 limit in active clause 6.3 is a maximum aggregate dollar-payment limit, not a coefficient or ratio.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Пункт 6.3 Максимальные платежи связанным сторонам. Ограничение платежей связанным сторонам. За исключением случаев, прямо согласованных Кредитором в письменной форме, Atyrau Pipeline Services JSC не вправе прямо или косвенно перечислять, передавать или иным образом предоставлять связанным сторонам суммы, совокупный размер которых за период с 2025-01-01 по 2025-12-31 превышает $275,000.00.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "clause_terms",
+  "claim": "For active clause 6.3, a counterparty identified as a related party in the borrower's compliance file is a related party regardless of whether the accounting records describe the transaction as a related-party transaction.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "К связанным сторонам относится любой контрагент, указанный в качестве такового в комплаенс-досье Заёмщика, независимо от того, описана ли операция в учёте как сделка со связанной стороной.",
+  "source": "6acb5bbc3e70",
+  "refutation": ""
+ },
+ {
+  "id": "S22",
+  "kind": "related_party",
+  "claim": "The KYC file KYC-ACC-7807-2025 provides direct and indirect Group voting-right percentages for counterparties, and recognizes an entity as a related party for agreement purposes when the Group holds 32.0% or more of its voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки.\n\n| Организация | Доля голосующих прав |\n| Atyrau Energy Supply JSC | 8.8% |\n| Atyrau Holding Group L.L.P. | 37.9% |\n| Atyrau Pump Station Services LLP | 29.3% |\n\nОрганизации, в которых Группа владеет 32.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "2bdb134db53c",
+  "refutation": ""
+ },
+ {
+  "id": "S23",
+  "kind": "related_party",
+  "claim": "The 8.8% voting-right interest reported in KYC-ACC-7807-2025 for Atyrau Energy Supply JSC is below the 32.0% threshold, so Atyrau Energy Supply JSC is not a related party for clause 6.3.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "| Atyrau Energy Supply JSC | 8.8% |\n\nОрганизации, в которых Группа владеет 32.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "2bdb134db53c",
+  "refutation": "The KYC threshold states that entities at or above 32.0% are recognized as related parties, but it does not state that entities below 32.0% cannot be related parties. The agreement also defines a related party by IAS 24 and compliance-file disclosures, which could capture a counterparty on another basis."
+ },
+ {
+  "id": "S24",
+  "kind": "related_party",
+  "claim": "The 37.9% voting-right interest reported in KYC-ACC-7807-2025 for Atyrau Holding Group L.L.P. is at least the 32.0% threshold, so Atyrau Holding Group L.L.P. is a related party for clause 6.3.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Atyrau Holding Group L.L.P. | 37.9% |\n\nОрганизации, в которых Группа владеет 32.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "2bdb134db53c",
+  "refutation": ""
+ },
+ {
+  "id": "S25",
+  "kind": "related_party",
+  "claim": "The 29.3% voting-right interest reported in KYC-ACC-7807-2025 for Atyrau Pump Station Services LLP is below the 32.0% threshold, so Atyrau Pump Station Services LLP is not a related party for clause 6.3.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "| Atyrau Pump Station Services LLP | 29.3% |\n\nОрганизации, в которых Группа владеет 32.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "2bdb134db53c",
+  "refutation": "The KYC threshold makes 32.0% ownership sufficient for recognition, but does not make it an exclusive test. The agreement's IAS 24 and compliance-disclosure definition leaves open that an entity below 32.0% may still be a related party."
+ }
+]

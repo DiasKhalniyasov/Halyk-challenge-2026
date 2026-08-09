@@ -1,0 +1,322 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "The active agreement for Shymkent Refinery JSC account ACC-7204 is the Bank Loan Agreement dated 1 January 2025, whose covenant period is 2025-01-01 through 2025-12-31.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НАСТОЯЩИЙ ДОГОВОР БАНКОВСКОГО ЗАЙМА (далее - «Договор») заключён 1 января 2025 года между Shymkent Refinery JSC ... имеющим банковский счёт ACC-7204 у Кредитора... Ковенантного периода с 2025-01-01 по 2025-12-31;",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "doc_selection",
+  "claim": "The Bank Loan Agreement dated 1 January 2024 is inactive because document e16b5e6532b5 expressly states that it was replaced and restated by the active agreement for the current period and is not applicable.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "e16b5e6532b5",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "negative",
+  "claim": "No supplied agreement document states that it supersedes the active Bank Loan Agreement dated 1 January 2025 for account ACC-7204.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "e16b5e6532b5",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "doc_selection",
+  "claim": "The final audit document for the 2025 financial year is Turan Verity Audit LLP's notes to Shymkent Refinery JSC's financial statements, signed by engagement leader Dinara Abdirakhmanova on 31 December 2025.",
+  "clause": "all",
+  "status": "refuted",
+  "quote": "## Turan Verity Audit LLP\n\n... ## Примечания к финансовой отчётности\n\nShymkent Refinery JSC · За год, закончившийся 31 декабря 2025 года\n\n... Динара Әбдірахманова\n\nАудитор, руководитель задания · Registered Auditors 31 декабря 2025 года",
+  "source": "e334c4d4d3ea",
+  "refutation": "The document is not expressly identified as a final audit document or final audited financial statements. It expressly says that the notes accompany management reporting, so the quoted signature and date do not prove the asserted final-audit status."
+ },
+ {
+  "id": "S5",
+  "kind": "doc_selection",
+  "claim": "No supplied audit document is labelled as a draft, whereas the insurance document is expressly labelled a 2024 working document and is not an audit document.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "## Shymkent Refinery JSC\n\nСтрахование и управление рисками - 2024 - Рабочий документ",
+  "source": "a1bc2ea19594",
+  "refutation": ""
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 measures only Revenue recognized in the fourth financial quarter ending 2025-12-31.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Выручка за четвёртый финансовый квартал периода, оканчивающегося 2025-12-31... Для целей настоящего ковенанта Выручка за четвёртый квартал включает только Выручку, признанную в этом квартале",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 is a minimum covenant that is satisfied only if fourth-quarter Revenue is at least $3,500,000.00.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1   Минимальная выручка за четвёртый квартал. Заёмщик, Shymkent Refinery JSC, обязуется обеспечить Выручку за четвёртый финансовый квартал периода, оканчивающегося 2025-12-31, в размере не менее $3,500,000.00.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, fourth-quarter Revenue must be determined from the borrower's audited financial statements after any accrual-method adjustment or period reclassification accepted by the borrower's auditors for covenant-compliance purposes.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Выручка за четвёртый квартал включает только Выручку, признанную в этом квартале, определяемую на основании аудированной отчётности Заёмщика с учётом любой корректировки по методу начисления или переквалификации периода, принятой аудиторами Заёмщика для целей соблюдения ковенанта.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 measures aggregate expenses classified as Capital Expenditures for the full period from 2025-01-01 through 2025-12-31.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Shymkent Refinery JSC не вправе допускать, чтобы такие совокупные расходы за период с 2025-01-01 по 2025-12-31 превысили $2,000,000.00.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 is a maximum covenant that is satisfied only if aggregate Capital Expenditures do not exceed $2,000,000.00.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Пункт 6.2  Максимальные расходы по категории. ... Shymkent Refinery JSC не вправе допускать, чтобы такие совокупные расходы за период с 2025-01-01 по 2025-12-31 превысили $2,000,000.00.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "clause_terms",
+  "claim": "For clause 6.2, Capital Expenditures equal amounts classified in the audited financial statements as Capital Expenditures, plus amounts reclassified into that category by the independent auditor and less amounts reclassified out of that category by the auditor.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "под расходами по статье «Капитальные затраты» понимаются суммы, отнесённые к данной статье в аудированной финансовой отчётности Заёмщика, включая суммы, переквалифицированные в неё независимым аудитором Заёмщика, и за вычетом сумм, переквалифицированных аудитором из данной статьи.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 measures the aggregate Restricted Payments made in favour of related parties during 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Пункт 6.3   Максимальные платежи связанным сторонам. ... Shymkent Refinery JSC обязуется не допускать, чтобы совокупный размер Ограниченных платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $500,000.00.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 is a maximum covenant that is satisfied only if aggregate Restricted Payments to related parties do not exceed $500,000.00.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Пункт 6.3   Максимальные платежи связанным сторонам. ... Shymkent Refinery JSC обязуется не допускать, чтобы совокупный размер Ограниченных платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $500,000.00.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "clause_terms",
+  "claim": "For clause 6.3, a related party is any person recognized as related to the borrower in its KYC dossier, regardless of the payment purpose recorded in the borrower's accounting records.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Для целей настоящей статьи под связанной стороной понимается любое лицо, признанное связанной стороной Заёмщика по данным досье «Знай своего клиента» (KYC), независимо от назначения платежа, указанного в бухгалтерском учёте Заёмщика.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "negative",
+  "claim": "The active agreement uses the term Restricted Payments in clause 6.3 but does not define that term in Article 1 or clause 6.3.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Пункт 6.3   Максимальные платежи связанным сторонам. ... Shymkent Refinery JSC обязуется не допускать, чтобы совокупный размер Ограниченных платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $500,000.00.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S16",
+  "kind": "related_party",
+  "claim": "The KYC dossier dated 31 December 2025 treats an organization as a related party for the agreement if the Group holds 30.0% or more of its voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Организации, в которых Группа владеет 30.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "a144690a213c",
+  "refutation": ""
+ },
+ {
+  "id": "S17",
+  "kind": "related_party",
+  "claim": "The KYC dossier states that the ownership-table percentages are the Group's direct and indirect participations in counterparties expressed as voting-rights percentages.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки.\n\n| Организация | Доля голосующих прав |",
+  "source": "a144690a213c",
+  "refutation": ""
+ },
+ {
+  "id": "S18",
+  "kind": "related_party",
+  "claim": "The KYC dossier requires the Group's effective ownership interest to be used for the related-party analysis.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Для целей настоящего раздела учитывается эффективная доля Группы.",
+  "source": "a144690a213c",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "related_party",
+  "claim": "Atyrau Pipeline Engineering LLP has 11.7% of voting rights attributed to the Group in the KYC ownership table and is therefore not a related party under the KYC's 30.0% threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Atyrau Pipeline Engineering LLP | 11.7% |\n\nОрганизации, в которых Группа владеет 30.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "a144690a213c",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "related_party",
+  "claim": "Kazyna Capital LLP has 38.9% of voting rights attributed to the Group in the KYC ownership table and is therefore a related party under the KYC's 30.0% threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Kazyna Capital LLP. | 38.9% |\n\nОрганизации, в которых Группа владеет 30.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "a144690a213c",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "related_party",
+  "claim": "Shymkent Fuel Distributors LLP has 48.0% of voting rights attributed to the Group in the KYC ownership table and is therefore a related party under the KYC's 30.0% threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Shymkent Fuel Distributors LLP | 48.0% |\n\nОрганизации, в которых Группа владеет 30.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "a144690a213c",
+  "refutation": ""
+ },
+ {
+  "id": "S22",
+  "kind": "related_party",
+  "claim": "The KYC dossier states that the Group's interest in Shymkent Fuel Distributors LLP is held indirectly through Syr Darya Investment Partners LLP and that the Group holds 27.3% of voting rights in Syr Darya Investment Partners LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Доля в Shymkent Fuel Distributors LLP удерживается косвенно через Syr Darya Investment Partners LLP; Группе принадлежит 27.3% голосующих прав в Syr Darya Investment Partners LLP.",
+  "source": "a144690a213c",
+  "refutation": ""
+ },
+ {
+  "id": "S23",
+  "kind": "related_party",
+  "claim": "Turkistan Petroleum Traders LLP has 29.4% of voting rights attributed to the Group in the KYC ownership table and is therefore not a related party under the KYC's 30.0% threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Turkistan Petroleum Traders LLP | 29.4% |\n\nОрганизации, в которых Группа владеет 30.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "a144690a213c",
+  "refutation": ""
+ },
+ {
+  "id": "S24",
+  "kind": "negative",
+  "claim": "The KYC dossier does not state the percentage of Shymkent Fuel Distributors LLP voting rights held by Syr Darya Investment Partners LLP and therefore does not provide a formula from which the 48.0% effective interest can be recomputed from the disclosed 27.3% interest in Syr Darya Investment Partners LLP.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Доля в Shymkent Fuel Distributors LLP удерживается косвенно через Syr Darya Investment Partners LLP; Группе принадлежит 27.3% голосующих прав в Syr Darya Investment Partners LLP. Для целей настоящего раздела учитывается эффективная доля Группы.",
+  "source": "a144690a213c",
+  "refutation": ""
+ },
+ {
+  "id": "S25",
+  "kind": "adjustment",
+  "claim": "The final audit document excludes transaction TXN-B4-0026, dated 2025-11-20, from the 2025 covenant period because ownership and risks in the cargo transfer only in January 2026 and the advance receipt is deferred and excluded from 2025.",
+  "clause": "6.1",
+  "status": "refuted",
+  "quote": "- (9.1) Операция TXN-B4-0026, датированная 2025-11-20, исключена из ковенантного периода 2025 года.\n\nОснование: Право собственности и риски по грузу переходят только в январе 2026 года; авансовое поступление отсрочено и исключено из ковенантного периода 2025 года.",
+  "source": "e334c4d4d3ea",
+  "refutation": "Although the signed auditor document states that TXN-B4-0026 is excluded for the stated ownership-and-risk reason, it is not expressly identified as a final audit document; it says that it accompanies management reporting. Thus the quote does not prove the claim’s “final audit document” characterization."
+ },
+ {
+  "id": "S26",
+  "kind": "negative",
+  "claim": "The final audit document establishes no further covenant-period cut-off, accrual, or period-reclassification adjustment beyond the exclusion of transaction TXN-B4-0026 in Note 9.1.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "## Примечание 9 - Отсечение и начисления\n\n- (9.1) Операция TXN-B4-0026, датированная 2025-11-20, исключена из ковенантного периода 2025 года.",
+  "source": "e334c4d4d3ea",
+  "refutation": ""
+ },
+ {
+  "id": "S27",
+  "kind": "negative",
+  "claim": "No final audit document establishes an adjustment affecting the clause 6.2 Capital Expenditures calculation.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "## Примечание 9 - Отсечение и начисления\n\n- (9.1) Операция TXN-B4-0026, датированная 2025-11-20, исключена из ковенантного периода 2025 года.",
+  "source": "e334c4d4d3ea",
+  "refutation": ""
+ },
+ {
+  "id": "S28",
+  "kind": "negative",
+  "claim": "No final audit document establishes an adjustment affecting the clause 6.3 Restricted Payments calculation.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "## Примечание 9 - Отсечение и начисления\n\n- (9.1) Операция TXN-B4-0026, датированная 2025-11-20, исключена из ковенантного периода 2025 года.",
+  "source": "e334c4d4d3ea",
+  "refutation": ""
+ },
+ {
+  "id": "S29",
+  "kind": "external_value",
+  "claim": "The documents supplied do not state the dollar amount of transaction TXN-B4-0026, so that amount must be obtained from the borrower's transaction records to quantify the clause 6.1 audit exclusion.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "- (9.1) Операция TXN-B4-0026, датированная 2025-11-20, исключена из ковенантного периода 2025 года.\n\nОснование: Право собственности и риски по грузу переходят только в январе 2026 года; авансовое поступление отсрочено и исключено из ковенантного периода 2025 года.",
+  "source": "e334c4d4d3ea",
+  "refutation": ""
+ },
+ {
+  "id": "S30",
+  "kind": "external_value",
+  "claim": "The documents supplied do not state the final audited fourth-quarter 2025 Revenue amount after the TXN-B4-0026 exclusion, which is the numeric value to compare with the $3,500,000.00 clause 6.1 minimum.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1   Минимальная выручка за четвёртый квартал. Заёмщик, Shymkent Refinery JSC, обязуется обеспечить Выручку за четвёртый финансовый квартал периода, оканчивающегося 2025-12-31, в размере не менее $3,500,000.00.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S31",
+  "kind": "external_value",
+  "claim": "The documents supplied do not state final audited 2025 Capital Expenditures after auditor reclassifications, which is the numeric value to compare with the $2,000,000.00 clause 6.2 maximum.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Пункт 6.2  Максимальные расходы по категории. Для целей настоящего ковенанта под расходами по статье «Капитальные затраты» понимаются суммы, отнесённые к данной статье в аудированной финансовой отчётности Заёмщика, включая суммы, переквалифицированные в неё независимым аудитором Заёмщика, и за вычетом сумм, переквалифицированных аудитором из данной статьи.",
+  "source": "bc5451f75caf",
+  "refutation": ""
+ },
+ {
+  "id": "S32",
+  "kind": "external_value",
+  "claim": "The documents supplied do not state the 2025 aggregate amount of Restricted Payments to Kazyna Capital LLP and Shymkent Fuel Distributors LLP, which is the numeric value to compare with the $500,000.00 clause 6.3 maximum.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Kazyna Capital LLP. | 38.9% |\n| Shymkent Fuel Distributors LLP | 48.0% |\n\nОрганизации, в которых Группа владеет 30.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "a144690a213c",
+  "refutation": ""
+ }
+]

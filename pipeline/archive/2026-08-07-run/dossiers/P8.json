@@ -1,0 +1,107 @@
+{
+ "company": "Kyzylorda Drilling Services JSC",
+ "account_id": "ACC-7808",
+ "covenants": {
+  "6.1": {
+   "name": "Maximum Aggregate Personnel Obligations",
+   "formula": "cat('payroll') + ext('severance_program_obligation')",
+   "compliance_op": "<=",
+   "threshold": "4000000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Совокупные обязательства по персоналу ... не превышали $4,000,000.00.",
+   "notes": "Metric consists only of borrower payroll expense for the covenant period plus the off-ledger severance/reduction/retention-program obligation disclosed in the final covenant addendum. The final notes disclose the program obligation as $918,447.52. TXN-P8-0031 must use the final-audit corrected amount of $884,204.16; its booking category remains determined from the ledger classification because the final notes provide no reclassification."
+  },
+  "6.2": {
+   "name": "Maximum Capital Expenditures",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "2100000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный объём расходов по статье «Капитальные затраты» ... не превышал $2,100,000.00.",
+   "notes": "Only transactions categorized as capital expenditures count. Final-audit reclassifications into capex would be included regardless of original ledger booking; no such final reclassification is provided. The draft reclassification of TXN-P8-0016 was not carried into final notes and is quarantined."
+  },
+  "6.3": {
+   "name": "Maximum Related-Party Payments as a Proportion of Revenue",
+   "formula": "rp() / cat('revenue')",
+   "compliance_op": "<=",
+   "threshold": "0.04",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Ограниченные платежи в пользу аффилированных лиц ... не превышали 0.04x от выручки.",
+   "notes": "Metric is the related-party-payment-to-revenue ratio, not a dollar sum. rp() includes only negative borrower-account transactions paid to counterparties meeting the KYC dossier's 38.0% ownership threshold. Payment purpose and descriptions do not determine related-party status. Transactions on ACC-7808-0N sub-accounts are excluded as affiliate-account transactions, although payments from ACC-7808 to a qualifying related party remain eligible for rp()."
+  }
+ },
+ "category_definitions": {
+  "payroll": "Negative borrower-ledger transactions booked as employee remuneration, wages, salaries, payroll charges, or other expenses on payment for labour. Does not include consulting, rent, utilities, insurance, taxes, operating expenses, or severance-program obligations disclosed solely off ledger.",
+  "capex": "Negative borrower-ledger transactions booked as capital expenditures or acquisitions/construction/improvement of non-current assets. Includes any transaction reclassified into capital expenditures by a final audit report or final financial-statement covenant addendum.",
+  "revenue": "Positive borrower-ledger transactions booked as revenue from the borrower's goods or services. Does not include financing proceeds, capital contributions, refunds, or other non-revenue inflows.",
+  "consulting": "Negative borrower-ledger transactions booked as consulting services or professional advisory services.",
+  "opex": "Negative borrower-ledger transactions booked specifically as operating or maintenance expenses; excludes payroll, rent, utilities, insurance, taxes, consulting, and capex."
+ },
+ "related_parties": {
+  "threshold_pct": 38.0,
+  "table": [
+   {
+    "name": "Kyzylorda Drilling Personnel LLP",
+    "pct": 36.2
+   },
+   {
+    "name": "Syrdarya Capital Holding, LLP",
+    "pct": 44.6
+   },
+   {
+    "name": "Ural Rig Manufacturing LLP",
+    "pct": 10.7
+   }
+  ],
+  "related": [
+   "Syrdarya Capital Holding, LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "set_amount",
+   "txn_id": "TXN-P8-0031",
+   "amount": 884204.16,
+   "source": "bf9b7bffc514"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Proposed reclassification of TXN-P8-0016 from consulting services ($342,118.65) to payroll expense for covenant purposes.",
+   "why_ignored": "draft superseded",
+   "source": "6387d5cd9c00",
+   "txn_id": "TXN-P8-0016",
+   "proposed_from_cat": "consulting",
+   "proposed_to_cat": "payroll"
+  },
+  {
+   "desc": "All covenant terms, thresholds, and testing period from the 2024 loan agreement.",
+   "why_ignored": "stale edition",
+   "source": "edfab0e95f79",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "For EUR borrower-ledger transactions, convert to USD using the National Bank of Kazakhstan exchange rate applicable on the transaction date, consistent with final financial-statement Note 5. No EUR/USD rate or conversion example is literally printed in the supplied documents.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "severance_program_obligation": 918447.52
+ },
+ "need_files": [],
+ "scenario": "P8"
+}

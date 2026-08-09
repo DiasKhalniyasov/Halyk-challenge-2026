@@ -1,0 +1,262 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "The 1 January 2025 Bank Loan Agreement for Shymkent Refinery Services JSC account ACC-7803 is the active agreement for the 2025 covenant period.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "ffb3a98e3733",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "doc_selection",
+  "claim": "The 1 January 2024 Bank Loan Agreement is an inactive 2024 edition that was replaced by the active agreement for the current period and does not apply.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "ffb3a98e3733",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "negative",
+  "claim": "No supplied document supersedes the active 1 January 2025 Bank Loan Agreement for account ACC-7803.",
+  "clause": "all",
+  "status": "undetermined",
+  "quote": "Любое изменение настоящего Договора оформляется письменным дополнительным соглашением, подписанным уполномоченными представителями обеих сторон и являющимся неотъемлемой частью настоящего Договора.",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "doc_selection",
+  "claim": "The Turan Verity Audit LLP financial-statement notes for Shymkent Refinery Services JSC for the year ended 31 December 2025, signed on 31 December 2025, are the final audit document for covenant purposes.",
+  "clause": "all",
+  "status": "undetermined",
+  "quote": "Приведённые ниже раскрытия дополняют примечания выше и подготовлены аудитором исключительно для целей проверки ковенантов по Договору банковского займа.",
+  "source": "6f1c06f8479a",
+  "refutation": ""
+ },
+ {
+  "id": "S5",
+  "kind": "doc_selection",
+  "claim": "The Turan Verity Audit LLP document AR-2025-0634 is a draft interim working paper, is not the auditor’s final position, and is replaced by the final agreed-upon-procedures report.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "ПРОЕКТ - ПРОМЕЖУТОЧНАЯ ВЕДОМОСТЬ. Направлена для обсуждения и заменена окончательным отчётом о выполнении согласованных процедур. НЕ ЯВЛЯЕТСЯ ОКОНЧАТЕЛЬНОЙ ПОЗИЦИЕЙ АУДИТОРА.",
+  "source": "a81217cea0a1",
+  "refutation": ""
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 measures the ratio of aggregate financing proceeds to EBITDA for the period from 2025-01-01 through 2025-12-31.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Ограничение отношения поступлений по финансированию к EBITDA величиной 1.70x за период с 2025-01-01 по 2025-12-31 применяется к Заёмщику (Shymkent Refinery Services JSC)",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 requires the financing-proceeds-to-EBITDA ratio not to exceed 1.70x, which is a coefficient rather than a dollar amount.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Ограничение отношения поступлений по финансированию к EBITDA величиной 1.70x",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 applies only if aggregate financing proceeds exceed $4,000,000.00 during the period from 2025-01-01 through 2025-12-31.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "только при условии, что совокупные поступления по финансированию превышают $4,000,000.00.",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, foreign-currency amounts must be translated using the rate disclosed by the auditor.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Суммы в иностранной валюте пересчитываются по курсу, раскрытому аудитором.",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "external_value",
+  "claim": "The final audit notes establish that Rheinland Katalyse Service GmbH’s EUR 72,146.75 invoice was settled by a US-dollar payment of $83,690.23.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "счёт на сумму 72,146.75 EUR урегулирован платежом в долларах США в размере $83,690.23.",
+  "source": "6f1c06f8479a",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "adjustment",
+  "claim": "The final audit notes establish no covenant-period reclassifications.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "6f1c06f8479a",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "negative",
+  "claim": "No final audit document supplied establishes any further adjustment affecting clause 6.1.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "6f1c06f8479a",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "negative",
+  "claim": "No final audit document supplied establishes any further adjustment affecting clause 6.2.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "6f1c06f8479a",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "negative",
+  "claim": "The draft interim reclassification of transaction TXN-P3-0001 for $264,117.82 cannot affect any covenant verdict because AR-2025-0634 is expressly non-final and replaced.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Не подлежит распространению третьим лицам и не может служить основанием для выводов кредиторов или иных лиц.",
+  "source": "a81217cea0a1",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 measures Shymkent Refinery Services JSC’s aggregate receipts recorded under the ledger category “Revenue” for the period from 2025-01-01 through 2025-12-31.",
+  "clause": "6.2",
+  "status": "refuted",
+  "quote": "совокупные поступления Shymkent Refinery Services JSC по указанной статье за период с 2025-01-01 по 2025-12-31",
+  "source": "85afaaca89ad",
+  "refutation": "Clause 6.2 refers to receipts under the specified “Revenue” item, but does not state that the measure is a ledger category or that qualifying amounts are defined by being recorded in such a category. The claim adds that accounting-record characterization."
+ },
+ {
+  "id": "S16",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 requires aggregate receipts in the “Revenue” category to be at least $6,500,000.00 for the period from 2025-01-01 through 2025-12-31.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "совокупные поступления Shymkent Refinery Services JSC по указанной статье за период с 2025-01-01 по 2025-12-31 будут не ниже $6,500,000.00.",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S17",
+  "kind": "clause_terms",
+  "claim": "For clause 6.2, amounts reclassified by the borrower’s independent auditor as financial or other non-operating items are excluded from qualifying Revenue regardless of their original ledger classification.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Суммы, переквалифицированные независимым аудитором Заёмщика в состав финансовых или иных неоперационных статей, в счёт исполнения настоящего ковенанта не засчитываются независимо от их первоначального отражения в учёте.",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S18",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 measures the aggregate amount of Restricted Payments made to related parties during the period from 2025-01-01 through 2025-12-31, irrespective of the payment purpose recorded in the borrower’s accounting records.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "под связанной стороной понимается любое лицо, признанное связанной стороной Заёмщика по данным досье «Знай своего клиента» (KYC), независимо от назначения платежа, указанного в бухгалтерском учёте Заёмщика. Shymkent Refinery Services JSC обязуется не допускать, чтобы совокупный размер Ограниченных платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $400,000.00.",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 requires aggregate Restricted Payments to related parties not to exceed $400,000.00 for the period from 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Shymkent Refinery Services JSC обязуется не допускать, чтобы совокупный размер Ограниченных платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $400,000.00.",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "related_party",
+  "claim": "For clause 6.3, a related party is any person recognized as related to Shymkent Refinery Services JSC in the KYC dossier.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "под связанной стороной понимается любое лицо, признанное связанной стороной Заёмщика по данным досье «Знай своего клиента» (KYC)",
+  "source": "85afaaca89ad",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "related_party",
+  "claim": "The KYC dossier recognizes an entity as a related party when the Group holds 25.0% or more of that entity’s voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Организации, в которых Группа владеет 25.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "ee32532e1126",
+  "refutation": ""
+ },
+ {
+  "id": "S22",
+  "kind": "related_party",
+  "claim": "The ownership percentages in the KYC counterparty table are the Group’s direct and indirect holdings of voting rights in each counterparty as of the KYC review date of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки.",
+  "source": "ee32532e1126",
+  "refutation": ""
+ },
+ {
+  "id": "S23",
+  "kind": "related_party",
+  "claim": "Turan Capital LLP is a related party for clause 6.3 because the KYC dossier reports that the Group holds 28.8% of its voting rights, exceeding the 25.0% threshold.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| \"Turan Capital\" LLP         | 28.8%                  |",
+  "source": "ee32532e1126",
+  "refutation": ""
+ },
+ {
+  "id": "S24",
+  "kind": "related_party",
+  "claim": "KazMunayGas Refining JSC is not a related party for clause 6.3 because the KYC dossier reports that the Group holds 4.1% of its voting rights, below the 25.0% threshold.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "| KazMunayGas Refining JSC    | 4.1%                   |",
+  "source": "ee32532e1126",
+  "refutation": "The KYC wording says that entities at or above 25.0% are recognized as related parties, but does not say that this is the exclusive test or establish that an entity below 25.0% cannot be related under IAS 24 or other KYC information. The agreement’s general definition also incorporates IAS 24."
+ },
+ {
+  "id": "S25",
+  "kind": "related_party",
+  "claim": "Shymkent Plant Services LLP is not a related party for clause 6.3 because the KYC dossier reports that the Group holds 22.9% of its voting rights, below the 25.0% threshold.",
+  "clause": "6.3",
+  "status": "refuted",
+  "quote": "| Shymkent Plant Services LLP | 22.9%                  |",
+  "source": "ee32532e1126",
+  "refutation": "A reported 22.9% interest is below the stated threshold, but the supplied language does not establish that the threshold is exhaustive or negate related-party status under IAS 24 or other KYC disclosures."
+ },
+ {
+  "id": "S26",
+  "kind": "negative",
+  "claim": "No final audit document supplied establishes any adjustment affecting clause 6.3.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Переклассификаций за ковенантный период не требовалось.",
+  "source": "6f1c06f8479a",
+  "refutation": ""
+ }
+]

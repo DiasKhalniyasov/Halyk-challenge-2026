@@ -1,0 +1,111 @@
+{
+ "company": "Ekibastuz Energy JSC",
+ "account_id": "ACC-7201",
+ "covenants": {
+  "6.1": {
+   "name": "Minimum Interest Coverage Ratio",
+   "formula": "(cat('revenue') - cat('opex')) / cat('interest_expense')",
+   "compliance_op": ">=",
+   "threshold": "2.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Коэффициент покрытия процентов означает отношение показателя EBITDA (Выручка за вычетом Операционных расходов) к Процентным расходам.",
+   "notes": "EBITDA is derived narrowly from borrower-ledger revenue less only ledger lines booked as operating/maintenance expenses. Payroll, rent, utilities, insurance, taxes and consulting are excluded from opex unless the agreement literally names them. Interest expense includes the final audit reclassification of the $592,296.10 Irtysh Advisory Bureau payment from consulting to interest expense."
+  },
+  "6.2": {
+   "name": "Individual Overhead Line Ceiling",
+   "formula": "max(cat('payroll'), cat('utilities'))",
+   "compliance_op": "<=",
+   "threshold": "1500000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отдельными статьями накладных расходов признаются, по отдельности, а не в совокупности: (а) расходы на оплату труда и (б) расходы на коммунальные услуги.",
+   "notes": "The actual tested metric is the larger of payroll and utilities, not their aggregate. The draft proposal to reclassify TXN-B1-0023 from opex to utilities is not applied because it was superseded and was not carried into the final audit report or covenant notes."
+  },
+  "6.3": {
+   "name": "Maximum Related-Party Payments",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "500000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные платежи Заёмщика ... в адрес аффилированных и связанных сторон не должны превышать $500,000.00.",
+   "notes": "rp() includes only negative borrower-account payments to counterparties qualifying under the KYC dossier's own 20.0% voting-rights threshold. Descriptions and IFRS-related-party wording do not expand the KYC population. Transactions on ACC-7201 sub-accounts are excluded as affiliate-account transactions, although a payment from ACC-7201 to a qualifying related party is included."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Positive borrower-ledger inflows booked as revenue or customer revenue for Ekibastuz Energy JSC during the covenant period.",
+  "opex": "Negative borrower-ledger lines booked specifically as operating expenses or maintenance/operating expenses. Excludes payroll, utilities, rent, insurance, taxes, consulting, interest and all other separately booked categories.",
+  "interest_expense": "Negative borrower-ledger lines booked as interest expense, plus any final-audit reclassification expressly designated as interest expense for covenant purposes.",
+  "consulting": "Negative borrower-ledger payments booked as consulting services or advisory/consulting expense, except amounts reclassified by a final audit report for covenant purposes.",
+  "payroll": "Negative borrower-ledger expenses booked as employee compensation, wages, salaries, payroll or equivalent labour-cost category.",
+  "utilities": "Negative borrower-ledger expenses booked as utilities, including electricity, heat, water, gas, telecommunications or comparable utility-service charges, but only where booked in the utilities category."
+ },
+ "related_parties": {
+  "threshold_pct": 20.0,
+  "table": [
+   {
+    "name": "Ertis Capital, LLP",
+    "pct": 31.4
+   },
+   {
+    "name": "Irtysh Advisory Bureau",
+    "pct": 18.6
+   },
+   {
+    "name": "Pavlodar Plant Services LLP",
+    "pct": 12.5
+   }
+  ],
+  "related": [
+   "Ertis Capital, LLP"
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "reclass",
+   "match": {
+    "counterparty": "Irtysh Advisory Bureau",
+    "amount": 592296.1
+   },
+   "from_cat": "consulting",
+   "to_cat": "interest_expense",
+   "source": "448b59e12768; confirmed by covenant-addendum reference in a16d7a619f87",
+   "basis": "final"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "Proposed covenant-purpose reclassification of the operating-expense transaction to utilities.",
+   "why_ignored": "draft superseded",
+   "source": "2762d1c605e6",
+   "txn_id": "TXN-B1-0023",
+   "proposed_from_cat": "opex",
+   "proposed_to_cat": "utilities"
+  },
+  {
+   "desc": "2024 credit-agreement covenant terms and thresholds.",
+   "why_ignored": "stale edition",
+   "source": "b084add0e80a",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Use USD amounts for covenant testing. EUR-denominated borrower transactions are translated using the National Bank exchange rate applicable on the transaction date, consistent with Note 5 of the final financial-statement notes.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "B1"
+}

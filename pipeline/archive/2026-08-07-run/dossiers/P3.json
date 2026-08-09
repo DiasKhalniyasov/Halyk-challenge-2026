@@ -1,0 +1,94 @@
+{
+ "company": "Shymkent Refinery Services JSC",
+ "account_id": "ACC-7803",
+ "covenants": {
+  "6.1": {
+   "name": "Springing Drawdown Leverage Test",
+   "formula": "cat('financing_inflows') / abs(cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "1.70",
+   "applies_if": "cat('financing_inflows') > 4000000.00",
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Ограничение отношения поступлений по финансированию к EBITDA величиной 1.70x ... применяется ... только при условии, что совокупные поступления по финансированию превышают $4,000,000.00.",
+   "notes": "Actual metric is financing inflows divided by derived EBITDA. EBITDA is derived using only the ledger's narrow revenue and operating/maintenance-expense categories: revenue less opex. The test is springing; if financing inflows do not exceed $4,000,000.00, status is compliant although the actual ratio remains reportable. EUR amounts use the auditor-disclosed actual-settlement conversion."
+  },
+  "6.2": {
+   "name": "Minimum Revenue by Category",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "6500000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные поступления Shymkent Refinery Services JSC по указанной статье ... будут не ниже $6,500,000.00. Суммы, переквалифицированные независимым аудитором Заёмщика в состав финансовых или иных неоперационных статей, в счёт исполнения настоящего ковенанта не засчитываются",
+   "notes": "Only positive borrower transactions booked to the revenue category count. Final auditor notes state that no covenant-period reclassifications were required; therefore no final revenue exclusions or reclassifications are applied. The draft consulting-to-opex proposal is not applied."
+  },
+  "6.3": {
+   "name": "Maximum Related-Party Payments",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "400000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "под связанной стороной понимается любое лицо, признанное связанной стороной Заёмщика по данным досье «Знай своего клиента» (KYC), независимо от назначения платежа ... совокупный размер Ограниченных платежей в пользу связанных сторон ... не превышал $400,000.00.",
+   "notes": "rp() includes only negative borrower-account payments to counterparties meeting the KYC dossier's own 25.0% voting-rights threshold, irrespective of payment description. Transactions recorded on ACC-7803 sub-accounts are not borrower transactions; however, a payment from ACC-7803 to a KYC-related counterparty remains included."
+  }
+ },
+ "category_definitions": {
+  "financing_inflows": "Positive transactions of Shymkent Refinery Services JSC on ACC-7803 during the covenant period that are booked as proceeds from financing, including loan, debt, or other financing drawdown receipts. Excludes operating revenue and all non-financing inflows.",
+  "revenue": "Positive borrower transactions booked in the ledger's revenue category for goods or services supplied in ordinary operations. Excludes amounts booked as financial income, financing proceeds, or other non-operating income; any final-audit reclassification out of revenue would also be excluded.",
+  "opex": "Negative borrower transactions booked specifically as operating expenses or maintenance expenses. This category excludes payroll, rent, utilities, insurance, taxes, consulting, financing costs, and every other separately booked expense category.",
+  "consulting": "Negative borrower transactions booked as consulting or advisory services. Consulting is distinct from opex unless a final audit report expressly reclassifies a transaction."
+ },
+ "related_parties": {
+  "threshold_pct": 25.0,
+  "table": [
+   {
+    "name": "Turan Capital LLP",
+    "pct": 28.8
+   },
+   {
+    "name": "KazMunayGas Refining JSC",
+    "pct": 4.1
+   },
+   {
+    "name": "Shymkent Plant Services LLP",
+    "pct": 22.9
+   }
+  ],
+  "related": [
+   "Turan Capital LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Proposed covenant-purpose reclassification of TXN-P3-0001, originally booked as consulting services ($264,117.82), to operating expenses.",
+   "why_ignored": "Draft/interim worksheet expressly states that it was replaced by the final report. The final financial-statement notes state that no covenant-period reclassifications were required and do not carry this item forward.",
+   "source": "a81217cea0a1",
+   "txn_id": "TXN-P3-0001",
+   "proposed_from_cat": "consulting",
+   "proposed_to_cat": "opex"
+  }
+ ],
+ "fx": {
+  "rule": "For covenant testing, non-USD amounts are translated at the actual settlement rate for the relevant transaction period, as disclosed by the final auditor. No separate rate table is maintained.",
+  "eur_usd_examples": [
+   {
+    "eur": 72146.75,
+    "usd": 83690.23
+   }
+  ]
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "P3"
+}

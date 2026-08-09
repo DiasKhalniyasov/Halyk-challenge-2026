@@ -1,0 +1,282 @@
+[
+ {
+  "id": "S1",
+  "kind": "doc_selection",
+  "claim": "The 1 January 2024 loan agreement for ACC-7801 is expressly marked as an inactive 2024 edition replaced by the current-period agreement and is not applicable.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "6dd84ab9ef0e",
+  "refutation": ""
+ },
+ {
+  "id": "S2",
+  "kind": "doc_selection",
+  "claim": "The loan agreement dated 1 January 2025 between Aktau Port Services JSC and Halyk Bank of Kazakhstan JSC applies to covenant period 2025-01-01 through 2025-12-31.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "НАСТОЯЩИЙ ДОГОВОР БАНКОВСКОГО ЗАЙМА (далее - «Договор») заключён 1 января 2025 года между Aktau Port Services JSC ... и Halyk Bank of Kazakhstan JSC , в качестве кредитора ... ПРИНИМАЯ ВО ВНИМАНИЕ , что Кредитор готов предоставить заём при условии соблюдения Заёмщиком финансовых ковенантов, установленных настоящим Договором, в течение Ковенантного периода с 2025-01-01 по 2025-12-31;",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S3",
+  "kind": "negative",
+  "claim": "No supplied document supersedes, amends, or replaces the 1 January 2025 loan agreement for ACC-7801.",
+  "clause": "all",
+  "status": "fails",
+  "quote": "НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ (2024 г.). Заменена и изложена в новой редакции действующим Договором текущего периода. НЕ ПРИМЕНЯЕТСЯ.",
+  "source": "6dd84ab9ef0e",
+  "refutation": ""
+ },
+ {
+  "id": "S4",
+  "kind": "doc_selection",
+  "claim": "The Kokshe Audit Group LLP document titled “Notes to the financial statements, Aktau Port Services JSC, year ended 31 December 2025” is signed by the engagement auditor on 31 December 2025 and is a final audit document rather than a draft.",
+  "clause": "all",
+  "status": "undetermined",
+  "quote": "Настоящие примечания сопровождают управленческую отчётность за 2025 финансовый год и должны рассматриваться совместно с графиком кредитных ковенантов.",
+  "source": "896b7933db48",
+  "refutation": ""
+ },
+ {
+  "id": "S5",
+  "kind": "negative",
+  "claim": "No supplied audit document labelled as final establishes any covenant adjustment other than the TXN-P1-0045 revenue cut-off adjustment stated in Note 7.1.",
+  "clause": "all",
+  "status": "holds",
+  "quote": "## Примечание 7 - Отсечение и начисления\n\nВыручка признаётся в том ковенантном периоде, в котором фактически оказаны услуги, независимо от даты счёта-фактуры и даты поступления денежных средств. (7.1) Операция TXN-P1-0045 (счёт-фактура от 2025-08-12) относится к услугам, оказанным в период с 2026-01-15 по 2026-03-20.",
+  "source": "896b7933db48",
+  "refutation": ""
+ },
+ {
+  "id": "S6",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, the capital-intensity ratio is total capital expenditures for 2025-01-01 through 2025-12-31 divided by operating expenses plus lease payments for the same period.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Коэффициент капиталоёмкости означает отношение совокупных капитальных затрат за период к сумме операционных расходов и арендных платежей за тот же период.",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S7",
+  "kind": "clause_terms",
+  "claim": "Clause 6.1 requires the capital-intensity ratio, which is a coefficient rather than a dollar amount, not to exceed 0.42x for 2025-01-01 through 2025-12-31.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Пункт 6.1  Maximum Capital Intensity Ratio. Заёмщик, Aktau Port Services JSC, обязуется не допускать, чтобы коэффициент капиталоёмкости за период с 2025-01-01 по 2025-12-31 превышал 0.42x.",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S8",
+  "kind": "clause_terms",
+  "claim": "For clause 6.1, amounts reclassified by Aktau Port Services JSC’s auditors must be included under their reclassified headings in both the numerator and denominator of the capital-intensity ratio.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Суммы, переклассифицированные аудиторами Заёмщика, учитываются по переклассифицированной статье как в числителе, так и в знаменателе.",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S9",
+  "kind": "clause_terms",
+  "claim": "For clause 6.2, revenue consists of amounts classified under the “Revenue” line in Aktau Port Services JSC’s audited financial statements after auditor reclassifications made for covenant-compliance purposes.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Для целей настоящей статьи под поступлениями по статье «Выручка» понимаются суммы, отнесённые к данной статье в аудированной финансовой отчётности Заёмщика с учётом переквалификаций, произведённых аудиторами Заёмщика для целей соблюдения ковенантов.",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S10",
+  "kind": "clause_terms",
+  "claim": "Clause 6.2 requires aggregate qualifying revenue, measured in dollars rather than as a coefficient, to be at least $7,100,000.00 for 2025-01-01 through 2025-12-31.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Aktau Port Services JSC обязуется поддерживать совокупный объём таких поступлений за период с 2025-01-01 по 2025-12-31 на уровне не менее $7,100,000.00.",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S11",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 covers the aggregate dollar amount of payments to related parties made during 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Пункт 6.3  Максимальные платежи связанным сторонам. Заёмщик, Aktau Port Services JSC, обязуется не допускать, чтобы совокупный объём платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $450,000.00.",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S12",
+  "kind": "clause_terms",
+  "claim": "Clause 6.3 requires aggregate payments to related parties not to exceed $450,000.00 for 2025-01-01 through 2025-12-31.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Заёмщик, Aktau Port Services JSC, обязуется не допускать, чтобы совокупный объём платежей в пользу связанных сторон за период с 2025-01-01 по 2025-12-31 превышал $450,000.00.",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S13",
+  "kind": "clause_terms",
+  "claim": "For clause 6.3, related parties are determined under IAS 24 together with the disclosures in Aktau Port Services JSC’s KYC file.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Связанные стороны определяются в соответствии с МСФО (IAS) 24 и сведениями, раскрытыми в досье «Знай своего клиента» (KYC).",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S14",
+  "kind": "related_party",
+  "claim": "The KYC file dated 31 December 2025 treats an organization as a related party for the agreement if the Group holds 20.0% or more of its voting rights.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Организации, в которых Группа владеет 20.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "2dd8671ac405",
+  "refutation": ""
+ },
+ {
+  "id": "S15",
+  "kind": "related_party",
+  "claim": "The voting-rights percentages in the KYC ownership table are the Group’s direct and indirect ownership interests in each counterparty as of the KYC review date of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "Ниже приведены прямые и косвенные доли участия Группы в организациях-контрагентах по состоянию на дату проверки.",
+  "source": "2dd8671ac405",
+  "refutation": ""
+ },
+ {
+  "id": "S16",
+  "kind": "external_value",
+  "claim": "The KYC ownership table states that the Group holds 34.5% of the voting rights in Aktau Holdings LLP as of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Aktau Holdings LLP           | 34.5%                  |",
+  "source": "2dd8671ac405",
+  "refutation": ""
+ },
+ {
+  "id": "S17",
+  "kind": "related_party",
+  "claim": "Aktau Holdings LLP is a related party for clause 6.3 under the KYC criterion because the Group’s 34.5% voting-rights interest is at least 20.0%.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Aktau Holdings LLP           | 34.5%                  |\n\nОрганизации, в которых Группа владеет 20.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "2dd8671ac405",
+  "refutation": ""
+ },
+ {
+  "id": "S18",
+  "kind": "external_value",
+  "claim": "The KYC ownership table states that the Group holds 18.7% of the voting rights in Kaspi Marine Engineering LLP as of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Kaspi Marine Engineering LLP | 18.7%                  |",
+  "source": "2dd8671ac405",
+  "refutation": ""
+ },
+ {
+  "id": "S19",
+  "kind": "related_party",
+  "claim": "Kaspi Marine Engineering LLP is not a related party for clause 6.3 under the KYC voting-rights criterion because the Group’s 18.7% interest is below 20.0%.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Kaspi Marine Engineering LLP | 18.7%                  |\n\nОрганизации, в которых Группа владеет 20.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "2dd8671ac405",
+  "refutation": ""
+ },
+ {
+  "id": "S20",
+  "kind": "external_value",
+  "claim": "The KYC ownership table states that the Group holds 6.2% of the voting rights in Ural Crane Works LLP as of 31 December 2025.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Ural Crane Works LLP         | 6.2%                   |",
+  "source": "2dd8671ac405",
+  "refutation": ""
+ },
+ {
+  "id": "S21",
+  "kind": "related_party",
+  "claim": "Ural Crane Works LLP is not a related party for clause 6.3 under the KYC voting-rights criterion because the Group’s 6.2% interest is below 20.0%.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Ural Crane Works LLP         | 6.2%                   |\n\nОрганизации, в которых Группа владеет 20.0% и более голосующих прав, признаются связанными сторонами для целей Договора.",
+  "source": "2dd8671ac405",
+  "refutation": ""
+ },
+ {
+  "id": "S22",
+  "kind": "adjustment",
+  "claim": "Final Audit Note 7.1 establishes that transaction TXN-P1-0045, invoiced on 2025-08-12, relates to quay-wall survey services to be performed from 2026-01-15 through 2026-03-20 and therefore belongs in the 2026 covenant period rather than 2025 revenue.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "Выручка признаётся в том ковенантном периоде, в котором фактически оказаны услуги, независимо от даты счёта-фактуры и даты поступления денежных средств. (7.1) Операция TXN-P1-0045 (счёт-фактура от 2025-08-12) относится к услугам, оказанным в период с 2026-01-15 по 2026-03-20. Основание: Обследование причальной стенки проводится в первом квартале 2026 года.",
+  "source": "896b7933db48",
+  "refutation": ""
+ },
+ {
+  "id": "S23",
+  "kind": "negative",
+  "claim": "No final audit document establishes any adjustment affecting the clause 6.1 capital-intensity ratio beyond the agreement’s general rule for auditor reclassifications.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "## Примечание 7 - Отсечение и начисления\n\nВыручка признаётся в том ковенантном периоде, в котором фактически оказаны услуги, независимо от даты счёта-фактуры и даты поступления денежных средств.",
+  "source": "896b7933db48",
+  "refutation": ""
+ },
+ {
+  "id": "S24",
+  "kind": "negative",
+  "claim": "No final audit document establishes any adjustment affecting clause 6.3 payments to related parties.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "## Примечание 6 - Операции со связанными сторонами\n\nВ ходе обычной хозяйственной деятельности Общество совершает операции со связанными сторонами...",
+  "source": "896b7933db48",
+  "refutation": ""
+ },
+ {
+  "id": "S25",
+  "kind": "negative",
+  "claim": "No final audit document establishes any further adjustment affecting clause 6.2 beyond the TXN-P1-0045 revenue cut-off adjustment in Note 7.1.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "(7.1) Операция TXN-P1-0045 (счёт-фактура от 2025-08-12) относится к услугам, оказанным в период с 2026-01-15 по 2026-03-20.",
+  "source": "896b7933db48",
+  "refutation": ""
+ },
+ {
+  "id": "S26",
+  "kind": "negative",
+  "claim": "No supplied document states the 2025 total capital expenditures, operating expenses, or lease payments needed to calculate the clause 6.1 ratio.",
+  "clause": "6.1",
+  "status": "holds",
+  "quote": "Коэффициент капиталоёмкости означает отношение совокупных капитальных затрат за период к сумме операционных расходов и арендных платежей за тот же период.",
+  "source": "8d878af064f2",
+  "refutation": ""
+ },
+ {
+  "id": "S27",
+  "kind": "negative",
+  "claim": "No supplied document states the dollar amount of TXN-P1-0045 or the resulting adjusted 2025 Revenue amount needed to test clause 6.2.",
+  "clause": "6.2",
+  "status": "holds",
+  "quote": "(7.1) Операция TXN-P1-0045 (счёт-фактура от 2025-08-12) относится к услугам, оказанным в период с 2026-01-15 по 2026-03-20.",
+  "source": "896b7933db48",
+  "refutation": ""
+ },
+ {
+  "id": "S28",
+  "kind": "negative",
+  "claim": "No supplied document states the 2025 payment amounts to Aktau Holdings LLP, Kaspi Marine Engineering LLP, Ural Crane Works LLP, or any other IAS 24 related party needed to test clause 6.3.",
+  "clause": "6.3",
+  "status": "holds",
+  "quote": "| Организация                  | Доля голосующих прав   |\n|------------------------------|------------------------|\n| Aktau Holdings LLP           | 34.5%                  |\n| Kaspi Marine Engineering LLP | 18.7%                  |\n| Ural Crane Works LLP         | 6.2%                   |",
+  "source": "2dd8671ac405",
+  "refutation": ""
+ }
+]

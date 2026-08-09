@@ -1,0 +1,89 @@
+{
+ "company": "Ekibastuz Power Services JSC",
+ "account_id": "ACC-7805",
+ "covenants": {
+  "6.1": {
+   "name": "Maximum Group capital expenditures to Borrower EBITDA",
+   "formula": "ext('group_capex_2025') / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "9.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение совокупных капитальных затрат Группы к EBITDA Заёмщика не превышало 9.00x",
+   "notes": "Group capital expenditures are taken from the ultimate parent consolidated reporting. Borrower EBITDA is narrowly defined by the agreement as Revenue less Operating Expenses only; payroll, rent, utilities, insurance, taxes and consulting are not opex unless booked as operating/maintenance expenses."
+  },
+  "6.2": {
+   "name": "Minimum revenue by category",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "7500000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "поддерживать совокупный объём таких поступлений ... на уровне не менее $7,500,000.00",
+   "notes": "Revenue comprises borrower ledger inflows booked as revenue after final audit adjustments. Final covenant notes in ea8d8bac3e62 state that no reclassifications were required."
+  },
+  "6.3": {
+   "name": "Maximum payments to related parties",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "260000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные платежи Заёмщика ... в адрес аффилированных и связанных сторон не должны превышать $260,000.00",
+   "notes": "rp() includes only negative borrower-account payments to counterparties meeting the KYC dossier's own 35.0% voting-rights threshold. Transactions posted on ACC-7805 sub-accounts are excluded as affiliate-account transactions."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Positive borrower-ledger inflows booked to the ledger category Revenue/Выручка for goods or services provided by Ekibastuz Power Services JSC during the covenant period, after final audit adjustments.",
+  "opex": "Negative borrower-ledger transactions booked specifically as operating expenses, operational expenses, maintenance expenses, or operating/maintenance costs. Excludes payroll, rent, utilities, insurance, taxes, consulting, finance costs, capex and all other separately booked categories."
+ },
+ "related_parties": {
+  "threshold_pct": 35.0,
+  "table": [
+   {
+    "name": "Pavlodar Plant Services LLP",
+    "pct": 33.8
+   },
+   {
+    "name": "Sarybel Capital LLP.",
+    "pct": 41.2
+   },
+   {
+    "name": "Ural Turbine Works LLP",
+    "pct": 9.4
+   }
+  ],
+  "related": [
+   "Sarybel Capital LLP."
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "All covenant terms and thresholds in the 2024 credit-agreement edition were not applied.",
+   "why_ignored": "stale edition expressly marked \"НЕДЕЙСТВУЮЩАЯ РЕДАКЦИЯ\" and \"НЕ ПРИМЕНЯЕТСЯ\"; replaced by the current 2025 agreement.",
+   "source": "c10ebf055fa5",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "Use the USD amount recorded for each borrower ledger transaction. For any EUR transaction whose USD settlement amount is literally disclosed in an applicable final borrower audit report, use that disclosed USD settlement amount; no such Ekibastuz Power Services JSC EUR/USD example is provided.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "group_capex_2025": 21847362.55
+ },
+ "need_files": [],
+ "scenario": "P5"
+}

@@ -1,0 +1,98 @@
+{
+ "company": "Atyrau Pipeline Services JSC",
+ "account_id": "ACC-7807",
+ "covenants": {
+  "6.1": {
+   "name": "Maximum tax and utilities burden to EBITDA",
+   "formula": "(cat('taxes') + cat('utilities')) / (cat('revenue') - cat('opex'))",
+   "compliance_op": "<=",
+   "threshold": "0.30",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "отношение суммы Налогов и Коммунальных расходов к EBITDA не превышало 0.30x",
+   "notes": "EBITDA is applied narrowly as revenue less only ledger-booked operating/maintenance expenses. Payroll, rent, utilities, insurance, taxes and consulting are not included in opex unless the clause expressly names them. Accrued but unpaid taxes are included on the same basis as paid taxes. TXN-P7-0033 is a State Revenue Committee expense whose missing ledger amount is corrected from the treasury memo."
+  },
+  "6.2": {
+   "name": "Minimum revenue by category",
+   "formula": "cat('revenue')",
+   "compliance_op": ">=",
+   "threshold": "8700000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупные поступления по статье «Выручка» ... составляли не менее $8,700,000.00",
+   "notes": "Only transactions categorized as revenue in the borrower's audited financial reporting count. The final covenant addendum in the audit notes states that no covenant-period reclassifications were required."
+  },
+  "6.3": {
+   "name": "Maximum payments to related parties",
+   "formula": "rp()",
+   "compliance_op": "<=",
+   "threshold": "275000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "не вправе прямо или косвенно перечислять... связанным сторонам суммы, совокупный размер которых... превышает $275,000.00",
+   "notes": "Counts only negative borrower-account transactions that are payments to counterparties meeting the KYC dossier's 32.0% ownership threshold. Payment descriptions do not determine related-party status. Transactions on ACC-7807-0N and other sub-accounts are excluded as affiliate-account transactions, although payments from ACC-7807 to a KYC-defined related party are included."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Positive borrower-account inflows booked in the ledger specifically as revenue (Выручка); excludes other inflows, financing proceeds, asset-sale proceeds, refunds and transfers.",
+  "opex": "Negative borrower-account transactions booked specifically as operating expenses or maintenance expenses. Excludes payroll, rent, utilities, insurance, taxes, consulting and every other separately booked expense category.",
+  "taxes": "Negative borrower-account tax payments and tax expenses booked as taxes, including accrued but unpaid taxes supported by the borrower's treasury accounting records; includes the corrected State Revenue Committee transaction TXN-P7-0033.",
+  "utilities": "Negative borrower-account transactions booked specifically as коммунальные расходы or utilities, such as electricity, gas, water, heating and similar utility-service charges."
+ },
+ "related_parties": {
+  "threshold_pct": 32.0,
+  "table": [
+   {
+    "name": "Atyrau Energy Supply JSC",
+    "pct": 8.8
+   },
+   {
+    "name": "Atyrau Holding Group L.L.P.",
+    "pct": 37.9
+   },
+   {
+    "name": "Atyrau Pump Station Services LLP",
+    "pct": 29.3
+   }
+  ],
+  "related": [
+   "Atyrau Holding Group L.L.P."
+  ]
+ },
+ "adjustments": [
+  {
+   "kind": "set_amount",
+   "txn_id": "TXN-P7-0033",
+   "amount": 486204.19,
+   "source": "26acfab1e58b"
+  }
+ ],
+ "quarantined": [
+  {
+   "desc": "All financial-covenant terms and thresholds in the 2024 loan-agreement edition are excluded from testing.",
+   "why_ignored": "stale edition",
+   "source": "ad991140ab81",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "For EUR borrower-ledger transactions, use the USD equivalent recorded in the ledger after conversion at the National Bank rate applicable on the transaction/settlement date, consistent with Note 5 of the final audit notes. No EUR/USD numerical rate is literally printed in the supplied documents.",
+  "eur_usd_examples": []
+ },
+ "external_values": {
+  "txn_p7_0033_actual_amount": 486204.19
+ },
+ "need_files": [],
+ "scenario": "P7"
+}

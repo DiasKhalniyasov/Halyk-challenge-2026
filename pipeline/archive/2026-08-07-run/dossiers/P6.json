@@ -1,0 +1,98 @@
+{
+ "company": "Taraz Cement Works JSC",
+ "account_id": "ACC-7806",
+ "covenants": {
+  "6.1": {
+   "name": "Maximum related-party payments as a share of operating expenses",
+   "formula": "rp() / cat('opex')",
+   "compliance_op": "<=",
+   "threshold": "0.08",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный объём платежей в пользу связанных сторон ... не превышал 0.08x Операционных расходов",
+   "notes": "Related-party status is determined solely from KYC dossier f3fa6d20c8a1 using its 40.0% voting-rights threshold. rp() includes the full absolute USD amount of borrower payments (negative transactions) to qualifying related parties regardless of ledger expense category. Operating expenses are limited to transactions booked as operating/maintenance expenses; payroll, rent, utilities, insurance, taxes and consulting are excluded unless separately booked as opex. Final FS notes 3963dfb04b2a state that no covenant-period reclassifications were required."
+  },
+  "6.2": {
+   "name": "Minimum revenue coverage of payroll and utilities",
+   "formula": "cat('revenue') / (cat('payroll') + cat('utilities'))",
+   "compliance_op": ">=",
+   "threshold": "3.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "Выручка ... составляла не менее 3.00x совокупной величины Расходов на оплату труда и Коммунальных расходов",
+   "notes": "Revenue, payroll and utilities are applied narrowly according to their own ledger booking categories. Payroll includes all personnel payments and related personnel costs. Utilities include electricity, water supply and analogous utility supplies. No draft reclassification is applied; final FS notes 3963dfb04b2a report no required reclassifications."
+  },
+  "6.3": {
+   "name": "Maximum capital expenditures",
+   "formula": "cat('capex')",
+   "compliance_op": "<=",
+   "threshold": "1600000.00",
+   "applies_if": null,
+   "period": [
+    "2025-01-01",
+    "2025-12-31"
+   ],
+   "clause_quote": "совокупный объём расходов по статье «Капитальные затраты» ... не превышал $1,600,000.00",
+   "notes": "Capital expenditures are transactions booked as capital expenditures after final audit adjustments. The agreement would include any amount finally reclassified by auditors into capex; however, final FS notes 3963dfb04b2a state that no covenant-period reclassifications were required."
+  }
+ },
+ "category_definitions": {
+  "revenue": "Positive borrower ledger transactions booked as revenue from the borrower's operations.",
+  "opex": "Negative borrower ledger transactions booked specifically as operating expenses or maintenance expenses. Excludes payroll, rent, utilities, insurance, taxes and consulting booked in their own categories.",
+  "payroll": "Negative borrower ledger transactions booked as employee compensation, personnel payments, payroll-related charges or other costs directly associated with personnel.",
+  "utilities": "Negative borrower ledger transactions booked as electricity, water supply, heating, gas, waste, communications or analogous utility supplies.",
+  "capex": "Negative borrower ledger transactions booked as capital expenditures, including amounts finally reclassified by the auditor into capital expenditures."
+ },
+ "related_parties": {
+  "threshold_pct": 40.0,
+  "table": [
+   {
+    "name": "Taraz Holding Group LLP",
+    "pct": 46.8
+   },
+   {
+    "name": "Taraz Kiln Services LLP",
+    "pct": 38.1
+   },
+   {
+    "name": "Ural Grinding Works LLP",
+    "pct": 11.5
+   }
+  ],
+  "related": [
+   "Taraz Holding Group LLP"
+  ]
+ },
+ "adjustments": [],
+ "quarantined": [
+  {
+   "desc": "Proposed covenant reclassification of TXN-P6-0044 ($418,204.37) from utilities to taxes.",
+   "why_ignored": "draft superseded",
+   "source": "b5ccff3af55d",
+   "txn_id": "TXN-P6-0044",
+   "proposed_from_cat": "utilities",
+   "proposed_to_cat": "taxes"
+  },
+  {
+   "desc": "2024 superseded credit-agreement edition for ACC-7806.",
+   "why_ignored": "stale edition",
+   "source": "3c7841365bf3",
+   "txn_id": "",
+   "proposed_from_cat": "",
+   "proposed_to_cat": ""
+  }
+ ],
+ "fx": {
+  "rule": "USD ledger amounts are used directly. EUR transactions, if present, must be translated into USD using the National Bank exchange rate applicable on the transaction date, consistent with Note 5 of final FS notes 3963dfb04b2a. No numerical EUR/USD rate is literally printed in the provided documents.",
+  "eur_usd_examples": []
+ },
+ "external_values": {},
+ "need_files": [],
+ "scenario": "P6"
+}
