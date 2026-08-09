@@ -5,8 +5,17 @@ run logs:
 - pipeline/archive/2026-08-09-opus-vision/ 
 - pipeline/archive/2026-08-09-sonnet-vision/ 
 
+to reproduce you can run with claude subscription (still charges for usage credits), or use api key
+it will take ~20-40$
 
-pipleing -> ocr (docling + claude for non readable images) - > create json db like files so agent can read everything related to cerating company/case -> run pi agent to answer 
+and if you dont want to spend money, you can look at agent's trajectories at pipeline/data/trajectories
+and intermediate results (how i preprocessed pdf docs to jsons) at pipeline/data
+
+
+## pipeline
+1. ocr (docling + claude for non readable images)
+2. Create json db like files where agent can read everything related to company/case
+3. run pi agent to answer 
 
 # Halyk Covenant Pipeline — Runbook
 
